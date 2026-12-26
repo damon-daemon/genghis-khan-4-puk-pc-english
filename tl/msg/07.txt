@@ -1,0 +1,3171 @@
+@7000
+Minamoto no Yoritomo (1147-1199)
+
+@7001
+Minamoto Yoshitsune (1159-1189)
+
+@7002
+Musashibo Benkei (????-1189)
+
+@7003
+Minamoto no Noriyori (????-1193)
+
+@7004
+Hojo Tokimasa (1138-1215)
+
+@7005
+Hojo Yoshitoki (1163-1224)
+
+@7006
+Hojo Yasutoki (1183-1242)
+
+@7007
+Oe Hiromoto (1148-1225)
+
+@7008
+Hatakeyama Shigetada (1164-1205)
+
+@7009
+Zhangzong (1168-1208)
+
+@7010
+Wei Shaowang (????-1213)
+
+@7011
+Yelu Ahai (????-????)
+
+@7012
+Yelu Chucai (1190-1244)
+
+@7013
+Wanyan Fuxing (????-????)
+
+@7014
+Qiu Chuji (1148-1227)
+
+@7015
+Wanyan Husha (????-????)
+
+@7016
+Yelu Liuge (????-1210)
+
+@7017
+Myeongjong (????-????)
+
+@7018
+Yi Gyu-bo (1177-1240)
+
+@7019
+Choe Chung-heon (1149-1219)
+
+@7020
+Kim Gyeong-son (????-1249)
+
+@7021
+Xiaozong (1127-1194)
+
+@7022
+Zhao Dun (????-????)
+
+@7023
+Shi Miyuan (????-1233)
+
+@7024
+Zhen Dexiu (1178-1235)
+
+@7025
+Zhu Xi (1130-1200)
+
+@7026
+Jia Sidao (1213-1275)
+
+@7027
+Cheng Dachang (1123-1195)
+
+@7028
+Lu Xiangshan (1139-1192)
+
+@7029
+Sakya Pandita (1181-1251)
+
+@7030
+Sangye (????-????)
+
+@7031
+Drakpa Gyaltsen (????-????)
+
+@7032
+Genghis Khan (1162-1227)
+
+@7033
+Jochi (????-1224)
+
+@7034
+Chagatai (????-1242)
+
+@7035
+Ogedei (1186-1241)
+
+@7036
+Batu (1207-1255)
+
+@7037
+Boorchu (????-1226)
+
+@7038
+Khasar (????-????)
+
+@7039
+Temuge (????-1246)
+
+@7040
+Jelme (????-????)
+
+@7041
+Subutai (????-????)
+
+@7042
+Chilaun (????-????)
+
+@7043
+Kublai (????-????)
+
+@7044
+Boroqul (????-????)
+
+@7045
+Jamukha (????-1205)
+
+@7046
+Taichar (????-????)
+
+@7047
+Jebe (????-????)
+
+@7048
+Tayang Khan (????-1204)
+
+@7049
+Kuchlug (????-1218)
+
+@7050
+Jurchedei (????-????)
+
+@7051
+Quildar (????-1203)
+
+@7052
+Tata-tonga (????-????)
+
+@7053
+Muqali (1170-1223)
+
+@7054
+Toghril Khan (????-1203)
+
+@7055
+Jakha Gambhu (????-1204)
+
+@7056
+Senggum (????-????)
+
+@7057
+Bilge Beki (????-????)
+
+@7058
+Qori Shilemun (????-????)
+
+@7059
+Alin Taishi (????-????)
+
+@7060
+Todoyan (????-????)
+
+@7061
+Chilku (????-1211)
+
+@7062
+Arslan Khan (????-????)
+
+@7063
+Tegin Osal (????-????)
+
+@7064
+Renzong (????-????)
+
+@7065
+Li Renyou (????-????)
+
+@7066
+Li Chunyou (????-????)
+
+@7067
+Li Anquan (????-????)
+
+@7068
+Muhammad Ghori (????-1206)
+
+@7069
+Ghiyath al-Din (????-1202)
+
+@7070
+Aibak (????-1210)
+
+@7071
+Bakhtiyar Khilji (????-????)
+
+@7072
+Qabacha (????-????)
+
+@7073
+Yildiz (????-????)
+
+@7074
+Iltutmish (????-1236)
+
+@7075
+Chishti (????-1236)
+
+@7076
+Balban (????-1287)
+
+@7077
+Jaichand (????-1194)
+
+@7078
+Kulottunga (????-????)
+
+@7079
+Ganapati (????-????)
+
+@7080
+Ballala (????-????)
+
+@7081
+Raja (????-????)
+
+@7082
+Muhammad (????-1221)
+
+@7083
+Jalal al-Din (????-1231)
+
+@7084
+Yalavach (????-1255)
+
+@7085
+Timur Malik (????-????)
+
+@7086
+Ahmad (????-????)
+
+@7087
+Inalchuq (????-1219)
+
+@7088
+Togai Khan (????-????)
+
+@7089
+Kumar Tegin (????-????)
+
+@7090
+Sultan Shah (????-1193)
+
+@7091
+al-Nasir (????-1225)
+
+@7092
+Yaqut (1179-1229)
+
+@7093
+Ibn al-Athir (1160-1234)
+
+@7094
+al-Zahir (????-1226)
+
+@7095
+Saladin (1138-1193)
+
+@7096
+al-Aziz (????-????)
+
+@7097
+al-Afdal (????-????)
+
+@7098
+al-Adil (????-1218)
+
+@7099
+al-Kamil (????-????)
+
+@7100
+Maimonides (1135-1204)
+
+@7101
+Ibn Arabi (1165-1240)
+
+@7102
+al-Qifti (1172-1248)
+
+@7103
+al-Mansur (????-????)
+
+@7104
+Muhammad Nasir (????-????)
+
+@7105
+Ibn Jubayr (1145-1217)
+
+@7106
+Ibn Rushd (1126-1198)
+
+@7107
+Abu Bakr (????-1198)
+
+@7108
+Ibn al-Awwam (????-????)
+
+@7109
+Isaac II (1135-1204)
+
+@7110
+Alexios III (????-1210)
+
+@7111
+Alexios IV (????-1204)
+
+@7112
+Mankaphas (????-????)
+
+@7113
+Doukas (????-????)
+
+@7114
+Bela III (????-1196)
+
+@7115
+Andrew II (????-????)
+
+@7116
+Bank Ban (????-????)
+
+@7117
+Stefan Nemanja (1114-1200)
+
+@7118
+Vsevolod III (1154-1212)
+
+@7119
+Alexander (1220-1263)
+
+@7120
+Dmitry (????-????)
+
+@7121
+Prince Igor (1150-1202)
+
+@7122
+Yuri (????-????)
+
+@7123
+Casimir II (????-????)
+
+@7124
+Leszek (????-????)
+
+@7125
+Duke of Gdansk (????-????)
+
+@7126
+Vladimir (????-????)
+
+@7127
+William II (????-????)
+
+@7128
+Tancred (????-????)
+
+@7129
+Michael Scot (????-1236)
+
+@7130
+Orio Mastropiero (????-????)
+
+@7131
+Enrico Dandolo (????-1205)
+
+@7132
+St. Francis (1182-1226)
+
+@7133
+Frederick I (1122-1190)
+
+@7134
+Henry VI (1165-1197)
+
+@7135
+Frederick II (1194-1250)
+
+@7136
+Duke of Swabia (1177-1208)
+
+@7137
+Leopold (????-????)
+
+@7138
+Walther (1170-1229)
+
+@7139
+Albertus Magnus (1200-1280)
+
+@7140
+Otto (1174-1218)
+
+@7141
+Azzo (1150-1230)
+
+@7142
+Philip II (1165-1223)
+
+@7143
+Louis VIII (1187-1226)
+
+@7144
+Louis IX (1214-1270)
+
+@7145
+Count of Champagne (????-????)
+
+@7146
+John of Brienne (????-1237)
+
+@7147
+Guy de Lusignan (????-????)
+
+@7148
+Count of Flanders (????-????)
+
+@7149
+Villard (1190-1260)
+
+@7150
+Richard I (1157-1199)
+
+@7151
+John (1167-1216)
+
+@7152
+Longchamp (????-????)
+
+@7153
+Hubert Walter (????-????)
+
+@7154
+Fitzpeter (????-????)
+
+@7155
+Dei Rossi (????-????)
+
+@7156
+Simon de Montfort (1208-1265)
+
+@7157
+Robin Hood (????-????)
+
+@7158
+Alfonso VIII (1155-1214)
+
+@7159
+Sancho (1154-1211)
+
+@7160
+St. Dominic (1170-1221)
+
+@7161
+Cao Tong (????-????)
+
+@7162
+Hue Tong (????-????)
+
+@7163
+Tran Thu Do (????-????)
+
+@7164
+Jayavarman (1130-1218)
+
+@7165
+Samtac (????-????)
+
+@7166
+Jaka (????-????)
+
+@7167
+Theodorus (1175-1222)
+
+@7168
+Prithviraj (????-1192)
+
+@7169
+Otomo Yoriyasu (1222-1300)
+
+@7170
+Adachi Yasumori (1231-1285)
+
+@7171
+Li Zhi (1178-1265)
+
+@7172
+Shi Tianze (1202-1275)
+
+@7173
+al-Tusi (1201-1274)
+
+@7174
+Saadi (1184-1291)
+
+@7175
+Rumi (????-????)
+
+@7176
+Ibn Khallikan (1211-1282)
+
+@7177
+Ahmad (1199-1276)
+
+@7178
+al-Busiri (1213-1296)
+
+@7179
+Ibn Said (1208-1286)
+
+@7180
+Henrik Koszegi (????-1274)
+
+@7181
+Roger Bacon (1214-1294)
+
+@7182
+Conrad (1220-1287)
+
+@7183
+Guo Shoujing (1231-1316)
+
+@7184
+Juvayni (1226-1283)
+
+@7185
+Sverre (????-????)
+
+@7186
+Haakon III (????-????)
+
+@7187
+Snorri Sturluson (1178-1241)
+
+@7188
+Hojo Tokimune (1251-1284)
+
+@7189
+Hojo Munemasa (1253-1281)
+
+@7190
+Hojo Sadatoki (1271-1311)
+
+@7191
+Shoni Sukeyoshi (1198-1281)
+
+@7192
+Takezaki Suenaga (1246-????)
+
+@7193
+Wonjong (????-????)
+
+@7194
+Kim Bang-gyeong (????-????)
+
+@7195
+Kim Tong-jeong (????-????)
+
+@7196
+Duzong (1240-1274)
+
+@7197
+Wen Tianxiang (1236-1282)
+
+@7198
+Zhang Shijie (????-1279)
+
+@7199
+Lu Xiufu (1236-1279)
+
+@7200
+Kublai Khan (1215-1294)
+
+@7201
+Bayan (1246-1294)
+
+@7202
+Ariq Qaya (????-????)
+
+@7203
+Aju (????-????)
+
+@7204
+Ahmad Fanakati (????-1282)
+
+@7205
+Hong Dagu (1244-1291)
+
+@7206
+Dorji (????-????)
+
+@7207
+Hugechi (????-????)
+
+@7208
+Jingim (1262-1285)
+
+@7209
+Kokochu (????-????)
+
+@7210
+Toghon (????-????)
+
+@7211
+Kaidu (????-1301)
+
+@7212
+Shiregi (????-????)
+
+@7213
+Chapar (????-????)
+
+@7214
+Boraq (????-1271)
+
+@7215
+Masud Beg (????-1289)
+
+@7216
+Duwa (????-1306)
+
+@7217
+Jamal (????-????)
+
+@7218
+Jalairtai (????-????)
+
+@7219
+Negubei (????-????)
+
+@7220
+Mongke Temur (????-????)
+
+@7221
+Tuda Mongke (????-????)
+
+@7222
+Tula Buqa (????-????)
+
+@7223
+Abaqa (1234-1281)
+
+@7224
+Tergai (????-????)
+
+@7225
+Tekuder (????-????)
+
+@7226
+Gaykhatu (????-1295)
+
+@7227
+Rashid al-Din (1247-1318)
+
+@7228
+Arghun (????-1291)
+
+@7229
+Phagspa (1235-1280)
+
+@7230
+Rinchen (????-????)
+
+@7231
+Chakna (1240-????)
+
+@7232
+Thanh Tong (????-????)
+
+@7233
+Tran Hung Dao (????-????)
+
+@7234
+Tran Binh Trong (????-????)
+
+@7235
+Narathihapate (????-????)
+
+@7236
+Kyawswa (????-????)
+
+@7237
+Ban Mueang (????-????)
+
+@7238
+Amir Khusrau (1253-1325)
+
+@7239
+Kaiqubad (????-????)
+
+@7240
+Jalal Khalji (????-1316)
+
+@7241
+Maravarman (????-????)
+
+@7242
+Ramachandra (????-????)
+
+@7243
+Narasimha (????-????)
+
+@7244
+Baybars (1233-1277)
+
+@7245
+Baraka (????-????)
+
+@7246
+Salamish (????-????)
+
+@7247
+Ibn Taymiyya (1263-1328)
+
+@7248
+al-Muntasir (????-????)
+
+@7249
+Abu Yaqub (????-????)
+
+@7250
+Yusuf (????-1307)
+
+@7251
+Yaghmurasan (????-1283)
+
+@7252
+Ibn Battuta (1304-????)
+
+@7253
+Yaroslav III (????-????)
+
+@7254
+Vasily (????-????)
+
+@7255
+Prince Daniel (????-????)
+
+@7256
+Boleslaw V (????-????)
+
+@7257
+Henryk (????-????)
+
+@7258
+Gediminas (????-????)
+
+@7259
+Stephen V (????-1272)
+
+@7260
+Ladislaus IV (????-1290)
+
+@7261
+Michael VIII (1234-1282)
+
+@7262
+Andronikos (1258-1332)
+
+@7263
+Akropolites (????-1282)
+
+@7264
+Pachymeres (1242-1310)
+
+@7265
+Maximus (1260-1330)
+
+@7266
+Tiepolo (????-????)
+
+@7267
+Marco Polo (1254-1324)
+
+@7268
+Monte Corvino (1247-1328)
+
+@7269
+Pietro d'Abano (1257-1315)
+
+@7270
+Charles I (1227-1285)
+
+@7271
+Charles II (????-????)
+
+@7272
+Herbert (????-????)
+
+@7273
+Roger de Lauria (????-????)
+
+@7274
+Rudolf I (1218-1291)
+
+@7275
+Albrecht (1255-1308)
+
+@7276
+Adolf (1248-1298)
+
+@7277
+Heinrich (1275-1313)
+
+@7278
+Wenceslas II (????-????)
+
+@7279
+Ottokar II (1230-1278)
+
+@7280
+Philip III (1245-1285)
+
+@7281
+Philip IV (1268-1314)
+
+@7282
+Thomas Aquinas (1225-1274)
+
+@7283
+Nogaret (1260-1313)
+
+@7284
+Pierre (????-1302)
+
+@7285
+Henry III (1207-1272)
+
+@7286
+Earl of Cornwall (1209-1272)
+
+@7287
+Edward I (1239-1307)
+
+@7288
+Duns Scotus (1266-1308)
+
+@7289
+William Wallace (1274-1305)
+
+@7290
+Alfonso X (1221-1284)
+
+@7291
+Pedro III (????-????)
+
+@7292
+Ramon Llull (1232-1316)
+
+@7293
+Manuel (1282-1349)
+
+@7294
+Guido (????-????)
+
+@7295
+Dante (1265-1321)
+
+@7296
+Ashikaga Takauji (1305-1351)
+
+@7297
+Nitta Yoshisada (1301-1338)
+
+@7298
+Kusunoki Masashige (????-1336)
+
+@7299
+Zhu Yuanzhang (1328-1398)
+
+@7300
+Bayezid (1360-1403)
+
+@7301
+Timur (1336-1405)
+
+@7302
+John Ball (????-1381)
+
+@7303
+Wat Tyler (????-1381)
+
+@7304
+Sigismund (1368-1437)
+
+@7305
+Stefan Dusan (1308-1355)
+
+@7306
+Yi Seong-gye (1335-1408)
+
+@7307
+Guillaume Cale (????-1358)
+
+@7308
+Ibn Khaldun (1332-1406)
+
+@7309
+Qalawun (????-1290)
+
+@7310
+Magnus VI (1238-1280)
+
+@7311
+Eric II (????-????)
+
+@7312
+Haakon V (1270-1319)
+
+@7313
+Naya'a (????-????)
+
+@7314
+William Tell (????-????)
+
+@7315
+Fujiwara Yasuhira (????-1189)
+
+@7316
+Fujiwara Kunihira (????-1189)
+
+@7317
+Conrad (????-1192)
+
+@7318
+Kumagai Naozane (1141-1208)
+
+@7319
+Aja Gambu (????-????)
+
+@7320
+Yelu Talie (????-????)
+
+@7321
+Sha Jun (????-????)
+
+@7322
+Tekishi (????-1200)
+
+@7323
+Gao Yuanfu (????-????)
+
+@7324
+Roman (????-1205)
+
+@7325
+Volodislav (????-????)
+
+@7326
+Hushahu (????-1213)
+
+@7327
+Wanyan Chenheshang (1192-1231)
+
+@7328
+Sturla Thordarson (1214-1284)
+
+@7329
+Taira Yoritsuna (????-1293)
+
+@7330
+Shoni Kagesuke (????-1285)
+
+@7331
+Lu Wenhuan (????-????)
+
+@7332
+Zhang Hongfan (1237-1279)
+
+@7333
+Toqta (????-????)
+
+@7334
+Nogai (????-????)
+
+@7335
+Nasu Yoichi (1169-1190)
+
+@7336
+Xiaoxin (????-????)
+
+@7337
+Tolui (????-????)
+
+@7338
+Hojo Yasutoki (1183-1242)
+
+@7339
+Hojo Tokiuji (1203-1230)
+
+@7340
+Hojo Tsunetoki (1224-1246)
+
+@7341
+Hojo Tokiyori (1227-1263)
+
+@7342
+Miura Yasumura (????-1247)
+
+@7343
+Adachi Kagemori (????-1248)
+
+@7344
+Adachi Yoshikage (1210-1253)
+
+@7345
+Lanxi Daolong (1213-1278)
+
+@7346
+Cao Tong (????-????)
+
+@7347
+Aizong (????-1234)
+
+@7348
+Li Tan (????-1262)
+
+@7349
+Yuan Haowen (1190-1257)
+
+@7350
+Guo Kan (????-1277)
+
+@7351
+Lizong (????-????)
+
+@7352
+Wei Liaoweng (1178-1237)
+
+@7353
+Ogedei Khan (1186-1241)
+
+@7354
+Chagatai (????-1242)
+
+@7355
+Tolui (????-1232)
+
+@7356
+Mongke (1208-1259)
+
+@7357
+Kublai Khan (1215-1294)
+
+@7358
+Hulagu (1218-1265)
+
+@7359
+Batu (1207-1255)
+
+@7360
+Guyuk (1206-1248)
+
+@7361
+Yan Shi (1182-1240)
+
+@7362
+Chinqai (????-????)
+
+@7363
+Sayyid Ajall (1211-1279)
+
+@7364
+Uriyangkhadai (1201-1272)
+
+@7365
+Zhang Rou (1186-1264)
+
+@7366
+Thai Tong (????-????)
+
+@7367
+Htilominlo (????-????)
+
+@7368
+Kyaswa (????-????)
+
+@7369
+Si Inthrathit (????-????)
+
+@7370
+Pandya I (????-????)
+
+@7371
+Vedanta Desika (????-????)
+
+@7372
+al-Mustansir (????-????)
+
+@7373
+Shams (????-1246)
+
+@7374
+Abu Shama (1203-1264)
+
+@7375
+Ibn al-Nafis (????-1288)
+
+@7376
+Yahya I (????-????)
+
+@7377
+Ibn al-Abbar (1199-1260)
+
+@7378
+Uthman (????-????)
+
+@7379
+Mindaugas (????-????)
+
+@7380
+Georgy (1189-1238)
+
+@7381
+Henryk I (????-????)
+
+@7382
+Henryk II (????-????)
+
+@7383
+Bela IV (1206-1270)
+
+@7384
+Baldwin II (1217-1273)
+
+@7385
+John I (1148-1237)
+
+@7386
+Ivan Asen (????-1241)
+
+@7387
+John III (1193-1254)
+
+@7388
+Kayqubad (????-1237)
+
+@7389
+Ertugrul (????-1281)
+
+@7390
+Giacomo Tiepolo (????-????)
+
+@7391
+Plano Carpini (????-1252)
+
+@7392
+Eike von Repgow (????-????)
+
+@7393
+Valdemar (1170-1241)
+
+@7394
+Dei Rossi (????-????)
+
+@7395
+Ulrich (1200-1275)
+
+@7396
+Louis IX (1214-1270)
+
+@7397
+Ascelin (????-????)
+
+@7398
+Robert de Sorbon (1201-1274)
+
+@7399
+Grosseteste (1175-1253)
+
+@7400
+Haakon IV (1204-1263)
+
+@7401
+Ferdinand III (1199-1252)
+
+@7402
+Gonzalo (1180-1246)
+
+@7403
+Ashikaga Yoshimitsu (1358-1408)
+
+@7404
+Hosokawa Yoriyuki (1329-1392)
+
+@7405
+Shiba Yoshimasa (1350-1410)
+
+@7406
+Yamana Ujikiyo (1344-1391)
+
+@7407
+Ouchi Yoshihiro (1356-1399)
+
+@7408
+Imagawa Sadayo (1326-????)
+
+@7409
+Ashikaga Ujimitsu (1359-1398)
+
+@7410
+Toki Yoriyasu (1318-1387)
+
+@7411
+Kusunoki Masanori (????-????)
+
+@7412
+Gongmin (????-????)
+
+@7413
+Yi Seong-gye (1335-1408)
+
+@7414
+Choe Mu-seon (1326-1395)
+
+@7415
+Toghon Temur (1320-1370)
+
+@7416
+Ayushiridara (????-1378)
+
+@7417
+Koke Temur (????-1375)
+
+@7418
+Xu Da (1332-1385)
+
+@7419
+Zhu Di (1360-1424)
+
+@7420
+Li Shanchang (1314-1390)
+
+@7421
+Hu Weiyong (????-1380)
+
+@7422
+Yao Guangxiao (1335-1418)
+
+@7423
+Lan Yu (????-1393)
+
+@7424
+Li Wenzhong (????-????)
+
+@7425
+Qi Tai (????-1402)
+
+@7426
+Fang Xiaoru (1357-1402)
+
+@7427
+Wang Meng (????-1385)
+
+@7428
+Zheng He (1371-1434)
+
+@7429
+Nghe Tong (????-????)
+
+@7430
+Due Tong (????-????)
+
+@7431
+Borommaracha (????-1388)
+
+@7432
+Ramesuan (????-1395)
+
+@7433
+Ramaracha (????-????)
+
+@7434
+Tsongkhapa (1357-1419)
+
+@7435
+Shakya Yeshe (????-????)
+
+@7436
+Firuz Shah (????-1388)
+
+@7437
+Tughluq II (????-????)
+
+@7438
+Hafez (1320-1389)
+
+@7439
+Bukka I (????-????)
+
+@7440
+Harihara II (????-????)
+
+@7441
+Timur Shah (????-????)
+
+@7442
+Khoja (????-????)
+
+@7443
+Urus
+
+@7444
+Toqtaqiya (????-????)
+
+@7445
+Timur Malik (????-????)
+
+@7446
+Tokhtamysh (????-????)
+
+@7447
+Mamai (????-????)
+
+@7448
+Uways (????-1374)
+
+@7449
+Husayn I (????-????)
+
+@7450
+Ubayd (????-1371)
+
+@7451
+Timur (1336-1405)
+
+@7452
+Uthman (????-1434)
+
+@7453
+Barakat (????-1404)
+
+@7454
+Naqshband (1317-1389)
+
+@7455
+Anwar (1356-1433)
+
+@7456
+Murad I (1319-1389)
+
+@7457
+Bayezid (1360-1403)
+
+@7458
+Halil (????-????)
+
+@7459
+Shaban (????-????)
+
+@7460
+al-Salih (????-????)
+
+@7461
+Barquq (????-1398)
+
+@7462
+al-Asardi (????-1381)
+
+@7463
+al-Atabaki (????-1412)
+
+@7464
+Qara Yusuf (????-????)
+
+@7465
+Ahmad II (????-????)
+
+@7466
+Aziz I (????-????)
+
+@7467
+Abu Hammu (????-????)
+
+@7468
+Dmitry Donskoy (1350-1389)
+
+@7469
+Mikhail (????-????)
+
+@7470
+Sergius (1321-1391)
+
+@7471
+Casimir III (1309-1370)
+
+@7472
+Wladyslaw (1348-1434)
+
+@7473
+Vytautas (????-????)
+
+@7474
+Jan Zizka (1360-1424)
+
+@7475
+Louis I (1326-1382)
+
+@7476
+Lazar (????-????)
+
+@7477
+Charles II (????-????)
+
+@7478
+John V (1332-1391)
+
+@7479
+Manuel II (1350-1425)
+
+@7480
+Kantakouzenos (1296-1383)
+
+@7481
+Contarini (????-????)
+
+@7482
+Boccaccio (1313-1375)
+
+@7483
+Sacchetti (1335-1400)
+
+@7484
+Giovanni (1360-1429)
+
+@7485
+Galeazzo II (1320-1378)
+
+@7486
+Gian Galeazzo (1351-1402)
+
+@7487
+Hawkwood (????-1394)
+
+@7488
+Frederick III (????-????)
+
+@7489
+Petrarch (1304-1374)
+
+@7490
+Charles IV (1316-1378)
+
+@7491
+Ruprecht (1352-1410)
+
+@7492
+Leopold III (1351-1386)
+
+@7493
+Berthold (????-1384)
+
+@7494
+Wilhelm (????-????)
+
+@7495
+Charles V (1337-1380)
+
+@7496
+Du Guesclin (1320-1380)
+
+@7497
+Nicole Oresme (1320-1382)
+
+@7498
+Haakon VI (1339-1380)
+
+@7499
+Olaf (1370-1387)
+
+@7500
+Valdemar Atterdag (1317-1375)
+
+@7501
+Edward III (1312-1377)
+
+@7502
+The Black Prince (1330-1376)
+
+@7503
+Wycliffe (1320-1384)
+
+@7504
+Chaucer (????-1400)
+
+@7505
+Enrique II (1333-1379)
+
+@7506
+Juan (????-????)
+
+@7507
+Joao I (1357-1433)
+
+@7508
+Henry the Navigator (1394-1460)
+
+@7509
+Jianwen Emperor (1383-1402)
+
+@7510
+Jalal al-Din (????-1231)
+
+@7511
+Ezzelino (1194-1259)
+
+@7512
+Yongle Emperor (1360-1424)
+
+@7513
+Ariq Boke (????-1266)
+
+@7514
+Ninagawa Chiun (????-1448)
+
+@7515
+Joinville (1225-1317)
+
+@7516
+Sayyidi (????-1231)
+
+@7517
+Rahman (????-1246)
+
+@7518
+Longespee (1212-1250)
+
+@7519
+Deschamps (1346-1406)
+
+@7520
+Froissart (????-????)
+
+@7521
+Chandos (????-1370)
+
+@7522
+Percy (1364-1403)
+
+@7523
+d'Ailly (1350-1420)
+
+@7524
+Stethaimer (1360-1432)
+
+@7525
+Schiltberger (????-????)
+
+@7526
+Spinello (1333-1410)
+
+@7527
+Howely (????-????)
+
+@7528
+Pisani (????-1380)
+
+@7529
+Carlo Zeno (????-????)
+
+@7530
+Hunyadi (1387-1456)
+
+@7531
+Skanderbeg (????-1468)
+
+@7532
+Sinan (????-????)
+
+@7533
+you
+
+@7533.1
+you
+
+@7533.2
+you
+
+@7533.3
+you
+
+@7533.4
+you
+
+@7533.5
+you
+
+@7533.6
+you
+
+@7533.7
+you
+
+@7534
+my lord
+
+@7534.1
+{021e0201}
+
+@7534.2
+Your Majesty
+
+@7535
+me
+
+@7535.1
+me
+
+@7535.2
+I
+
+@7535.3
+I
+
+@7535.4
+I
+
+@7535.5
+me
+
+@7535.6
+I
+
+@7535.7
+me
+
+@7535.8
+me
+
+@7536
+Japan
+
+@7536.1
+North China
+
+@7536.2
+South China
+
+@7536.3
+the Kunlun
+
+@7536.4
+the steppe
+
+@7536.5
+India
+
+@7536.6
+Central Asia
+
+@7536.7
+West Asia
+
+@7536.8
+Egypt
+
+@7536.9
+Africa
+
+@7536.10
+the Balkans
+
+@7536.11
+Rus
+
+@7536.12
+France
+
+@7536.13
+England
+
+@7536.14
+the Pacific
+
+@7536.15
+the East China Sea
+
+@7536.16
+the South China Sea
+
+@7536.17
+the Bay of Bengal
+
+@7536.18
+Southeast Asia
+
+@7536.19
+the Arabian Sea
+
+@7536.20
+the Red Sea
+
+@7536.21
+the Black Sea
+
+@7536.22
+the Mediterranean
+
+@7536.23
+the Baltic Sea
+
+@7536.24
+the North Sea
+
+@7536.25
+the Atlantic
+
+@7536.26
+the Sea of Japan
+
+@7536.27
+Siberia
+
+@7536.28
+Germany
+
+@7536.29
+Italy
+
+@7536.30
+Iberia
+
+@7536.31
+Korea
+
+@7536.32
+my homeland
+
+@7538
+There is no princess available for marriage.
+
+@7539
+There is no general available for marriage.
+
+@7540
+From now on I will serve {02850201} with {0210}, harder than ever.
+
+@7541
+Father, thank you for all your care over the years. I will surely be happy with Lord {021e0201}.
+
+@7541.1
+Father, thank you for raising me. From now on I will live together with my husband.
+
+@7541.2
+Father... Even when I am married, please do not be too lonely. I will surely be happy.
+
+@7542
+There is no general to dismiss.
+
+@7543
+Do it
+
+@7544
+So my service was not enough... Farewell...
+
+@7544.1
+I cannot understand your thinking, {C6}. Dismissed so suddenly... what am I to do from tomorrow?
+
+@7544.2
+How heartless. So I am of no use to you now. I suppose I will look for another post...
+
+@7544.3
+I had no time to prove my loyalty, and this is the thanks I get. I cannot go on like this.
+
+@7545
+Why must this happen to me? I have been loyal to you...
+
+@7545.1
+So all my loyal service meant nothing.
+
+@7546
+A banquet cannot be held without a consort or a general.
+
+@7547
+There is not enough gold to pay for a banquet.
+
+@7548
+A banquet cannot be held unless the ruler is in a city.
+
+@7549
+The ruler has already acted.
+
+@7550
+Old friend, my daughters have grown up lovely, have they not?
+
+@7550.1
+Old friend, is there none among my daughters who pleases you?
+
+@7551
+Yes, they have all grown up beautiful. Wherever they marry, they will be a consort to be proud of.
+
+@7551.1
+All the women of {02850202} are beautiful. I could never choose.
+
+@7551.2
+Well, actually... I have long admired Lord {0210}...
+
+@7551.3
+In {02860202} everyone says how beautiful {0210} is.
+
+@7551.4
+If I may say so, Lord {0210} is the most popular among my comrades.
+
+@7551.5
+Forgive me, but there is someone I have already set my heart on.
+
+@7551.6
+I wondered what you would ask... I cannot speak of such things...
+
+@7551.7
+I live on the battlefield. Forgive me, but I have no interest in women.
+
+@7552
+Old friend, what should our nation aim for from now on?
+
+@7552.1
+Old friend, how do you see the future of {02850201}?
+
+@7552.2
+Old friend, what course should our nation take now?
+
+@7553
+{C7}, what should {02860201} aim for from now on?
+
+@7553.1
+{C7}, what course should {02860201} take now?
+
+@7554
+First, expand the cities and secure enough housing for many people to live in.
+
+@7554.1
+Funds seem to be running short. How about developing the towns to end that worry?
+
+@7554.2
+I am uneasy about our food stores. How about increasing the fields and pastures?
+
+@7554.3
+Our troops are too few. I think we should build more villages and put our effort into raising soldiers.
+
+@7554.4
+A nation cannot be governed without talent. How about recruiting people actively?
+
+@7554.5
+Befriend the far, attack the near. How about sending envoys and allying with distant countries?
+
+@7554.6
+There is only war! Leave the vanguard to me and I will surely win a great victory.
+
+@7554.7
+Our nation is still small. We must build up our strength through domestic affairs.
+
+@7554.8
+Removing one harm matters more than adding one benefit. Do not go on campaign, but strengthen affairs at home.
+
+@7554.9
+To expand our territory, we need campaigns. But we should refrain from needless slaughter.
+
+@7554.10
+It is a banquet, so let us not be stiff. Let us make it a lively one!
+
+@7554.11
+Let us work to spread the Lama faith. Then happiness will come to the people as well.
+
+@7554.12
+Spread Christianity. Let as many people as possible learn the teachings of the Bible.
+
+@7554.13
+Only by having children and raising fine heirs will the nation's future be bright. Hold more banquets!
+
+@7554.14
+You should also tour your domain on your own two feet.
+
+@7554.15
+If we develop our culture, the nation will prosper, and the people's lives will prosper even more.
+
+@7554.16
+The first strike wins! The way to win a war is to attack before other nations build their strength!
+
+@7555
+If we develop our culture, the nation will prosper, and the people's lives will prosper even more.
+
+@7555.1
+The first strike wins! The way to win a war is to attack before other nations build their strength!
+
+@7556
+Old friend, what do you do with your days of rest?
+
+@7557
+{C7}, how have you been lately?
+
+@7558
+I enjoy going shopping with my wife {028402012531}, and the like.
+
+@7558.1
+Old as I am, I cannot rest all the time. I look after my grandchildren.
+
+@7558.2
+I hear the biwa is in fashion lately, so I mean to learn it when I find the time.
+
+@7558.3
+I think it helps in commanding troops, so I go hawking and the like.
+
+@7558.4
+I read the stars to divine this nation's future.
+
+@7558.5
+I have been tired lately, so I put rest first.
+
+@7558.6
+I am a person with no hobbies at all. There is nothing worth mentioning.
+
+@7558.7
+There is much I want to do, but I can hardly find the time.
+
+@7559
+On sunny days I till my own field, and on rainy days I spend my time reading.
+
+@7559.1
+I sweat on my brow beside the farmers and learn about building a nation.
+
+@7559.2
+I tour many markets and study trade.
+
+@7559.3
+I visit the old ruins of {02860201} to study architecture.
+
+@7559.4
+I sometimes stay up all night arguing with scholars about how to develop culture.
+
+@7559.5
+To sharpen my eye for people, I try to meet all kinds of them.
+
+@7559.6
+Lately I am absorbed in the "Kokin Wakashu". Poetry does soothe the heart.
+
+@7559.7
+I spend my days reading at leisure.
+
+@7560
+For discipline of body and mind, I stand under a waterfall day and night.
+
+@7560.1
+I drill with the naginata to prepare for the coming war.
+
+@7560.2
+I am studying martial arts. Shall I teach you too, {C7537}?
+
+@7560.3
+The other day I trained my body at sumo. For a man, hunting and sumo are the finest pastimes.
+
+@7560.4
+Lately I have been reading the Tales of King Arthur. I would love to win glory like the Knights of the Round Table.
+
+@7560.5
+I am drilling the troops. My speed in commanding them is getting sharper.
+
+@7560.6
+I am drilling the troops. On the battlefield I will win a great victory with a charge.
+
+@7560.7
+I am training in archery. With the bow, I will yield to no one on the battlefield.
+
+@7560.8
+I am studying siege warfare. I will take any castle, however strong.
+
+@7560.9
+There is no telling when war will come, so I keep my body trained every day.
+
+@7561
+To sharpen my eye for people, I try to meet all kinds of them.
+
+@7561.1
+So as not to be shamed when I serve as an envoy, I go to the {C7562} to learn etiquette.
+
+@7561.2
+I am studying fire tactics for the battlefield. With fire I will do enormous damage to the enemy camp.
+
+@7561.3
+I am studying surprise attacks. I will strike the enemy with an ambush.
+
+@7561.4
+I am studying the thought of the Hundred Schools. I would like to become a great strategist like Sun Tzu.
+
+@7561.5
+To gain a broad education, I have books from many lands sent to me and read them.
+
+@7562
+temple
+
+@7562.1
+temple
+
+@7562.2
+temple
+
+@7562.3
+mosque
+
+@7562.4
+church
+
+@7562.5
+church
+
+@7562.6
+temple
+
+@7563
+Still, talking with you again after so long has cheered me up, {C6}.
+
+@7563.1
+It was good to talk with {C7}. It feels as if the weight on my heart has lifted.
+
+@7564
+It is all thanks to you that I have come this far. I will never lose my head over another woman.
+
+@7564.1
+Before long I will unite the Mongols without fail. {0288021a}... Look forward to that day.
+
+@7564.2
+No enemy can stand before my army now. Later historians will praise me as a hero without equal.
+
+@7564.3
+My fame reaches even distant foreign lands. They say the people of the western countries call me "the Envoy of Tartarus" and fear me.
+
+@7564.4
+I have always been troubled about my birth... {0288021a}, when I look at your face, I feel I could forget everything.
+
+@7564.5
+I hear even the heathens are in awe of my valor and benevolence.
+
+@7564.6
+They call me "Augustus", and even the kings around me look up to me.
+
+@7564.7
+Before my cunning, no one can stand as my enemy.
+
+@7564.8
+My valor on the battlefield is known even in distant lands.
+
+@7564.9
+Enemy generals call me the Lionheart.\pThey flee at once if they meet me on the field.
+
+@7564.10
+My skill with the bow is unmatched under heaven. I have no equal.
+
+@7564.11
+I fight on the battlefield like {C7566}. How I wish you could see me like that.
+
+@7564.12
+I run circles around enemy generals with wits like {C7567}. How I wish you could see me command.
+
+@7564.13
+Government makes all things possible. I want to build a world where all people live in happiness.
+
+@7564.14
+{0288021a}, you are beautiful. Though my country may fall, you alone I will protect to the end.
+
+@7564.15
+I will take {0288021a} with me to the next battle. I will show her how I fight.
+
+@7565
+In my last battle I struck down a monster with a lion's head and an eagle's wings. Bah, it was nothing.
+
+@7565.1
+In my last battle I cut down a black-hooded demon who wielded sorcery. Even I was in danger that time.
+
+@7565.2
+On the island I reached in my last campaign, there lived talking animals, and they entertained me. My fame rings across the world, after all.
+
+@7566
+Asura
+
+@7566.1
+a wolf
+
+@7566.2
+a demon
+
+@7566.3
+a lion
+
+@7566.4
+Hercules
+
+@7566.5
+Lancelot
+
+@7566.6
+Caesar
+
+@7566.7
+Minotaur
+
+@7566.8
+a god of war
+
+@7567
+Zhuge Liang
+
+@7567.1
+the Sphinx
+
+@7567.2
+an immortal sage
+
+@7568
+I am glad to hear it. I look forward so much to your tales of glory on the battlefield.
+
+@7568.1
+I am glad to hear your stories. When our country has grown larger, let us go and see all kinds of buildings abroad together.
+
+@7568.2
+Someday I would like to set out for a distant foreign land with you, {021e0201}...
+
+@7568.3
+I am always shut up in the castle, so I am grateful that you tell me such delightful stories.
+
+@7568.4
+Hearing your stories is my only pleasure, {021e0201}.
+
+@7568.5
+I always look forward to your stories, {021e0201}. Please tell me more.
+
+@7569
+You only ever talk about yourself... I wish you would give me a weapon to hang in my room once in a while.
+
+@7569.1
+You only ever talk about yourself... I would be happy if you gave me some pretty craftwork once in a while.
+
+@7569.2
+You only ever talk about yourself... I would be happy if you gave me some rare jewel from across the sea once in a while.
+
+@7569.3
+Your talk is too difficult for me. I would rather hear something more amusing.
+
+@7569.4
+We meet so seldom, and you only tell dull stories. I am bored.
+
+@7570
+All I ask is that you stay well, {C7534}. If anything should happen to you, I could not go on living.
+
+@7570.1
+{C7534}, please take me with you on every campaign. Parted from you, I fear I would go mad.
+
+@7570.2
+The flowers bloomed today, so I amused myself with a poetry contest. I am rather good at it, you know.
+
+@7570.3
+I have grown fond of poetry lately. Every poem I write is of you... Ah, I am too shy to recite them aloud.
+
+@7570.4
+I have grown fond of chess lately. Tonight I shall have your heart in checkmate, too, {C7534}.
+
+@7570.5
+I am reading a biography of Charlemagne now.\pPerhaps you could become a second Charlemagne, {C7534}. Ah, how re-li-a-ble you are.
+
+@7570.6
+Christmas is almost here. I would love to celebrate it with just the two of us. And do not forget my present.
+
+@7570.7
+Oh, you want to hear about me...? I have grown fond of literature lately. Next time, I will tell you about the books I have read.
+
+@7570.8
+Oh, you want to hear about me? I have been studying medicine lately. If you fall ill, please let me nurse you.
+
+@7570.9
+Oh, you want to hear about me? I have taken an interest in painting lately. One day I shall paint your portrait.
+
+@7570.10
+{021e0201}, I enjoyed shopping in town today. Next time I would like to go out with you, {C7534}, just the two of us.
+
+@7570.11
+{021e0201}, today I went into town and watched the people live. They live in peace by your power, {C7534}.
+
+@7570.12
+{021e0201}... I have been growing flowers in the castle garden lately. When they bloom, I want you to be the first to see them, {C7534}.
+
+@7570.13
+{021e0201}, please have some more. Here, say "ah"... Hee hee. You nibbled my finger, too... What a glutton you are, {C7534}.
+
+@7570.14
+Even a queen has her troubles.\pBut you listened to me, {C7534}, and at last I feel well again.
+
+@7571
+My stories are not interesting. I wanted to hear about your great deeds on the battlefield.
+
+@7571.1
+My stories are not interesting... I wanted to hear from you about the building of the towns.
+
+@7571.2
+I want to hear your stories... And you tell me to speak first... How cruel you are.
+
+@7571.3
+You always just pretend to listen.\pA woman is always waiting for one word: "I love you."
+
+@7571.4
+{021e0201}, how cold you are. Do you mean to say that you have nothing to tell the likes of me?
+
+@7571.5
+I like a man who tells a good story. One who would make me laugh when I am bored.
+
+@7571.6
+I was looking forward to your stories today, {C7534}... Do you find me such dull company...? How sad.
+
+@7572
+Hearing your voice is my greatest comfort.
+
+@7572.1
+How peaceful it would be to fall asleep to the sound of your voice.
+
+@7572.2
+{0288021a}, your voice is sweeter and more beautiful than any music. Listening to you, I could forget the passing of time.
+
+@7573
+Forgive me. When I think of the future of {02850201}, I cannot speak of anything cheerful.
+
+@7573.1
+Forgive me. I am not good with new topics of conversation.
+
+@7574
+Treasure is nice, but I would rather have a healthy baby. Hehe.
+
+@7574.1
+This is... the silk clothing I have heard of. I am so happy! Thank you.
+
+@7574.2
+Th-this is Jingdezhen porcelain... {C7534}, thank you for such an expensive gift.
+
+@7574.3
+This is mink fur! Ah, it feels so lovely. I shall use it with care.
+
+@7574.4
+This is Persian glassware! {0288021a} was lost in admiration of its beauty. I will display it in my room at once.
+
+@7574.5
+A lovely gift... Even if it is only a replica for display, weapons are works of art.
+
+@7574.6
+What a beautiful gift. Handicrafts are wonderful, are they not? I feel the pride of a people in them.
+
+@7574.7
+Thank you. Seeing such lovely treasures from foreign lands makes me want to cross the sea and have adventures, too.
+
+@7574.8
+Oh, how beautiful... To receive jewels. I will treasure them.
+
+@7574.9
+Oh, what lovely flowers! And your shy manner as you give them is lovely too.
+
+@7574.10
+Oh, this is the {C7575} I wanted! I will try it at once.
+
+@7574.11
+To receive such rare goods from foreign lands... {C7534}, thank you.
+
+@7575
+aromatic wood
+
+@7575.1
+incense
+
+@7575.2
+perfume
+
+@7576
+A gift? I am not much interested in things. Please tell me about the books you have read instead.
+
+@7576.1
+I am not much interested in things. Please use that money to give medicine to the people.
+
+@7576.2
+Please do not spend so much money on me. Happiness and art cannot be bought with money.
+
+@7576.3
+Th-this... Is it not the same as the dress you gave me before?
+
+@7576.4
+I am happy... But I would be happier still if you asked me what I like.
+
+@7576.5
+Trying to win my heart with things... I have thought you were acting strangely of late. Is there another woman you like?
+
+@7576.6
+However costly the gift, it looks hollow to my eyes.
+
+@7576.7
+{021e0201}! This work of art is a fake! Trying to win my heart with such a thing... Oh, how vexing!
+
+@7576.8
+You mean to win my favor with things. I am too appalled to speak.
+
+@7576.9
+{C7534}... I am sorry, but I do not really understand its value.
+
+@7577
+...I, er, I would like you to accept this poem.
+
+@7577.1
+{0288021a}... Even Aphrodite herself would be jealous of your beauty.
+
+@7577.2
+Looking into your eyes, I feel I could be drawn in.\pThe flame in my heart can no longer be quenched.
+
+@7577.3
+The flame of my passion for you will burn my body to ashes...
+
+@7577.4
+O {0288021a}...\pTonight, your beauty drives me quite out of my mind.
+
+@7577.5
+My queen... Not a single day has passed that I did not think of you.
+
+@7578
+Oh, what a lovely song... That you should think so much of me...
+
+@7578.1
+{C7534}, you really have a way with words... I know it is flattery, but your feelings make me happy.
+
+@7578.2
+Ah, {021e0201}... I... I wanted to see you, too...
+
+@7579
+Argh... I cannot go on beating about the bush. {0288021a}, are you free tonight?
+
+@7580
+Oh my, how manly. That is wonderful.
+
+@7581
+We end here. Rest well, all of you, and prepare for tomorrow.
+
+@7581.1
+Today was enjoyable. We shall continue another time.
+
+@7581.2
+I know you all have endless talk to share, but let us close the evening here.
+
+@7581.3
+The feast is at its height, but the night is late. It is time to end it.
+
+@7582
+Let us end here and continue another time.
+
+@7583
+That night...
+
+@7584
+{021e0201}... may I have a little of your time?
+
+@7584.1
+{021e0201}... are you still awake?
+
+@7585
+{0288021a}... what is the matter?
+
+@7586
+A spy named {021e0202} from {02850202} seems to have infiltrated {02860201}.
+
+@7587
+{021e0202} of {02860202} seems to be discontent about something. Perhaps you should find a chance to talk with him.
+
+@7587.1
+The conduct of {021e0202} of {02860202} seems suspicious.
+
+@7588
+The lord of {02860202}, {021e0201}, is\p{C7589}. If you meet him on the battlefield, be careful.
+
+@7588.1
+They say a clever man named {021e0202} serves under {021e0201} in {02860202}. If you meet him on the battlefield, be careful.
+
+@7589
+a mastermind who has buried many foes
+
+@7589.1
+a fierce general who has buried hundreds of foes
+
+@7590
+They say {02850201} has a strange culture called {0210}{C190}. It would surely help our country.
+
+@7591
+I heard that in a City of Medicine, one is more easily blessed with children... I wanted so much to tell you.
+
+@7591.1
+They say that in a City of Water, ships become twice as fast as usual. I came to tell you.
+
+@7591.2
+I heard a rumor that in a City of Granaries there is no more famine. I wanted to tell you.
+
+@7591.3
+I heard a rumor that in a City of Herdsmen there is no more famine. I wanted to tell you.
+
+@7591.4
+I heard that in a City of Soldiers, the morale of the troops rises to its highest. I came to tell you.
+
+@7591.5
+I heard that heroes from all over the world gather in a City of Soldiers. I came to tell you.
+
+@7591.6
+I heard that in a City of Learning, everyone aspires to study, and fine talents grow up. I came to tell you.
+
+@7591.7
+They say that a City of Builders suffers no damage from disasters. I wanted you to know.
+
+@7591.8
+They say that farms and ranches yield more when they are built near a river or a lake. I thought I must tell you.
+
+@7591.9
+I heard that craft workshops earn more when they are built next to a special product. I came to tell you.
+
+@7591.10
+They say that sawmills earn more when they are built near a forest. I wanted you to know.
+
+@7591.11
+To be blessed with children... they say spring is best. Oh, how embarrassing!
+
+@7592
+Thank you for the advice. I always trouble you.
+
+@7592.1
+Ah, thank you. I always rely on what you tell me.
+
+@7593
+It is especially cold tonight... I will rest early and prepare for tomorrow.
+
+@7593.1
+Tomorrow comes early... I will retire for the night.
+
+@7594
+Never mind that, {C7534}... The night is only just be-gin-ning.
+
+@7594.1
+Oh, not at all... To help you conquer the world, {C7534}, I would spare no effort.
+
+@7594.2
+No, no... But I have brought you some flowers I grew. May I stay with you a little longer?
+
+@7594.3
+No, no... But I would like to hear some more about hunting. Do not worry, I will go home when I get sleepy.
+
+@7594.4
+You were so kind to me at the feast, and it made me very happy. I wanted at least to thank you...
+
+@7594.5
+Not at all. But... may I stay here a little longer...?
+
+@7594.6
+Oh... You need not be so reserved. But... the night is still long... May I stay here a little longer?
+
+@7594.7
+{021e0201}... Gratitude is better shown by deeds than by words.
+
+@7595
+Hm? What is this? I... I cannot get up!
+
+@7595.1
+Phew. For some reason I am terribly tired.
+
+@7596
+The night is still long. Shall we talk until the sky grows light?
+
+@7596.1
+Then let us stay up and watch the moon.
+
+@7596.2
+Then I shall tell you a tale until you grow sleepy.
+
+@7597
+Tonight we feast. A toast to everyone's health and the prosperity of {02850201}!
+
+@7597.1
+Today I have had rare dishes prepared. I want you all to enjoy yourselves to your heart's content.
+
+@7597.2
+To thank you all for your loyal service, I have prepared this banquet. Tonight, forget your duties and enjoy.
+
+@7598
+I thought we needed a chance to talk together, so I set up this banquet. Let us enjoy tonight.
+
+@7598.1
+Without a break now and then, no good work can be done. Forget your duties tonight and enjoy yourselves.
+
+@7599
+{C7}, today we want to enjoy ourselves without reserve.
+
+@7599.1
+{C7}, all of us intend to pledge even greater loyalty.
+
+@7600
+Old friend, thank you for inviting me today. It has been a long time since we shared a cup, just the two of us.
+
+@7600.1
+{C6}, I have no words to thank you for holding a banquet for the likes of me.
+
+@7601
+{C7}, tonight it is just the two of us. Let us talk until dawn.
+
+@7602
+{021e0201}, a feast for just the two of us... How lovely.
+
+@7602.1
+{021e0201}, it is nice to be {C7603} like this, just the two of us.
+
+@7602.2
+{021e0201}, it has been a long time since we spent time alone together.
+
+@7603
+dining
+
+@7603.1
+drinking
+
+@7604
+{021e0201}, thank you for inviting us today.
+
+@7604.1
+{021e0201}... you are fond of it too, aren't you?
+
+@7605
+{021e0201}... may I have a little of your time?
+
+@7605.1
+{021e0201}... are you still awake?
+
+@7606
+{021e0201}, did I keep you waiting?
+
+@7606.1
+{021e0201}, my body feels so warm that I cannot sleep...
+
+@7606.2
+When I came to your room, {C7534}, my chest suddenly felt tight... May I rest here a little?
+
+@7606.3
+{021e0201}, please let me in quickly. I do not want anyone else to see me looking like this.
+
+@7607
+Oh, it is {0288021a}. I was just about to go to bed.
+
+@7607.1
+{0288021a}... what is the matter?
+
+@7608
+{0288021a}, is it? I could not sleep either.
+
+@7609
+I wanted to be near you even a little, and I found myself knocking on your {C7610}.
+
+@7609.1
+I cannot sleep when I think of you...\pI could not stay still, and in the end I came.
+
+@7609.2
+I am glad I came. Now I will not be lonely until dawn.
+
+@7609.3
+I am lonely alone... At least when there is no war, I want to be with you, even a little.
+
+@7610
+door
+
+@7610.1
+door
+
+@7610.2
+door
+
+@7610.3
+door
+
+@7610.4
+door
+
+@7610.5
+door
+
+@7611
+Honestly, you were waiting all along. How cruel you are.
+
+@7611.1
+Really, you looked at me with such ardent eyes at the feast. You are shy, aren't you?
+
+@7611.2
+Ah, {021e0201}, please calm the fire you have lit in me.
+
+@7612
+~
+
+@7612.1
+~
+
+@7612.2
+~
+
+@7613
+Curse you, {0258020b}!
+
+@7614
+Brethren who serve our Lord, let us join hands to defeat the heathens!
+
+@7615
+Agreed. This land was given to us by the Lord and is sacred. We will not let barbarians trample it.
+
+@7616
+With the courage of us knights, we shall destroy them. Form the Crusade!
+
+@7617
+In {027c}, the Pope gathered the kings of Europe and held a council.
+
+@7618
+The outrages of the {0258020b} army have now brought the lands of Europe to the brink of ruin.
+
+@7619
+Kings who serve God! You must take up the sword and defeat these heathens!
+
+@7620
+At this council, I call for a crusade.
+
+@7621
+It is as His Holiness the Pope says. We must fight the barbarians as one.
+
+@7622
+Oh! This is truly a holy war! My army, too, will gladly join this crusade!
+
+@7623
+In response to the invasion by {0258020b}, the European Alliance has been formed.
+
+@7624
+{0258020b} has joined the European Alliance.
+
+@7625
+Curse you, {0258020b}!
+
+@7626
+Allahu Akbar! (God is great!)\p Servants of the one God, take up your swords! It is Jihad, the holy war!
+
+@7627
+In the name of Allah, let us unite and strike down the infidels. Jihad!!
+
+@7628
+In response to the invasion by {0258020b}, the Islamic Alliance has been formed.
+
+@7629
+{0258020b} has joined the Islamic Alliance.
+
+@7630
+Curse you, {0258020b}!
+
+@7631
+Our best course is to join hands with the surrounding countries and stand against them.
+
+@7632
+Kings of the neighboring lands, let us fight together to defend our culture from the barbarian invasion.
+
+@7633
+Yes, a fine plan. We will annihilate them to the last soldier.
+
+@7634
+In response to the invasion by {0258020b}, the East Asian Alliance has been formed.
+
+@7635
+{0258020b} has joined the East Asian Alliance.
+
+@7636
+Curse you, {0258020b}!
+
+@7637
+It has come to this. We must ally not only ourselves but our neighbors to resist them.
+
+@7638
+Brethren, we revere the same Vedic gods and are bound by strong ties. Let us fight together!
+
+@7639
+Quite so. Whoever the enemy may be, we will show no mercy to those who would trample our fertile lands.
+
+@7640
+In response to the invasion by {0258020b}, the South Asian Alliance has been formed.
+
+@7641
+{0258020b} has joined the South Asian Alliance.
+
+@7642
+{C6}, the people have formed a volunteer army and are flocking to our side.
+
+@7643
+The rich of our land, too, are sending us vast donations and food.
+
+@7644
+Oh, I am grateful. With this, we are ready for the war against the {0258020b} army.
+
+@7645
+The stored provisions, money and standing troops of the countries in the {0210} seem to have increased.
+
+@7646
+Oh, the people have formed a volunteer army and are flocking to my side.
+
+@7647
+The rich of our land have sent us vast donations and food, too.
+
+@7648
+With this, we are ready for the war against the {0258020b} army.
+
+@7649
+A while later, in {02860201} of {0258020b}...
+
+@7650
+So the {0210} has at last been formed against our country.
+
+@7651
+Heh heh heh... I have been waiting for this moment.
+
+@7651.1
+I owe {021e0202} a great debt. I have even been made lord of {02860201}, and yet...
+
+@7652
+I will use this chance to become independent, too, and raise my banner against {0258020b}!
+
+@7652.1
+But now that my countrymen are about to rise, I cannot refuse them my strength. {021e0202}, forgive me!
+
+@7653
+{021e0201} of {026b0206} seems to have rebelled and joined the {0210}.
+
+@7654
+Greetings, {021e0201}. I am glad to see you in such good health.
+
+@7655
+Yes. But I hear there was some omen today.
+
+@7656
+Indeed. I was observing the heavens...
+
+@7657
+and it seems a bountiful harvest will come to our country.
+
+@7658
+Is that so? That is good news.
+
+@7659
+As you foresaw, this year will surely bring a good harvest.
+
+@7660
+Greetings, {021e0201}. I am glad to see you in such good health.
+
+@7661
+Yes. But what is today's word from the heavens?
+
+@7662
+I have cast the fortune of your child, {021e0201}.
+
+@7663
+Oh! And the result?
+
+@7664
+Blessed with benevolence. In time he will become a man skilled in governing.
+
+@7665
+Blessed with valor. In time he will become a man skilled in war.
+
+@7666
+Blessed with cunning. In time he will become a man skilled in strategy.
+
+@7667
+That is good news. I look forward to seeing {021e0201} grow.
+
+@7668
+{021e0201}'s politics has risen.
+
+@7669
+{021e0201}'s combat has risen.
+
+@7670
+{021e0201}'s wits have risen.
+
+@7671
+Greetings, {021e0201}. I am glad to see you in such good health.
+
+@7672
+Yes. But tell me, what do the stars say today?
+
+@7673
+Indeed. I was observing the heavens...
+
+@7674
+Signs of misfortune have appeared in the direction of {0210}.
+
+@7675
+What! What does that mean?
+
+@7676
+It is probably a sign that disaster will strike {0210}.
+
+@7677
+I see... The land of {0210} will decline.
+
+@7678
+This may be a good chance to make war.
+
+@7679
+Ah, {C6}! You have come at just the right time.
+
+@7680
+Hm? {C5}, is something the matter?
+
+@7681
+Lately I have grown fond of astrology.\p So I would like to read the stars for {C6}.
+
+@7682
+Oh, how interesting. And what will you tell me?
+
+@7683
+I thought I would read your compatibility with your consorts.
+
+@7684
+Nonsense! What use is such a thing?
+
+@7685
+What are you saying! An heir is a matter of state. It is a ruler's duty.
+
+@7686
+Very well. Go ahead and read them.
+
+@7687
+Yes, then...
+
+@7688
+......
+
+@7689
+Well?
+
+@7690
+Ah! This is...
+
+@7691
+What is it? What did the result show?
+
+@7692
+The consort most compatible with {C6} is...
+
+@7693
+Which one?
+
+@7694
+Lady Lachi!
+
+@7695
+...!
+
+@7696
+Lady Lachi will surely embrace all of {C6}.
+
+@7697
+......
+
+@7698
+...? What is the matter? My readings are very accurate, you know.
+
+@7699
+Hey! You did read it properly, did you not?
+
+@7700
+Of course. I used the very latest scholarly books, you see...
+
+@7701
+Then explain why it comes out that way!
+
+@7702
+Th-that brightest star there represents {C6}...
+
+@7703
+And the lovely star nestled beside it is Lady Lachi...
+
+@7704
+A woman watched the two of them from the shadows.
+
+@7705
+Hehe... {021e0201}, you seem to be doing well.
+
+@7706
+Then tonight's banquet will be with {021e0201}... Blush.
+
+@7707
+One day, {021e0201} visited the Dazaifu Tenmangu shrine while touring the realm.
+
+@7708
+So this is the Tenmangu. I hear it is a shrine dedicated to the god of learning.
+
+@7709
+Yes! It is said to have been built to honor a man named Sugawara no Michizane.
+
+@7710
+What sort of man was Sugawara no Michizane?
+
+@7711
+He was an official at this country's court, excelled in scholarship, and rose high. But he was banished to this place through a political rival's plot.
+
+@7712
+After his death, everyone who took part in the plot was struck dead by lightning, one by one. People at the time feared it was Michizane's curse.
+
+@7713
+For that reason Michizane is also worshiped as a god of thunder.
+
+@7714
+Hmm... Hearing that, this building does feel full of divine power.
+
+@7715
+Lord Michizane, grant your blessings to me as well.
+
+@7716
+{021e0201}'s politics has risen.
+
+@7717
+One day, {021e0201} visited Mont-Saint-Michel Abbey while touring the realm.
+
+@7718
+So this is Mont-Saint-Michel Abbey...\pI hear it is a Christian building.
+
+@7719
+Yes! It is an abbey dedicated to the archangel Michael.
+
+@7720
+For what deeds is this Michael revered by the people?
+
+@7721
+Yes! According to Christian scripture, an angel named Lucifer once led an army and raised his bow against God.
+
+@7722
+Lucifer is commonly called Satan, and it was Michael who struck Satan down with God's sword.
+
+@7723
+So he is a brave messenger of God who vanquished the devil.
+
+@7724
+Yes, and so Michael is also known as the guardian angel of warriors.
+
+@7725
+Hmm... I feel as if courage is welling up in me as well.
+
+@7726
+{021e0201}'s combat has risen.
+
+@7727
+One day, {021e0201} was touring the streets of Baghdad.
+
+@7728
+Oh, what a lively city. I hear this city is the setting of a tale called the Arabian Nights.
+
+@7729
+Yes!
+
+@7730
+They say the Arabian Nights is also called One Thousand and One Nights. Why is that?
+
+@7731
+Yes! It has this origin.
+
+@7732
+Long ago there was a cruel king who kept taking wives, and the morning after each wedding he had her killed to protect the nation's secret treasure.
+
+@7733
+Oh.
+
+@7734
+A woman named Scheherazade devised a plan. Once she became the king's wife, she told him a story each night.
+
+@7735
+The king, wanting to hear the rest, did not execute Scheherazade. After listening to tales for a thousand and one nights, he is said to have given up his cruel ways.
+
+@7736
+That is why the "Arabian Nights" is also called "The Thousand and One Nights".
+
+@7737
+Hmm... That woman was certainly quick-witted. I must follow her example.
+
+@7738
+{021e0201}'s wits have risen.
+
+@7739
+One day, {021e0201} visited the Hindu temple Angkor Wat.
+
+@7740
+So this is Angkor Wat. The carvings on the walls are magnificent.
+
+@7741
+These carvings take as their subject the ancient Indian epic, the Mahabharata.
+
+@7742
+What sort of story is this Mahabharata?
+
+@7743
+Simply put, it is a tale of war between two tribes of ancient India...
+
+@7744
+But the scale of that war is truly grand.
+
+@7745
+How so?
+
+@7746
+A hundred brothers fought five brothers, and the two armies clashed with eight million soldiers combined.
+
+@7747
+Eight million!
+
+@7748
+There is also a weapon called "Agneya"...
+
+@7749
+It fires a shining arrow that burns the enemy to ash, and can even boil away rivers and seas.
+
+@7750
+What! What kind of weapon is that?
+
+@7751
+Well, it appears in legend, so I cannot say what sort of weapon it actually was...
+
+@7752
+Hmm... What a titanic tale of war. It makes me tremble with the urge to fight.
+
+@7753
+{021e0201}'s combat has risen.
+
+@7754
+In {027c}, {0258020b} obtained all the cultural items.
+
+@7755
+In the capital, {026b0206}, a literary revival known as the Renaissance blossomed splendidly.
+
+@7756
+{C6}, the people too rejoice at this flowering of culture.
+
+@7757
+The rise in our literary and artistic activity is truly magnificent.
+
+@7758
+Yes... This prosperity must be unmatched even among foreign lands.
+
+@7759
+This is thanks to {C6}, who protected culture and eagerly introduced new technology.
+
+@7760
+To think our country would flourish so... I am truly honored to serve my lord.
+
+@7761
+But we have not accomplished everything yet.\pFor further advance, I count on your efforts.
+
+@7762
+Yes, my lord!
+
+@7763
+All culture levels in {026b0206} are now at maximum.
+
+@7764
+The gold reserves of {026b0206} are now at maximum.
+
+@7765
+The food reserves of {026b0206} are now at maximum.
+
+@7766
+The standing troops of {026b0206} are now at maximum.
+
+@7767
+The defense of {026b0206} is now at maximum.
+
+@7768
+The loyalty of your generals is now at maximum.
+
+@7769
+That day, {0258020b} held a grand banquet to celebrate the unification of Mongolia.
+
+@7770
+Tonight's feast marks the unification of Mongolia by our tribe. Enjoy yourselves to your heart's content.
+
+@7771
+{C6}, congratulations on the unification of Mongolia.
+
+@7772
+Until now the Mongol people could never band together and form one nation.
+
+@7773
+But at last, under {C6}, unification has been achieved.
+
+@7774
+Yes, but I believe this unification came by the will of Heaven.
+
+@7775
+And the true destiny Heaven has given me is for the Mongols to conquer the world.\pDo you not agree?
+
+@7776
+It is just as you say. To accomplish that great deed, we will not shrink from any road, however full of hardship.
+
+@7777
+Reassuring words. I expect much of your service.
+
+@7778
+That day, {0258020b} held a grand banquet to celebrate the unification of Europe.
+
+@7779
+Tonight is a joyous night celebrating our country's hegemony. Enjoy yourselves to your heart's content.
+
+@7780
+Indeed, I always believed {C6} would surely unify Europe.
+
+@7781
+This is the greatest feat since the coronation of Charlemagne.
+
+@7782
+{C6}, a traveling minstrel wishes to offer a poem in praise of this great feat.
+
+@7783
+Is that so? Then, minstrel, let us hear it.
+
+@7784
+Yes, then, if I may be so bold...
+
+@7785
+Clad in silver armor, with countless knights in train,\nhe rides across the battlefield,\nAlexander come again!
+
+@7786
+The tempered sword of treasure will one day rule the world.\nIn Heaven there is God,\non Earth there is {021e0201}!
+
+@7787
+Hm, a poem worthy of me. Well done, minstrel.
+
+@7788
+By the way, I hear you have traveled to many lands. Tell me of foreign countries.
+
+@7789
+In foreign lands, a country called {0258020b} has grown mighty. It seems it will one day contend with {021e0201} for the hegemony of the world.
+
+@7790
+In foreign lands there is no country as mighty as {0258020b}. The day {021e0201} holds hegemony over the world must be near.
+
+@7791
+I see, I see. In any case, this unification of Europe will only increase our country's power.
+
+@7792
+And for further growth, I intend to strive on. I ask all of you to help me.
+
+@7793
+Yes!
+

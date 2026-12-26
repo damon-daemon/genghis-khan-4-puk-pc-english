@@ -1,0 +1,1413 @@
+@5000
+Two-Field System
+
+@5001
+A farming method of medieval Western Europe. The land is split in two: one half lies fallow, the other grows beans and wheat. It developed into the three-field system.\pEffect: Farming culture +{0210}. Fields yield 1.2 times as much.
+
+@5002
+Three-Field System
+
+@5003
+It replaced the two-field system in medieval Western Europe. The land is split in three, winter field, spring field and fallow, and rotated over three years.\pEffect: Farming culture +{0210}. Fields yield 1.5 times as much.
+
+@5004
+Champa Rice
+
+@5005
+Rice native to Champa (southern Vietnam). It resists drought and ripens early. Combined with late rice, it gave Jiangnan in China two crops a year.\pEffect: Farming culture +{0210}. Two harvests a year (midsummer, autumn) in Japan, China and India.
+
+@5006
+Qimin Yaoshu
+
+@5007
+The oldest surviving Chinese book on farming. It describes how to grow various crops and process foods, at a standard so high that it differs little from present-day techniques.\pEffect: Farming culture +{0210}.
+
+@5008
+Wheeled Plow
+
+@5009
+A plow fitted with wheels, developed for heavy alluvial soil. It already existed in Roman times, but even in the Middle Ages only wealthy farmers owned one.\pEffect: Farming culture +{0210}.
+
+@5010
+Seed Drill
+
+@5011
+A tool for sowing grain seed. Types differ by method: broadcast, row or hill sowing. In India's dry-land farming, row seeders were used.\pEffect: Farming culture +{0210}.
+
+@5012
+Sheepdogs
+
+@5013
+Guard dogs of the pasture. They watched the sheep and protected the ranch's property.\pEffect: Herding culture +{0210}.
+
+@5014
+Mongolian Cattle
+
+@5015
+Cattle native to Mongolia, used for dairy, meat and farm work, and widespread as far as northeast China. Their reddish-brown or yellowish-brown bodies are very resistant to harsh environments.\pEffect: Herding culture +{0210}.
+
+@5016
+Merino Sheep
+
+@5017
+Sheep native to Spain: a large, fine-wooled breed that is also eaten. Rams have horns, ewes do not. With them Spain built a monopoly on wool production.\pEffect: Herding culture +{0210}.
+
+@5018
+Alfalfa
+
+@5019
+A fodder plant native to Persia and Central Asia, rich in protein, minerals and vitamins. The best of all forage grasses, it is called the "queen of forage."\pEffect: Herding culture +{0210}.
+
+@5020
+Horsemanship Manual
+
+@5021
+A work by Xenophon, who served Philip II of Macedon. It is the oldest text on riding and keeping horses.\pEffect: Herding culture +{0210}.
+
+@5022
+Gunpowder
+
+@5023
+A mixture of saltpeter, sulfur and charcoal. A by-product of Tang alchemy, its recipe is recorded in the Northern Song Wujing Zongyao. It was put to use as a weapon under the Jin.\pEffect: Arms culture +{0210}.
+
+@5024
+Siege Tower
+
+@5025
+A tall tower for assaulting castles. Moved up to the walls, it let troops shoot and hurl stones into the castle from its top. Some had an iron-tipped log to batter the walls.\pEffect: Arms culture +{0210}. Siege towers can be recruited.
+
+@5026
+Greek Fire
+
+@5027
+The Byzantine Empire's flamethrower, used to burn the enemy. Being naphtha-based, it was hard to put out. It proved powerful in many wars and terrified foes.\pEffect: Arms culture +{0210}. Flamethrowers can be recruited.
+
+@5028
+Crossbow
+
+@5029
+A kind of bow popular mainly in medieval Europe. Fired with a trigger, it has superb power and range and is easy to use. Its drawback is the time needed to set the bolt on the trigger.\pEffect: Arms culture +{0210}. Crossbowmen can be recruited.
+
+@5030
+Catapult
+
+@5031
+A weapon that hurls stones or arrows by the restoring force of twisted rope bundles or hair. Used in ancient Rome and China, it served long as a siege weapon until cannons appeared.\pEffect: Arms culture +{0210}. Catapults can be recruited.
+
+@5032
+Thunder Crash Bomb
+
+@5033
+A cannon-like weapon. An iron tube is packed with powder and shot, lit, and fired at the enemy. Invented by the Jin, it was adopted by the Mongols and used in their invasions of Japan.\pEffect: Arms culture +{0210}. Gunners can be recruited.
+
+@5034
+Plate Armor
+
+@5035
+Armor of metal plates covering the whole body, developed in response to advances in weapons such as arrows. Excellent protection, but its weight limits mobility.\pEffect: Arms culture +{0210}. Heavy infantry can be recruited.
+
+@5036
+The Art of War
+
+@5037
+The book of Sun Tzu, a military thinker of ancient China, in 13 chapters. Ranging from local tactics to the running of whole states, its rare insight made it a favorite of generals for ages.\pEffect: Tactics culture +{0210}.
+
+@5038
+De Re Militari
+
+@5039
+By the Roman military writer Vegetius, written in the late 4th century. It covers army organization and troop training, and even catapults and signaling.\pEffect: Tactics culture +{0210}.
+
+@5040
+Commentaries on the Gallic War
+
+@5041
+Caesar's account of his campaigns in Gaul. Valued as a key source on the ancient Germans, and also acclaimed as a masterpiece of Latin literature.\pEffect: Tactics culture +{0210}.
+
+@5042
+Parallel Lives
+
+@5043
+By Plutarch of ancient Rome. Also called the "Parallel Lives," it gives the biographies of 23 pairs of Greek and Roman heroes who led similar lives.\pEffect: Tactics culture +{0210}.
+
+@5044
+Hannibal's War
+
+@5045
+The war record of Hannibal, general of Carthage. It describes how, in the Punic Wars against Rome, he led cavalry and elephants over the Alps to invade Italy.\pEffect: Tactics culture +{0210}.
+
+@5046
+Epaminondas' Tactics
+
+@5047
+The battle formations of Epaminondas, general of ancient Greece, called the "oblique order." A deep, dense formation is placed on the left wing, while the center and right are staggered back step by step.\pEffect: Tactics culture +{0210}.
+
+@5048
+Jihad
+
+@5049
+War waged by Muslims to convert unbelievers, translated as "holy war." Warriors who died in it were believed to go straight to paradise.\pEffect: Tactics culture +{0210}.
+
+@5050
+Compass
+
+@5051
+A device that shows direction. One of China's three great inventions, it came into use in the Song era. It greatly improved the safety of voyages and ushered in Europe's Age of Discovery.\pEffect: Sailing culture +{0210}.
+
+@5052
+Lighthouse
+
+@5053
+A structure that shows sea routes with its light. Already built in Hellenistic times; the light of the Lighthouse of Alexandria is said to have been seen from about 56 km away.\pEffect: Sailing culture +{0210}.
+
+@5054
+Astrolabe
+
+@5055
+A multi-purpose astronomical instrument, widely used in the medieval Islamic world and Europe. Besides observing the stars, it served for calendars, astrology and measuring the size of buildings.\pEffect: Sailing culture +{0210}.
+
+@5056
+Astronomy
+
+@5057
+Originally a religious pursuit of reading the will of the gods from the heavens. In the Middle Ages it was studied chiefly in the Islamic world, and used to learn direction and weather for safe sailing.\pEffect: Sailing culture +{0210}.
+
+@5058
+Astrology
+
+@5059
+The study of predicting events from the motion of the heavenly bodies. It influenced medicine and spurred the development of instruments. Its validity went unquestioned until Galileo's time.\pEffect: Sailing culture +{0210}.
+
+@5060
+Stern Rudder
+
+@5061
+A device that steers a ship, introduced to European sailing ships around the 12th century. Handling improved greatly over the old method of turning with oars.\pEffect: Sailing culture +{0210}.
+
+@5062
+Lateen Sail
+
+@5063
+A triangular sail used mostly on Arab ships (dhows), suited to sailing with the wind from the side. It reached Europe through Muslims.\pEffect: Sailing culture +{0210}.
+
+@5064
+Byzantine Architecture
+
+@5065
+The style of Byzantine church buildings, marked by domed roofs and mosaic murals inside. The Hagia Sophia is its best-known example.\pEffect: Building culture +{0210}.
+
+@5066
+Romanesque Architecture
+
+@5067
+A style popular in Western Europe in the 11th-12th centuries, best represented by the cathedrals of Pisa and Worms. Marked by heavy stone walls, dark interiors and round arches.\pEffect: Building culture +{0210}.
+
+@5068
+Castle Architecture
+
+@5069
+Based on the fortification methods of ancient Rome. It kept enemies at bay until cannons came; Constantinople's great walls were deemed impregnable.\pEffect: Building culture +{0210}. Enemies often fail to scale walls. Stronger palaces and gates.
+
+@5070
+Cave Temples
+
+@5071
+Temples cut into sheer rock cliffs. Originating in India, with temples built at Ajanta, Ellora and elsewhere, the style later spread to China and beyond.\pEffect: Building culture +{0210}.
+
+@5072
+Shinden-zukuri
+
+@5073
+A building style used by the Japanese nobility of the Heian era, with many halls joined by corridors. Outside lay a broad garden with a pond, where ceremonies such as dances were held.\pEffect: Building culture +{0210}.
+
+@5074
+Minarets
+
+@5075
+Towers attached to a mosque, the Islamic house of worship. Built in great numbers in the Ottoman Turkish age.\pEffect: Building culture +{0210}.
+
+@5076
+Woodblock Printing
+
+@5077
+A printing method using wooden blocks. Invented in China around the 6th-7th centuries and widespread in the Song era, it also greatly influenced the invention of movable type in Europe.\pEffect: Learning culture +{0210}.
+
+@5078
+Movable Type Printing
+
+@5079
+A printing method using metal-alloy type. Invented by Gutenberg of Germany in the 15th century, it made books common in Europe.\pEffect: Learning culture +{0210}.
+
+@5080
+Neo-Confucianism
+
+@5081
+A school of Confucianism systematized by Zhu Xi, a Confucian scholar of the Southern Song. It later influenced Japanese thought as well.\pEffect: Learning culture +{0210}.
+
+@5082
+Papermaking
+
+@5083
+Invented by Cai Lun of China in the early 2nd century. After the Battle of Talas, Chinese papermakers captured by the Muslims carried it to the West.\pEffect: Learning culture +{0210}.
+
+@5084
+Arabic Numerals
+
+@5085
+Today's numerals. Originating in India, they became an excellent system for calculation once the concept of zero was discovered. They spread to Islam around the 7th-8th centuries, then across Europe.\pEffect: Learning culture +{0210}.
+
+@5086
+Algebra
+
+@5087
+Developed in the medieval Islamic world. The achievements of the Persian mathematician al-Khwarizmi were especially great, and the title of his work gave algebra its name.\pEffect: Learning culture +{0210}.
+
+@5088
+Liber Abaci
+
+@5089
+A treatise on arithmetic and elementary algebra by the Italian mathematician Leonardo. Known as the first book to introduce the Arabic numeral system to the Western world in an organized way.\pEffect: Learning culture +{0210}.
+
+@5090
+Corpus Juris Civilis
+
+@5091
+The great compilation of ancient Roman law, ordered by the Byzantine emperor Justinian. Made up of the Code, the Digest and the Institutes, it became the foundation of modern law in Europe.\pEffect: Learning culture +{0210}.
+
+@5092
+Observatory
+
+@5093
+Facilities for observing the heavens, built mainly in the Islamic world and China. The state observatory at Dadu, the Yuan capital, held instruments like the armillary sphere.\pEffect: Learning culture +{0210}.
+
+@5094
+Natural History
+
+@5095
+A science encyclopedia by the ancient Roman writer Pliny, covering every field: astronomy, geography, botany, medicine and pharmacy. It consists of 37 volumes and 20,000 entries.\pEffect: Learning culture +{0210}.
+
+@5096
+Arabesque
+
+@5097
+Geometric patterns based on plant stems and leaves. A distinctive abstract art that grew up in the Islamic world, which forbids idol worship, it was used for wall decoration and book bindings.\pEffect: Arts culture +{0210}.
+
+@5098
+Fresco Painting
+
+@5099
+A kind of mural painted in watercolor on damp plaster. Known since ancient Near Eastern times, it flourished in the Byzantine Empire and elsewhere.\pEffect: Arts culture +{0210}.
+
+@5100
+Icons
+
+@5101
+A sacred image of Christ, saints or religious scenes, painted or carved on wood, ivory or metal panels. It developed in the Eastern Orthodox Church, centered on the Byzantine Empire.\pEffect: Arts culture +{0210}.
+
+@5102
+Picture Scrolls
+
+@5103
+A scroll in which pictures and text are enjoyed in turn. It reached Japan from China around the 8th century. The Tale of Genji scroll, painted in the 12th century, is highly valued worldwide.\pEffect: Arts culture +{0210}.
+
+@5104
+Mosaics
+
+@5105
+Patterns and pictures made by setting small pieces into a plaster wall. The pieces are stone, shell, glass or pottery. It developed in Byzantine church architecture.\pEffect: Arts culture +{0210}.
+
+@5106
+Cloisonne
+
+@5107
+The art of decorating a metal or ceramic base by firing molten glass onto it. Many masterpieces are found among traditional Russian and Hungarian jewelry.\pEffect: Arts culture +{0210}.
+
+@5108
+Landscape Painting
+
+@5109
+Painting of natural scenery such as mountains and rivers. It developed in China. It is no mere copy of a view but expresses the artist's vision of nature. The works of Gu Kaizhi of the Six Dynasties are famous.\pEffect: Arts culture +{0210}.
+
+@5110
+Khmer Art
+
+@5111
+Art based on Hinduism, Buddhism and other faiths. It flourished in Angkor-period Cambodia, as seen in the grand stone temple Angkor Wat and the sacred city Angkor Thom.\pEffect: Arts culture +{0210}.
+
+@5112
+Pipa
+
+@5113
+An East Asian stringed instrument derived from the lute. It reached Japan around the 8th century. Blind monks famously used it to chant the Tale of the Heike.\pEffect: Arts culture +{0210}.
+
+@5114
+Erhu
+
+@5115
+A bowed stringed instrument of the huqin family. A traditional instrument of the Jiangnan region, it is called the Chinese violin. Its skin of animal or plant material gives it a unique tone.\pEffect: Arts culture +{0210}.
+
+@5116
+Sitar
+
+@5117
+A representative folk instrument of northern India, of the lute family of strings. Its arched metal frets give it a distinctive, wavering tone.\pEffect: Arts culture +{0210}.
+
+@5118
+Morin Khuur
+
+@5119
+A Mongol lute-type stringed instrument, influenced by the Arab bowed fiddle. It gets its name from the horse's head carved at the tip of its neck.\pEffect: Arts culture +{0210}.
+
+@5120
+Lute
+
+@5121
+A stringed instrument of Persian origin that gave rise to many kinds of instruments, including the Islamic oud.\pEffect: Arts culture +{0210}.
+
+@5122
+Balalaika
+
+@5123
+A lute-shaped stringed instrument from Ukraine. It has a triangular body, a flat back and three strings, and is often played to accompany folk dances.\pEffect: Arts culture +{0210}.
+
+@5124
+Bagpipes
+
+@5125
+A wind instrument used mainly by shepherds in Europe and West Asia. It was already known in ancient Rome. The Highland pipes of Scotland are especially famous.\pEffect: Arts culture +{0210}.
+
+@5126
+The Canon of Medicine
+
+@5127
+A work of the Islamic physician Ibn Sina of the 10th-11th centuries. A summation of Greek and Arabic medicine, it became the basic text of Western medicine and is still used in Islamic lands.\pEffect: Medicine culture +{0210}.
+
+@5128
+Pharmacology
+
+@5129
+The study of how medicines are made and act. It developed for medicine, poisons, alchemy and industry.\pEffect: Medicine culture +{0210}.
+
+@5130
+Surgery
+
+@5131
+It developed around the 13th century, mainly in southern Europe, along with human dissection. In those days operations were done not by university doctors but by barbers who also served as town physicians.\pEffect: Medicine culture +{0210}.
+
+@5132
+Shanghan Lun
+
+@5133
+An ancient Chinese medical text by Zhang Zhongjing of the Later Han, arranged and classified by Wang Shuhe of the Western Jin. It sorts all illness into six yin-yang types and describes symptoms and cures.\pEffect: Medicine culture +{0210}.
+
+@5134
+Galen's Medical Works
+
+@5135
+Medical books by Galen of ancient Rome, who studied the body's structure and function by dissecting animals. They became the model for later medicine and were translated into Arabic and other languages.\pEffect: Medicine culture +{0210}.
+
+@5136
+Anatomy
+
+@5137
+Serious study began at the University of Salerno, Italy. In the Renaissance, da Vinci and Michelangelo studied it.\pEffect: Medicine culture +{0210}.
+
+@5138
+Ayurveda
+
+@5139
+Traditional Indian medicine. It has its roots in Hindu doctrine and consists of internal treatment with herbs and spiritual healing such as meditation.\pEffect: Medicine culture +{0210}.
+
+@5140
+Ishinpo
+
+@5141
+Japan's oldest surviving medical book. Tamba no Yasuyori compiled it in the Heian period for Emperor Enyu.\pEffect: Medicine culture +{0210}.
+
+@5142
+Ginseng
+
+@5143
+Native to Korea, China and the Ussuri. The root is used as a sedative and against poor appetite, indigestion and diarrhea, or steeped in liquor as a tonic wine.\pEffect: Medicine culture +{0210}. Consorts bear children more often.
+
+@5144
+Miniatures
+
+@5145
+Fine paintings used to illustrate books. Later they were also painted on jewelry and crafts. They developed in the Islamic world, and Persian works include many masterpieces.\pEffect: Crafts culture +{0210}.
+
+@5146
+Spinning Wheel
+
+@5147
+A machine for spinning thread. It was first used in India in the early 11th century. In China, the silk reeling frame was improved into something close to the modern spinning machine.\pEffect: Crafts culture +{0210}.
+
+@5148
+Alchemy
+
+@5149
+The art of making precious metals from common ones. It had a magical side, using spells, but also contributed to the growth of chemistry.\pEffect: Crafts culture +{0210}.
+
+@5150
+Chinese Alchemy
+
+@5151
+A craft derived from alchemy, aimed at an elixir of immortality. Its use of mercury caused many poisonings.\pEffect: Crafts culture +{0210}.
+
+@5152
+Water-Powered Ore Crusher
+
+@5153
+A machine that uses a water wheel to break ore into small pieces with stamping hammers before it goes into the furnace. It was used in Europe around the 12th century.\pEffect: Crafts culture +{0210}.
+
+@5154
+Dream Pool Essays
+
+@5155
+Essays by Shen Kuo, a statesman of the Song, rich in writing on natural science and crafts. Its subjects, such as the uses of the magnet and the motion of the planets, were advanced for the time.\pEffect: Crafts culture +{0210}.
+
+@5156
+Persian Carpets
+
+@5157
+A luxury carpet native to Persia, made of the finest wool and silk. Decorated with geometric plant patterns, it has many masterpieces from the 15th-17th centuries.\pEffect: Crafts culture +{0210}.
+
+@5158
+Indigo Dyeing
+
+@5159
+A way of dyeing thread and cloth with the leaves and stems of the indigo plant. It began in China and, after the Crusades, spread across Europe by way of Italy.\pEffect: Crafts culture +{0210}.
+
+@5160
+Four-Field System
+
+@5161
+Turnips and fodder are planted in the fallow field of the three-field system, so no land lies idle. Also called Norfolk farming. Begun in 18th century England, it caused a farming revolution.\pEffect: Farming culture +{0210}. Doubles farm output.
+
+@5162
+Chain Pump
+
+@5163
+A device for lifting water for irrigation, powered by animals or people. It was designed to turn slow-walking work animals into usable rotary power.\pEffect: Farming culture +{0210}.
+
+@5164
+Agricultural Treatise
+
+@5165
+A Song Chinese farming book in three volumes: general farming, herding, and silk-raising.\pEffect: Farming culture +{0210}.
+
+@5166
+Cheese
+
+@5167
+Skim milk curdled and fermented. It keeps well and is nourishing, so herding cultures around the world, starting with France, have made it.\pEffect: Herding culture +{0210}.
+
+@5168
+Cashmere
+
+@5169
+A goat native to Kashmir in Tibet. Its hair is the raw material of the luxury fabric called cashmere. The hair also comes in brown and black, but is mostly white.\pEffect: Herding culture +{0210}.
+
+@5170
+Silkie Fowl
+
+@5171
+A fowl raised as livestock. It yields little meat or eggs, but the meat is said to help women's ailments and the eggs to cure lung disease and calm the nerves, so it was prized.\pEffect: Herding culture +{0210}.
+
+@5172
+Fire-Oil Sprayer
+
+@5173
+A flamethrower developed in the Song era. Like Greek fire, it burned naphtha, and it was used to drive back the enemy in sieges and naval battles.\pEffect: Arms culture +{0210}. Flamethrowers can be recruited. They attack harder.
+
+@5174
+Huihui Cannon
+
+@5175
+A secret weapon Kublai Khan had developed to conquer the Southern Song. A siege catapult driven by the weight of stones, with greater force and range.\pEffect: Arms culture +{0210}. Catapults can be recruited. They attack harder.
+
+@5176
+Urban's Cannon
+
+@5177
+A cast cannon that Mehmed II of the Ottoman Turks used to take Constantinople. It could hurl a huge shot of over 600 kg more than 1,600 m.\pEffect: Arms culture +{0210}. Gunners can be recruited. They attack harder.
+
+@5178
+Longbow
+
+@5179
+A bow as long as a soldier is tall. In the hands of skilled troops it is both quick and powerful. The English army used it to great effect in the Hundred Years' War.\pEffect: Arms culture +{0210}. Longbowmen can be recruited.
+
+@5180
+Damascus Steel
+
+@5181
+A sword forged from Indian steel known as wootz, with a pattern like ripples on water. It is famed for its toughness and its superb edge.\pEffect: Arms culture +{0210}. Light and heavy infantry and crusaders can land critical hits.
+
+@5182
+Fire Dragon Rocket
+
+@5183
+A fire arrow developed in Ming China, the first multi-stage rocket in human history. After flying, it launched fire arrows with propellant from inside and burned the enemy away.\pEffect: Arms culture +{0210}. Fire arrows hit twice as hard.
+
+@5184
+Song of Roland
+
+@5185
+A chivalric tale that took shape in France in the 12th century. Set in Emperor Charlemagne's war against the Muslim army, it portrays the exploits of the knight Roland and his tragic death.\pEffect: Tactics culture +{0210}.
+
+@5186
+Tournaments
+
+@5187
+Translated as "mounted jousting," a kind of military training developed in medieval Europe. Knights practiced handling horses and weapons and tactics of attack and defense.\pEffect: Tactics culture +{0210}.
+
+@5188
+Shahnameh
+
+@5189
+A work by the Iranian poet Ferdowsi. A great national epic based on myths and legends, it takes as its theme the tales of the kings from the founding of Iran to the fall of the Sassanid dynasty.\pEffect: Tactics culture +{0210}.
+
+@5190
+Wujing Zongyao
+
+@5191
+A military technology treatise of the Song era. Besides strategy on military organization and border defense, it describes the mixing of gunpowder and flamethrower techniques.\pEffect: Tactics culture +{0210}.
+
+@5192
+Armillary Sphere
+
+@5193
+A Chinese instrument used to observe the heavens and measure the seasons. The one made by Guo Shoujing of the Yuan era is famous. As its observations grew more precise, calendar science advanced.\pEffect: Sailing culture +{0210}.
+
+@5194
+World Map
+
+@5195
+Made in great numbers in Islamic lands, where geography was advanced. Maps of the day carried notes giving practical knowledge for trade and describing how people lived in each region.\pEffect: Sailing culture +{0210}.
+
+@5196
+Galley
+
+@5197
+A galley of Roman origin, improved by the Venetians. Long and slender, with low sides, it has both sails and oars. The enlarged war versions were feared by every nation.\pEffect: Sailing culture +{0210}. Fleets attack harder.
+
+@5198
+Yingzao Fashi
+
+@5199
+An architecture book by the Song engineer Li Jie. Its 36 volumes set design standards for state construction.\pEffect: Building culture +{0210}.
+
+@5200
+Gothic Architecture
+
+@5201
+An architectural style that spread across European countries in the 13th century. Born in France after Romanesque architecture. Marked by tall spires, with stained glass used inside.\pEffect: Building culture +{0210}.
+
+@5202
+Dravidian Architecture
+
+@5203
+The style of Hindu temples in southern India. Rich in dynamic sculptures of Hindu gods such as Shiva.\pEffect: Building culture +{0210}.
+
+@5204
+Summa Theologica
+
+@5205
+By the Italian theologian Thomas Aquinas. A summation of Scholastic philosophy, centered on Christian doctrine and drawing in Aristotelian philosophy and other fields of knowledge.\pEffect: Learning culture +{0210}.
+
+@5206
+The Travels of Marco Polo
+
+@5207
+The account told by the Italian traveler Marco Polo. It describes the lands of Asia he saw on his journey to China, and became the Westerners' source of knowledge about the East.\pEffect: Learning culture +{0210}.
+
+@5208
+Greek Philosophy
+
+@5209
+The philosophy of ancient Greece, represented by Plato and Aristotle. Passed to Europe through Islam. It greatly influenced theology and gave birth to Scholastic philosophy.\pEffect: Learning culture +{0210}.
+
+@5210
+The Divine Comedy
+
+@5211
+A religious epic poem by Dante, forerunner of the Renaissance. In this allegory the author himself, guided by a Roman poet of antiquity, journeys through Hell, Purgatory and Heaven.\pEffect: Learning culture +{0210}.
+
+@5212
+Phags-pa Script
+
+@5213
+A script devised by the Tibetan monk Phags-pa on the order of Kublai Khan. Based on Tibetan script, it was used for official purposes such as edicts, inscriptions and coins.\pEffect: Learning culture +{0210}.
+
+@5214
+Venetian Glass
+
+@5215
+Richly colored glassware. Through the Crusades, Venice learned the Islamic world's advanced glassmaking.\pEffect: Arts culture +{0210}.
+
+@5216
+Stained Glass
+
+@5217
+Windows made of colored glass. Widely used in Gothic churches of the 13th century. Made with themes from Christ and the Bible, they created a mystical interior space.\pEffect: Arts culture +{0210}.
+
+@5218
+Perfume
+
+@5219
+Scented water. At first used for religious purposes, such as sprinkling on sacred vessels. Once the Islamic world invented a method of distilling rose petals, it spread as an adornment for men and women alike.\pEffect: Arts culture +{0210}.
+
+@5220
+Herbal Compendium
+
+@5221
+By the Arab botanist Ibn al-Baytar. It describes 1,400 medicinal herbs, including animal and mineral materials.\pEffect: Medicine culture +{0210}.
+
+@5222
+Medical Aphorisms
+
+@5223
+By Maimonides, physician to Saladin. It describes treatments for asthma and hemorrhoids, poisons, and bathing methods. It also spread to Europe.\pEffect: Medicine culture +{0210}.
+
+@5224
+Salerno Regimen of Health
+
+@5225
+A book on disease prevention made at the University of Salerno, a center of medicine. It holds health maxims such as "A cheerful heart, rest, and a moderate meal keep the doctor away."\pEffect: Medicine culture +{0210}.
+
+@5226
+Eyeglasses
+
+@5227
+Said to have been invented in Italy at the end of the 13th century. In the 14th century Venice, with its thriving glass industry, also grew into a producer of eyeglasses.\pEffect: Crafts culture +{0210}.
+
+@5228
+Philosopher's Stone
+
+@5229
+A substance sought by medieval alchemists, also called the "Elixir." It was believed to turn copper and lead into gold and silver, and to cure every disease.\pEffect: Crafts culture +{0210}. Doubles income from gold or silver as a special product.
+
+@5230
+On Diverse Arts
+
+@5231
+By the German monk Theophilus. A textbook on church decoration techniques. Book I covers painting, Book II glasswork, and Book III metalwork.\pEffect: Crafts culture +{0210}.
+
+@5232
+Tripitaka Koreana
+
+@5233
+Buddhist scriptures with commentaries and histories, written in 13th century Goryeo. Made in prayer for the Mongol army to withdraw. The printing blocks number 80,000 in all.\pEffect: Crafts culture +{0210}.
+
+@5234
+Domesday Book
+
+@5235
+A land register made in the 11th century by order of William I, King of England. It covered the state of all farmland and pasture in the country and made accurate taxation possible.\pEffect: Farming culture +{0210}.
+
+@5236
+Sagas
+
+@5237
+Narrative literature written in medieval Iceland and Norway. These hero tales draw on Norse myth and history, and are also of great value as historical sources.\pEffect: Tactics culture +{0210}.
+
+@5238
+Nanhai Jigui Neifa Zhuan
+
+@5239
+The travel record of the Tang monk Yijing, who went to India by sea and wrote it on his way back to China. A precious source on the India and Southeast Asia of his time.\pEffect: Sailing culture +{0210}.
+
+@5240
+Magna Carta
+
+@5241
+A charter protecting the rights of the nobles. King John of England yielded to their demands and accepted it in the 13th century. Its 63 articles later became the foundation of the English constitution.\pEffect: Learning culture +{0210}.
+
+@5242
+Tapestry
+
+@5243
+A woven wall hanging with pictures. One 70 meters long, showing William I's conquest of England, still exists at Bayeux in France.\pEffect: Arts culture +{0210}.
+
+@5244
+Sweet Flag
+
+@5245
+A medicinal herb of the arum family, found in East Asia and India and used for the stomach. The Mongol campaigns brought it to Europe in the 13th century.\pEffect: Medicine culture +{0210}.
+
+@5246
+Sancai Ware
+
+@5247
+Pottery glazed in white, green and brown. Much of it was made in the Tang era, under the influence of Central Asia. Often shaped as people or animals, it was placed in graves.\pEffect: Crafts culture +{0210}.
+
+@5248
+Fish-Scale Registers
+
+@5249
+Land registers made from the Song era on. They draw the plots of land like the scales of a fish and show who owns them. Zhu Yuanzhang of the Ming applied them to all of China.\pEffect: Farming culture +{0210}.
+
+@5250
+Treatise on Gunnery
+
+@5251
+A book on the military art of making firearms, written in the 14th century by the Goryeo general Choe Mu-seon. The navies of Goryeo and Yi Korea used it to build gunships.\pEffect: Arms culture +{0210}.
+
+@5252
+Romance of the Three Kingdoms
+
+@5253
+A Chinese historical novel completed by Luo Guanzhong at the end of the Yuan. It colors the history of the Three Kingdoms with folk tales, and has been widely loved since the Ming.\pEffect: Tactics culture +{0210}.
+
+@5254
+Astronomical Clock
+
+@5255
+A clock that shows the motions of the heavens by date and time. The one made in the 14th century by the Italian scientist Dondi showed the sun, the moon and five planets.\pEffect: Sailing culture +{0210}.
+
+@5256
+Kitayama Culture
+
+@5257
+The culture that flourished in Japan under Yoshimitsu, 3rd Muromachi shogun. It blends court and warrior culture with Zen and Chinese elements. The Golden Pavilion is its best-known work.\pEffect: Building culture +{0210}.
+
+@5258
+Myriad-Word Memorial
+
+@5259
+A memorial presented to Emperor Renzong in the 11th century by the Song statesman Wang Anshi. It points out misrule and calls for stricter discipline and a reform of finances.\pEffect: Learning culture +{0210}.
+
+@5260
+The Decameron
+
+@5261
+A collection of a hundred short tales by the 14th century Italian writer Boccaccio. It shows human desire laid bare, in a spirit of liberation from the Middle Ages.\pEffect: Learning culture +{0210}.
+
+@5262
+Noh
+
+@5263
+A Japanese musical drama marked by song, dance and masks. Kan'ami and his son Zeami perfected it in the Muromachi era with the support of the shogun Ashikaga Yoshimitsu.\pEffect: Arts culture +{0210}.
+
+@5264
+Canonical Anatomy
+
+@5265
+A medical book by the Islamic physician Ibn al-Nafis. It describes how the blood circulates through the lungs, some 300 years before the West.\pEffect: Medicine culture +{0210}.
+
+@5266
+Paper Money
+
+@5267
+The paper money that was the main currency of the Yuan era. Kublai Khan made it the only currency. Later too much of it was issued, which led to extreme inflation.\pEffect: Crafts culture +{0210}.
+
+@5268
+Wine
+
+@5269
+Liquor made by fermenting grapes. Widely spread across Europe in Roman times. In the Middle Ages it was consumed for church rites and noble feasts.
+
+@5270
+Olive Oil
+
+@5271
+Oil pressed from the olive, a fruit native to the eastern Mediterranean. Greece and others are the main producers. Used for cooking, lamps and many other purposes.
+
+@5272
+Sugar
+
+@5273
+Prized as a medicine in the Middle Ages. From the 17th century, when large-scale production began in the New World, it spread to common people along with tea drinking.
+
+@5274
+Tea
+
+@5275
+Young leaves picked from a tree of the camellia family. Drunk in China since before the Common Era, tea reached Europe in the 17th century. Today there are green, black and Chinese teas, among others.
+
+@5276
+Spices
+
+@5277
+Fruits and seeds of plants such as pepper and mustard. Used in medicine and to preserve food, and later as seasoning. In Europe they were traded at especially high prices.
+
+@5278
+Horses
+
+@5279
+Used for farm work, transport and as weapons of war. In the relay system Genghis Khan spread across his vast domain, tens of thousands of horses carried news swiftly.
+
+@5280
+Elephants
+
+@5281
+Used like chariots in ancient Roman times, and in battle in India and Southeast Asia, too. They also serve as labor, and their tusks fetch high prices as ornaments.
+
+@5282
+Camels
+
+@5283
+First domesticated in Arabia and Iran, then spread across the Middle East. Slower than horses, but hardy in harsh lands, so they served as transport and weapons in the deserts.
+
+@5284
+Salt
+
+@5285
+Used as food and to preserve food. A precious commodity since ancient times; in China successive dynasties held a monopoly on it and kept the profits.
+
+@5286
+Furs
+
+@5287
+Tanned animal skins. Northern Europe is the main producer. Made into bags, shoes and clothing. Highly prized, they became a symbol of the wealth of the powerful.
+
+@5288
+Silk Cloth
+
+@5289
+Cloth woven from silkworm cocoon thread. Its beautiful sheen made it a symbol of the authority of the powerful. Exported in bulk from China to Europe along the route called the "Silk Road."
+
+@5290
+Wool Cloth
+
+@5291
+Cloth woven from sheep's wool. The main clothing of medieval Europe. Made in Flanders and England.
+
+@5292
+Cotton Cloth
+
+@5293
+Cloth woven from cotton thread. India is the main producer. Very durable, it spread throughout the world.
+
+@5294
+Celadon
+
+@5295
+Porcelain with a blue or green tint. Invented in China. Many masterpieces come from the Song and Goryeo.
+
+@5296
+Porcelain
+
+@5297
+Made mainly in China, and flourished especially under the Song. Kiln towns such as Jingdezhen prospered, and the wares were exported to the Islamic world and Europe, prized by kings and nobles.
+
+@5298
+Silverware
+
+@5299
+Used in the Middle Ages for rites and toasts. In Europe it went into relics such as chalices and crosses.
+
+@5300
+Glassware
+
+@5301
+The Middle East is the main producer. Serious production began in places like Sassanid Persia. Later the wares of Venice, which learned the craft from Middle Eastern artisans, became famous.
+
+@5302
+Copper
+
+@5303
+Pure copper is too soft to be a good material, so it is often mixed with tin to make bronze. It can also be mixed with zinc to make brass.
+
+@5304
+Silver
+
+@5305
+Used for coins, jewelry and tableware. Mined in places like Augsburg in southern Germany. Until the New World was found it was always scarce, which spurred the growth of alchemy.
+
+@5306
+Gold
+
+@5307
+For its beauty and permanence, used worldwide for ornaments and coins. Before the New World was found, Africa was the main source, and Japan also exported it to China.
+
+@5308
+Perfume
+
+@5309
+Substances that give off a pleasant scent. Their history is old, and use began with the birth of civilization. Their fragrance intoxicates, and was often used in religious rites.
+
+@5310
+Paintings
+
+@5311
+In Europe most are on religious themes, and Byzantine icons have high artistic value. They did not develop in the Islamic world, which forbids idol worship.
+
+@5312
+Tortoiseshell
+
+@5313
+Made from the shell plates of the hawksbill turtle, and used for combs, hair ornaments and knife handles. Liked as an ornament and sold dear, so great numbers of hawksbills were caught.
+
+@5314
+Amber
+
+@5315
+Fossilized pine resin. Found mainly along the Baltic coast. Popular since antiquity for necklaces and other jewelry; in Japan it was worked into magatama beads.
+
+@5316
+Coral
+
+@5317
+The grown skeleton of coral polyps, found mainly in tropical seas. Prized as a jewel of the sea, it was made into necklaces and other ornaments, small sculptures and reliefs.
+
+@5318
+Jade
+
+@5319
+A green gemstone, prized mainly in the East. By hardness there are two kinds, jadeite and nephrite. Jadeite is used as a gem, nephrite as material for ornaments.
+
+@5320
+Pearls
+
+@5321
+Lustrous beads taken from the pearl oyster. Gathered in Southeast Asia and Ceylon. Used in jewelry since the ancient Orient, and also prized ground into powder as medicine.
+
+@5322
+Ivory
+
+@5323
+The large upper tusks of the elephant. Prized for its beauty and ease of working, as a material for earrings, jewelry and carvings.
+
+@5324
+Timber
+
+@5325
+Used as a daily necessity for houses, tools, ships and fuel. In Europe, northern Europe produced it, and it was a main trade good of the Hanseatic League.
+
+@5326
+Herbal Drugs
+
+@5327
+Drugs and prescriptions of Chinese medicine, established in the Three Kingdoms and Six Dynasties period. Most are made from plants, but about 15% of the ingredients come from animals and minerals.
+
+@5328
+Iron
+
+@5329
+Cheaper and stronger than bronze, so used for farm tools and weapons. The Middle East excelled at smithing, and the swords made in Damascus cut better than any other.
+
+@5330
+{0258020b} has conquered the world!
+
+@5331
+My son {021e0202}, you have achieved your dream of conquering the world. We all congratulate you from our hearts.
+
+@5331.1
+My grandson {021e0202}, you have achieved your dream of conquering the world. We all congratulate you from our hearts.
+
+@5331.2
+My brother {021e0202}, you have achieved your dream of conquering the world. We all congratulate you from our hearts.
+
+@5331.3
+Lord {021e0202}, you have achieved your dream of conquering the world. We all offer you our heartfelt congratulations.
+
+@5331.4
+Lord {021e0202}, you have achieved your dream of conquering the world. We all offer you our heartfelt congratulations.
+
+@5331.5
+{C7}, you have achieved your dream of conquering the world. We all offer you our heartfelt congratulations.
+
+@5332
+Thank you. I never dreamed that a small island nation of the eastern lands would one day unite the world. Seeing your faces here now, I can truly feel it. You have my thanks.
+
+@5332.1
+Thank you, my friends. Across ten thousand miles of western campaigns, through a thousand years... Now the long-held dream is fulfilled. I want to share this joy with you all.
+
+@5332.2
+Thank you. Making our empire's might known to the world is my greatest joy. I thank all my generals for their labors.
+
+@5332.3
+Thank you, my friends. That I sit on this throne I owe to your devotion alone. I am grateful.
+
+@5332.4
+Thank you, my friends. The long, bitter war is over. Today we won the Jihad and showed the world Islam's justice.
+
+@5332.5
+Thank you. That our nation now reigns over the world is due to the loyalty and support of you, my lords. I intend to repay your labors with generous rewards.
+
+@5332.6
+Thank you. This too is owed to you who have supported me. To repay your merit, I shall bestow honored titles upon you.
+
+@5333
+Thanks? What are you saying? Serving one's lord is a vassal's duty. Compared to your hardships, this is nothing.
+
+@5333.1
+Thanks? What are you saying? Serving one's lord is a vassal's duty. Compared to your hardships, this is nothing.
+
+@5333.2
+Thanks? What are you saying? Serving one's lord is a vassal's duty. Compared to your hardships, this is nothing.
+
+@5333.3
+Thanks? You need not say such a thing. To serve one's lord is only a retainer's duty. Compared to the hardships of Lord {021e0202}, it is more than we deserve.
+
+@5333.4
+Thanks? You need not say such a thing. To serve one's lord is only a retainer's duty. Compared to the hardships of Lord {021e0202}, it is more than we deserve.
+
+@5333.5
+Thanks? You need not say such a thing. To serve one's lord is only a retainer's duty. Compared to the hardships of {C7}, it is more than we deserve.
+
+@5333.6
+I am glad indeed to think I helped even a little to realize my son's dream...
+
+@5333.7
+I am glad indeed to think I helped even a little to realize my grandson's dream...
+
+@5333.8
+I am glad indeed to think I helped even a little to realize my brother's dream...
+
+@5333.9
+I am glad indeed to think I helped even a little to realize Lord {021e0202}'s dream...
+
+@5333.10
+I am glad indeed to think I helped even a little to realize Lord {021e0202}'s dream...
+
+@5333.11
+I am glad indeed to think I helped even a little to realize {C6}'s dream...
+
+@5333.12
+Gracious words... This is all the work of the Great Khan's glory.
+
+@5333.13
+Gracious words... This is all the work of the Great Khan's glory.
+
+@5333.14
+Gracious words... This is all the work of the Great Khan's glory.
+
+@5333.15
+Gracious words... I believe this is all the work of the Great Khan's glory.
+
+@5333.16
+Thanks? What are you saying? Serving one's lord is a vassal's duty. Compared to your hardships, this is nothing.
+
+@5333.17
+Thanks? What are you saying? Serving one's lord is a vassal's duty. Compared to your hardships, this is nothing.
+
+@5333.18
+Thanks? What are you saying? Serving one's lord is a vassal's duty. Compared to your hardships, this is nothing.
+
+@5333.19
+Not at all. Our labors hardly merit such praise.
+
+@5333.20
+You are the pride of Islam. All the people will sing your praises.
+
+@5333.21
+You are the pride of Islam. All the people will sing your praises.
+
+@5333.22
+You are the pride of Islam. All the people will sing your praises.
+
+@5333.23
+Truly, Your Majesty is the pride of Islam. All the people will sing your praises.
+
+@5333.24
+Gracious words. It was worth believing in my son.
+
+@5333.25
+Gracious words. It was worth believing in my grandson.
+
+@5333.26
+Gracious words. It was worth believing in my brother.
+
+@5333.27
+Gracious words. It was worth believing in Lord {021e0202} and following him.
+
+@5333.28
+Gracious words. It was worth believing in Lord {021e0202} and following him.
+
+@5333.29
+Gracious words. It was worth believing in {C7} and following.
+
+@5333.30
+Thank you. All of us pledge our unchanging loyalty to my son {021e0202}, now and forever.
+
+@5333.31
+Thank you. All of us pledge our unchanging loyalty to my grandson {021e0202}, now and forever.
+
+@5333.32
+Thank you. All of us pledge our unchanging loyalty to my brother {021e0202}, now and forever.
+
+@5333.33
+Thank you. All of us pledge our unchanging loyalty to Your Majesty, now and forever.
+
+@5334
+Your deeds rival those of Lord Hachimantaro Yoshiie. They will be told to future ages!
+
+@5334.1
+Your deeds rival those of Lord Hachimantaro Yoshiie. They will be told to future ages!
+
+@5334.2
+Your deeds rival those of Lord Hachimantaro Yoshiie. They will be told to future ages!
+
+@5334.3
+Your deeds rival those of Lord Hachimantaro Yoshiie. They shall be told to future ages!
+
+@5334.4
+A feat that shines above all of the past three thousand years of history. Our predecessor would be pleased.
+
+@5334.5
+A feat that shines above all of the past three thousand years of history. Our ancestors would surely be pleased.
+
+@5334.6
+A feat that shines above all of the past three thousand years of history. Father would surely be pleased.
+
+@5334.7
+A feat that shines above all of the past three thousand years of history. Your predecessor would surely be pleased.
+
+@5334.8
+You have done what no one has ever done before. None but you deserves the name of hero.
+
+@5334.9
+You have done what no one has ever done before. None but you deserves the name of hero.
+
+@5334.10
+You have done what no one has ever done before. None but you deserves the name of hero.
+
+@5334.11
+You have done what no one has ever done before. I believe my lord alone deserves the name of hero.
+
+@5334.12
+Now you are king of the world. Your throne too shall become even grander.
+
+@5334.13
+Now you are king of the world. Your throne too shall become even grander.
+
+@5334.14
+Now you are king of the world. Your throne too shall become even grander.
+
+@5334.15
+Now Your Majesty is king of the world. Your throne too shall become even grander.
+
+@5334.16
+As founder of a world empire, the name {021e0202} will be engraved forever in the history of Islam.
+
+@5334.17
+As founder of a world empire, the name {021e0202} will be engraved forever in the history of Islam.
+
+@5334.18
+As founder of a world empire, the name {021e0202} will be engraved forever in the history of Islam.
+
+@5334.19
+As founder of a world empire, the name of Lord {021e0202} will be engraved forever in the history of Islam.
+
+@5334.20
+As founder of a world empire, the name of Lord {021e0202} will be engraved forever in the history of Islam.
+
+@5334.21
+As founder of a world empire, the name of {C7} will be engraved forever in the history of Islam.
+
+@5334.22
+It is we who should be thankful. Just taking part in the world's unification, a feat no hero achieved, is joy enough.
+
+@5334.23
+It is we who should be thankful. Just taking part in the world's unification, a feat no hero achieved, is joy enough.
+
+@5334.24
+It is we who should be thankful. Just taking part in the world's unification, a feat no hero achieved, is joy enough.
+
+@5334.25
+It is we who should be thankful. Just taking part in the world's unification, a feat no hero achieved, is joy enough.
+
+@5334.26
+Ah, what a happy day this is! We must give thanks to God.
+
+@5334.27
+Ah, what a happy day this is! We must give thanks to God.
+
+@5334.28
+Ah, what a happy day this is! We must give thanks to God.
+
+@5334.29
+Ah, what a happy day this is! We must give thanks to God.
+
+@5335
+I, too, am proud of you as your father.
+
+@5335.1
+I, too, am proud of you as your grandfather.
+
+@5335.2
+I, too, am proud of you as your brother.
+
+@5335.3
+I am proud, too, to have served Lord {021e0202}.
+
+@5335.4
+I am proud, too, to have served Lord {021e0202}.
+
+@5335.5
+I am proud, too, to have served {C7}.
+
+@5335.6
+Hearing the people hail you as the invincible Great Emperor, I weep for joy. This is what we long awaited.
+
+@5335.7
+Hearing the people hail you as the invincible Great Emperor, I weep for joy. This is what we long awaited.
+
+@5335.8
+Hearing the people hail you as the invincible Great Emperor, I weep for joy. This is what we long awaited.
+
+@5335.9
+The people hail Your Majesty as the invincible Great Emperor {021e0202}. I weep for joy. We long awaited this.
+
+@5335.10
+{021e0201} is proud to have the emperor of the world's greatest empire as a son.
+
+@5335.11
+{021e0201} is proud to have the emperor of the world's greatest empire as a grandson.
+
+@5335.12
+{021e0201} is proud to have the emperor of the world's greatest empire as a brother.
+
+@5335.13
+{021e0201} is proud to have served Lord {021e0202}, builder of the world's greatest empire.
+
+@5335.14
+{021e0201} is proud to have served Lord {021e0202}, builder of the world's greatest empire.
+
+@5335.15
+{021e0201} is proud to have served {C7}, builder of the world's greatest empire.
+
+@5335.16
+It seems the people revere and fear you as an avatar of Shiva.
+
+@5335.17
+It seems the people revere and fear you as an avatar of Shiva.
+
+@5335.18
+It seems the people revere and fear you as an avatar of Shiva.
+
+@5335.19
+The people revere and fear Your Majesty as an avatar of Shiva.
+
+@5335.20
+I am greatly delighted to have the Great Sultan {021e0202} as my son.
+
+@5335.21
+I am greatly delighted to have the Great Sultan {021e0202} as my grandson.
+
+@5335.22
+I am greatly delighted to have the Great Sultan {021e0202} as my brother.
+
+@5335.23
+I am greatly delighted to have served the Great Sultan {021e0202}.
+
+@5335.24
+Even Alexander the Great only conquered Persia. In comparison you have conquered the whole world. Truly a great hero.
+
+@5335.25
+Even Alexander the Great only conquered Persia. In comparison you have conquered the whole world. Truly a great hero.
+
+@5335.26
+Even Alexander the Great only conquered Persia. In comparison you have conquered the whole world. Truly a great hero.
+
+@5335.27
+Even Alexander the Great conquered no more than Persia. Lord {021e0202} has conquered the whole world. A great hero indeed!
+
+@5335.28
+Even Alexander the Great conquered no more than Persia. Lord {021e0202} has conquered the whole world. A great hero indeed!
+
+@5335.29
+Even Alexander the Great conquered no more than Persia. {C7} has conquered the whole world. A great hero indeed!
+
+@5335.30
+Your father believed it. You were the man born to rule the world.
+
+@5335.31
+Your grandfather believed it. You were the man born to rule the world.
+
+@5335.32
+Your brother believed it. You were the man born to rule the world.
+
+@5335.33
+We believed that Your Majesty was the one born to rule the world.
+
+@5336
+To have become your wife is the joy of my life.
+
+@5336.1
+Your Majesty is now king of the world. You will be busier from now on. Take care of your health, and show your glory to the world for many years to come.
+
+@5336.2
+Let me thank you, too. You gave me this magnificent home, and I was blessed with children as well. I am truly happy.
+
+@5336.3
+My lord is a man among men! I have fallen in love with you all over again.
+
+@5336.4
+As king of the world, your harem will grow larger and you will take more consorts. I think I shall be jealous.
+
+@5336.5
+Your Majesty is king of the world. It still feels like a dream...
+
+@5336.6
+I thank you all as well. You helped His Majesty well and made his dream come true.
+
+@5337
+What kind words. How much your encouragement has saved me! You are my guardian saint!
+
+@5337.1
+Do not worry. My empire is mighty. Search the whole world and you will not find a fool who would defy {02850201}.
+
+@5337.2
+{C173} Compared with my poor life in Mongolia, palace life is a dream. Now I even call myself "We". How embarrassing.
+
+@5337.3
+Is that so? You love me all over again? I look forward to tonight's feast... {C173}
+
+@5337.4
+{C173} Do not worry. You are the only one I love.
+
+@5337.5
+Yes, you have endured much for me. In gratitude, I shall give you the finest dress and jewels in the world.
+
+@5337.6
+And you, too, are an irreplaceable woman to me. Yes, you are truly my goddess.
+
+@5338
+Much remains to be said, but the fine food will go cold. Let us talk later and ask for the feast's opening words.
+
+@5338.1
+Much remains to be said, but the fine food will go cold. Let us talk later and ask for the feast's opening words.
+
+@5338.2
+Much remains to be said, but the fine food will go cold. Let us talk later and ask for the feast's opening words.
+
+@5338.3
+Much remains to be said, but the fine food will go cold. Let us talk later, and please open the feast.
+
+@5338.4
+Much remains to be said, but the fine food will go cold. First, let us ask for the toast.
+
+@5338.5
+Much remains to be said, but the fine food will go cold. First, please give the toast.
+
+@5339
+Well, you have all borne long years of war. Tonight we set ceremony aside. Enjoy yourselves! A toast!
+
+@5339.1
+Oh, so it is. To celebrate the day I became emperor of the world, I name this day National Day... Everyone, a toast!
+
+@5339.2
+Oh, is that so? Then let us thank the eternal Heaven, Mongke Tengri, and pray for our empire's prosperity. A toast!
+
+@5339.3
+Oh, so it is. After this, moments like this, sitting calmly to raise cups together, will be rare. But I shall never forget this joy. Everyone, a toast!
+
+@5339.4
+Yes, so it is. Then, proud warriors and beautiful consorts, let us celebrate together. Glory to our empire!
+
+@5339.5
+Oh, is that so? You have all done well. All our labors are rewarded today, and from tomorrow our nation's bright future begins. In celebration of our glory, a toast!
+
+@5339.6
+Yes. That we are here today is by God's guidance. I thank God and pray blessings upon you all. A toast!
+
+@5340
+Glory!
+
+@5340.1
+Cheers!
+

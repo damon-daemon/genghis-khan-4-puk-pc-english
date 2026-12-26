@@ -1,0 +1,1851 @@
+@9000
+I have had the walls removed.
+
+@9000.1
+The walls have been removed.
+
+@9001
+All the walls are complete.
+
+@9001.1
+All the walls are complete.
+
+@9002
+There is no place where a wall can be built. We abandon the task and wait here for now.
+
+@9002.1
+There is no place where a wall can be built. Mission aborted; waiting here.
+
+@9003
+To work at once. We shall pile stone on stone and raise a wall both strong and splendid.
+
+@9003.1
+Leave it to me. Once this wall stands, it will keep out any enemy from abroad.
+
+@9003.2
+Build walls, and we can keep the enemy from invading.
+
+@9004
+Strong walls are needed to defend our lands. Come, to work!
+
+@9004.1
+I shall take command myself. We will build a splendid wall that will stand forever.
+
+@9005
+Then let us begin tearing down the walls.
+
+@9006
+So the walls here are to come down?
+
+@9007
+{026b0206} will be left in ruins. Is that OK?
+
+@9008
+young lord
+
+@9008.1
+my lord
+
+@9008.2
+Your Majesty
+
+@9009
+you
+
+@9009.1
+you
+
+@9009.2
+you
+
+@9010
+~
+
+@9010.1
+~
+
+@9011
+~
+
+@9011.1
+~
+
+@9011.2
+~
+
+@9012
+~
+
+@9012.1
+~
+
+@9013
+{0258020b} was about to be founded, and {021e0201} was spending busy days...
+
+@9014
+Well now, the time has come at last for us to make our mark on the world.
+
+@9015
+Congratulations.
+
+@9016
+Indeed. By the way, this is the first time we have all been gathered together. I would like each of you to introduce yourself.
+
+@9017
+This is the first time we have all been gathered together. I would like each of you to introduce yourself.
+
+@9018
+Very well. Then let me begin.
+
+@9019
+I, {021e0201}, have some confidence in battle. Expect great deeds of me on the field.
+
+@9019.1
+I am {021e0201}. I have some confidence in battle. Expect great deeds of me on the field.
+
+@9019.2
+I, {021e0201}, have some confidence in domestic affairs. Leave the building of the nation to me.
+
+@9019.3
+I am {021e0201}. I have some confidence in domestic affairs. Leave the building of the nation to me.
+
+@9019.4
+I, {021e0201}, have some confidence in my wits. I hope to serve you with my stratagems.
+
+@9019.5
+I am {021e0201}. I have some confidence in my wits. I hope to serve you with my stratagems.
+
+@9019.6
+I, {021e0201}, am sure of my skill at leading infantry. Expect results from me on the field.
+
+@9019.7
+I am {021e0201}. I am sure of my skill at leading infantry. Expect results from me on the field.
+
+@9019.8
+I, {021e0201}, am sure of my skill with the bow. Expect results from me on the field.
+
+@9019.9
+I am {021e0201}. I am sure of my skill with the bow. Expect results from me on the field.
+
+@9019.10
+I, {021e0201}, am sure of my skill at leading cavalry. Expect results from me on the field.
+
+@9019.11
+I am {021e0201}. I am sure of my skill at leading cavalry. Expect results from me on the field.
+
+@9019.12
+I, {021e0201}, am sure of my skill at leading a fleet. Leave battles at sea to me.
+
+@9019.13
+I am {021e0201}. I am sure of my skill at leading a fleet. Leave battles at sea to me.
+
+@9019.14
+I, {021e0201}, pride myself on a deep knowledge of farming. Leave the clearing of fields to me.
+
+@9019.15
+I am {021e0201}. I pride myself on a deep knowledge of farming. Leave the clearing of fields to me.
+
+@9019.16
+I, {021e0201}, pride myself on a deep knowledge of commerce. Leave trade and the like to me.
+
+@9019.17
+I am {021e0201}. I pride myself on a deep knowledge of commerce. Leave trade and the like to me.
+
+@9019.18
+I, {021e0201}, am versed in construction, and hope to be of use in building our towns.
+
+@9019.19
+I am {021e0201}. I am versed in construction, and hope to be of use in building our towns.
+
+@9019.20
+I, {021e0201}, pride myself on a deep knowledge of culture. I will strive to make this a nation of the first rank in culture.
+
+@9019.21
+I am {021e0201}. I pride myself on a deep knowledge of culture. I will strive to make this a nation of the first rank in culture.
+
+@9019.22
+I, {021e0201}, am skilled at negotiation. I hope to serve as an envoy to foreign lands.
+
+@9019.23
+I am {021e0201}. I am skilled at negotiation. I hope to serve as an envoy to foreign lands.
+
+@9019.24
+I, {021e0201}, am sure of my eye for people. I shall discover men of talent who will be the pillars of this nation.
+
+@9019.25
+I am {021e0201}. I am sure of my eye for people. I shall discover men of talent who will be the pillars of this nation.
+
+@9019.26
+I, {021e0201}, have no talent worth naming, but I mean to do my very best.
+
+@9019.27
+I am {021e0201}. I have no talent worth naming, but I mean to do my very best.
+
+@9020
+You are all most dependable. It gives me heart.
+
+@9021
+Now then, how do matters stand in the lands around us?
+
+@9022
+The two powers of Kamakura and Hiraizumi remain at odds.
+
+@9022.1
+The two great powers of Southern Song and Jin are at odds.
+
+@9022.2
+Genghis Khan of the Mongols, Jamukha of the Jadaran and Toghril Khan of the Keraits...
+
+@9022.3
+The Khmer kingdom of Angkor seems to be flourishing.
+
+@9022.4
+It seems the Muslims have invaded northern India and founded a dynasty.
+
+@9022.5
+As the Abbasids decline, dynasties are springing up on every side.
+
+@9022.6
+Frederick I of the Holy Roman Empire, Philip II of France, Richard I of England...
+
+@9022.8
+The rule of the Kamakura Shogunate seems to have begun to waver.
+
+@9022.9
+The struggle between the Yuan and Southern Song grows fiercer.
+
+@9022.11
+The Mongol army that conquered Dali is now starting to invade this region.
+
+@9022.12
+The Muslim dynasty at Delhi seems to be flourishing.
+
+@9022.13
+The Mongol army has destroyed the Abbasids and built a mighty power in the Islamic world.
+
+@9022.14
+Europe is a land of many rival lords.
+
+@9022.16
+In the Kamakura Shogunate the direct line of the Minamoto died out after three generations, and the Hojo regents seem to hold the power.
+
+@9022.17
+In China, I hear, Jin is on the verge of ruin under the onslaught of the Mongol Empire.
+
+@9022.19
+Dynasties such as the Tran and Pagan are spreading their own influence.
+
+@9022.20
+In India two dynasties, north and south, still stand side by side.
+
+@9022.21
+The Mongol Empire has conquered Central Asia and is pressing hard on the powers of Islam.
+
+@9022.22
+The Holy Roman Empire seems to be in full vigor. Its emperor, Frederick II, is a man of some stature, too.
+
+@9022.24
+The rule of the Muromachi Shogunate seems to be growing stable.
+
+@9022.25
+Zhu Yuanzhang has founded the Ming and, it seems, united China.
+
+@9022.27
+The kingdom of Ayutthaya, which rules Siam, seems to be flourishing.
+
+@9022.28
+In India two dynasties, north and south, still stand side by side.
+
+@9022.29
+A warlord named Timur, who claims descent from Genghis Khan, seems to have founded a nation in Central Asia.
+
+@9022.30
+The war between England and France grows fiercer. England had the upper hand at first, but since Charles V took the throne, France has struck back.
+
+@9023
+Kamakura seems to have the upper hand.
+
+@9023.1
+There is peace for the moment, but fighting is certain to break out again.
+
+@9023.2
+It is thought that one of these three will unite the Mongols.
+
+@9023.3
+Its king, Jayavarman, is reputed to be an excellent ruler.
+
+@9023.4
+The south is still in the hands of the Hindus.
+
+@9023.5
+Among them, Saladin of the Ayyubids, who crushed the crusaders, is the most renowned.
+
+@9023.6
+These three stand out from the rest.
+
+@9023.8
+There is also a rumor that a country on the continent, that of the Mongols, will come to attack.
+
+@9023.9
+Southern Song is fighting well, but nothing is likely to shake the Yuan's advantage.
+
+@9023.11
+Dynasties such as the Tran and Pagan seem to be under pressure as well.
+
+@9023.12
+But it has not gone so far as to unite India.
+
+@9023.13
+Then there is Baybars of the Mamluks, who beat that same Mongol army at Ain Jalut. He, too, is a formidable foe.
+
+@9023.14
+Among them, the Holy Roman Empire and France seem to be flourishing.
+
+@9023.16
+The present regent, Hojo Yasutoki, seems to be a very able man.
+
+@9023.17
+I also hear that Southern Song has joined hands with the Mongol Empire.
+
+@9023.19
+But neither dynasty seems to have the strength to unite the whole region.
+
+@9023.20
+There is also a rumor that the Mongol army is moving into northern India.
+
+@9023.21
+As for the Ayyubids, who rule Egypt, their strength seems to have waned since Saladin's death.
+
+@9023.22
+Meanwhile, in Rus, there are rumors of an invasion by the Tatars.
+
+@9023.24
+Its lord, Ashikaga Yoshimitsu, is still young, but the deputy shogun Hosokawa Yoriyuki and others seem to support him well.
+
+@9023.25
+The Yuan have been driven back to the Mongolian plateau by the Ming, and I doubt they can ever recover their power.
+
+@9023.27
+Meanwhile, the power of the Tran, who rule Dai Viet, seems to be weakening.
+
+@9023.28
+None of the powers seems to have the strength to unite India.
+
+@9023.29
+Timur is a man of fearsome valor. I hear he has yet to lose a battle.
+
+@9023.30
+Poland, too, seems to be making great progress under the good rule of King Casimir the Great.
+
+@9024
+Join hands with one of them, or fight them both... This calls for careful thought.
+
+@9024.1
+While the two great powers fight each other, I would like to extend our own power.
+
+@9024.2
+Hmm, none of the three seems to be an ordinary man. I must not be outdone.
+
+@9024.3
+Hmm, a formidable opponent, it seems. Our nation must not be outdone.
+
+@9024.4
+I see... Then to unite India we must first defeat those two nations.
+
+@9024.5
+Saladin... Even I have heard that name. Not a man I would want for an enemy.
+
+@9024.6
+All three are hailed as heroes. But unless we strike them down, we cannot rule Europe.
+
+@9024.8
+Hmm, an age of upheaval seems to be at hand. We, too, must brace ourselves.
+
+@9024.9
+If the Yuan grow too mighty, it will mean trouble. One way would be to ally with Southern Song and face them together.
+
+@9024.10
+If the Yuan grow too mighty, it will mean trouble. One way would be to ally with Southern Song and face them together.
+
+@9024.11
+Sooner or later the Mongol army is certain to invade this land. We must be well prepared.
+
+@9024.12
+Hmm, then we too must enrich the nation, strengthen the army and be the first to unite India.
+
+@9024.13
+The Mongol army and the Mamluks, strong enemies both. I would rather not make foes of them right away.
+
+@9024.14
+Yes, we too must build up our strength and stand against those nations.
+
+@9024.16
+Do we fight the Kamakura Shogunate head on, or choose some other plan...? This calls for careful thought.
+
+@9024.17
+The power of the Mongol Empire is now immense. To fight it head on would be like facing a wild beast with bare hands. This calls for careful thought.
+
+@9024.19
+Yes, then even a young nation such as ours has every chance to extend its power.
+
+@9024.20
+I would like us to have a firm footing in India before the Mongol invasion begins.
+
+@9024.21
+The power of the Mongol Empire is now immense. We must prepare ourselves well to stand against it.
+
+@9024.22
+The Tatar invasion worries me, but first we must build a solid power in Europe.
+
+@9024.24
+I see. The Muromachi Shogunate seems to have many able people. Our nation must not be outdone.
+
+@9024.25
+Yes, the might of the Ming is like the rising sun. It may be better to avoid open war with them.
+
+@9024.26
+The might of the Ming is like the rising sun. Ally with the Yuan against them, or join hands with the Ming...? This calls for careful thought.
+
+@9024.27
+Hmm, then one way would be to ally with the Tran and face Ayutthaya together.
+
+@9024.28
+Hmm, then our nation might well be the first to unite India.
+
+@9024.29
+Timur... Yes, he is the one man I would not want for an enemy.
+
+@9024.30
+Hmm, so England, France and Poland are the strong ones. We must enrich the nation, strengthen the army and stand against them.
+
+@9025
+The situation around our nation gives no cause for easy hope, but I mean to do my very best. I count on all of you.
+
+@9026
+The situation around our nation gives no cause for easy hope, but I mean to do my very best. I count on you.
+
+@9027
+Yes!
+
+@9028
+...Though in truth you are the only retainer I have, {021e0201}.
+
+@9029
+Do not worry, {C6}. I shall do the work of a hundred men all by myself.
+
+@9030
+I see. I am relying on you.
+
+@9031
+......Oh! Come to think of it, I had no retainers at all.
+
+@9032
+To raise my banner all alone in these troubled times is a lonely thing. But this, too, is the path I chose.
+
+@9033
+Without hesitation, let us go forward.
+
+@9034
+A few days later......
+
+@9035
+I am about to set out on the road to supremacy. What, then, is this loneliness that blows through my heart...?
+
+@9036
+Yes, I shall take a consort! One tied to me by a bond stronger than any other, to whom I can entrust my bloodline.
+
+@9037
+Yes, it is you. You are the one fit to be my consort and walk beside me from now on.
+
+@9038
+I shall support you from the shadows, Lord {021e0201}.
+
+@9039
+Good, now nothing behind me need trouble me. Come, the world awaits me!
+
+@9040
+At last I am the master of a nation. All my devotion to building a country of my own has finally borne fruit.
+
+@9041
+But now that I am king, it is not joy I feel. Something from long ago weighs on my mind. It is...
+
+@9042
+Yes, the one who did not laugh at the dream I told of as a child, but cheered me on. Where can she be now...?
+
+@9043
+I am here... I heard of your rise in the world and came to congratulate you.
+
+@9044
+Oh, this is truly the will of heaven. You are the goddess who grants my wish! From now on, stay at my side and watch over me.
+
+@9045
+What is there to hesitate about? Ever since those days, my dream has been to serve you when you became king.
+
+@9046
+That should be most of the preparations done.
+
+@9047
+......Hm, what is it?
+
+@9048
+Forgive this sudden visit. I came because I heard the talk about you. I would like you to make me your consort.
+
+@9049
+~
+
+@9050
+Do not make me laugh. Enough of your jokes.
+
+@9051
+The more I learned of the world from books, the more I longed to touch the cultures of other lands with my own hands.
+
+@9052
+I was lamenting that I could never cross the world alone, and it was then that I heard about you.
+
+@9053
+{C173} I like you. In return for your wisdom, I shall show you the world.
+
+@9054
+I, show you the world... Hm, interesting. Come with me, then. I will show you everything there is in it.
+
+@9055
+At this vital time, when my future is to be decided, why is my heart in such turmoil? Is it because of that woman?
+
+@9056
+At this rate I shall get nothing done. There is nothing for it: I will go and see her in person.
+
+@9057
+Argh, this is getting me nowhere! I will march in there myself and settle the matter.
+
+@9058
+Ever since we met, I have not been able to stop thinking of you. Will you not be my consort?
+
+@9059
+I love you! If you wish it, I will give you the whole world that I am about to win. So come with me!
+
+@9060
+Since the day I first met you, I too have been unable to forget those burning eyes, and have longed for you. I accept with joy.
+
+@9061
+I understand... With your will that nothing can shake, and a drive like the raging waves, there is nothing you cannot achieve.
+
+@9062
+{C6}, if I may be so bold as to speak...
+
+@9063
+What is it?
+
+@9064
+Of the qualities a king needs, there is just one that you lack.
+
+@9065
+Hm, that I cannot let pass.
+
+@9066
+What on earth is it? Speak.
+
+@9067
+Yes. It is a consort.
+
+@9068
+She would be the support of your heart, and there would be no more worry about an heir.
+
+@9069
+There is some truth in that...
+
+@9070
+Very well. Let us find me a consort.
+
+@9071
+The arrangements have already been made. Please, come in.
+
+@9072
+My name is {0288021a}. I hope we shall be together for many long years.
+
+@9073
+In looks and in manner, I believe she is just as you would wish.
+
+@9074
+Yes. I like her.
+
+@9075
+If that is settled, then on to the wedding. Let us hold it in grand style, together with the founding of the nation.
+
+@9076
+Well, the preparations are more or less complete.
+
+@9077
+Hm, wait a moment...
+
+@9078
+No, please wait, {C9008}. You have no consort.
+
+@9079
+A king without a consort cannot set an example to others.
+
+@9080
+Mm...
+
+@9080.1
+I-Is that so...
+
+@9080.2
+Y-Yes...
+
+@9080.3
+I-I see.
+
+@9081
+Since ancient times man and woman, as a single pair... (on and on)......
+
+@9081.1
+To begin with, {C9008}, when it comes to women, you... (on and on)......
+
+@9081.2
+O God. What a state of affairs... (on and on)......
+
+@9081.3
+If you cannot make even one woman happy, how can you unite a nation and the hearts of its people... (on and on)......
+
+@9081.4
+It is the heart that counts, not the face. Even if you have no confidence in yourself... (on and on)......
+
+@9081.5
+What is to become of you like this, {C9008}! You have always been... (on and on)......
+
+@9082
+(Good grief, here we go again...)
+
+@9082.1
+(Another sermon. They go on so long...)
+
+@9082.2
+(I hope it is over by nightfall...)
+
+@9083
+All right, all right. Do as you please.
+
+@9084
+As you wish. (Heh heh, it worked...)
+
+@9086
+What!? So this was your plan from the very start.
+
+@9087
+Yes. But only out of concern for you, {C9008}. I am prepared to take the blame.
+
+@9088
+You got the better of me. And I could not bear another sermon. Ha ha ha...
+
+@9089
+There is something I would like to discuss with you in private...
+
+@9090
+What might it be?
+
+@9091
+When I went into town the other day, a hooded fortune-teller said to me: "Seek the woman who bears the four stars."
+
+@9092
+When I went into town the other day, a masked man who called himself a diviner said to me: "Seek the woman from where the wind comes."
+
+@9093
+When a king takes as his consort a woman with moles in the shape of a cross on the back of her hand, he said, that king will gain luck enough to hold the world in his grasp.
+
+@9094
+If the nation is a cloud, he said, the one who guides its course is a woman called the Windborne, who has a row of moles by her lips.
+
+@9095
+Oh, how very strange...!?
+
+@9096
+Please wait. The daughter of someone I know is exactly as you say.
+
+@9097
+Is that so! Bring her here at once.
+
+@9098
+{C9008}, this is the young lady.
+
+@9099
+Forgive me for being so sudden, but will you be my consort?
+
+@9100
+Yes, with pleasure. Ah......!?
+
+@9101
+Hm?
+
+@9102
+Oh.........
+
+@9103
+Ha ha ha ha. That voice! You are the fortune-teller I met that day.
+
+@9104
+Ha ha ha ha. That voice! You are the diviner I met that day.
+
+@9105
+What did you say!?
+
+@9106
+W-Well? Whatever do you mean? (Gulp)
+
+@9107
+How amusing. I like you. Stay with me until your fortune-telling proves true.
+
+@9108
+{C9008}! Lately your mind is elsewhere, whatever I say to you.
+
+@9109
+How can you be the master of a nation like that?
+
+@9110
+Forgive me. The truth is, I want to take a consort...
+
+@9111
+Aha, so you are lovesick.
+
+@9112
+This is one thing that force will not win. Tell her honestly how you feel. The rest God alone knows.
+
+@9113
+Why, if that is all, it is simple. Go to her and stake everything on one throw.
+
+@9114
+True, this is no time to go on brooding...
+
+@9115
+What can I do for you?
+
+@9116
+Since I met you I have not been able to do a thing. I have never felt like this before. Will you be my consort?
+
+@9117
+Oh, I am honored... I have been waiting for someone like you.
+
+@9118
+To win a nation and a consort at the same time! This is truly a happy day.
+
+@9119
+My advice seems to have worked. Leave things to me from now on, too. Wahaha...
+
+@9120
+Enter a name: {0210}
+
+@9121
+(Up to {0210} letters)
+
+@9122
+To start with a new ruler, first place the city that will be your base.
+
+@9123
+Would you like advice on where to place the city?
+
+@9124
+Then I, Yelu Chucai, shall tell you a few points to bear in mind.
+
+@9125
+First, choose land with wide plains, so that many facilities can be built.
+
+@9126
+It goes without saying that land with many special products is good, too.
+
+@9127
+Note in particular that you cannot recruit cavalry unless there are horses among the special products within the city's domain.
+
+@9128
+Do not forget, either, that if you place the city in a land crowded with many powers, you risk being invaded from the very beginning.
+
+@9129
+Those are more or less the points to bear in mind.
+
+@9130
+If you like, I can have some actual examples of locations shown to you. What do you say?
+
+@9131
+See examples of where to place the city?
+
+@9132
+Then place your city, bearing in mind the points I have mentioned.
+
+@9133
+Then I shall have others show you examples of where to place the city.
+
+@9134
+I am John, known as the greatest king in the history of England.
+
+@9135
+If you ever play England in Scenario 1, you would do well to give up on my brother early and make me king.
+
+@9136
+Hold on there!
+
+@9137
+B-Brother!!
+
+@9138
+Really! Take my eyes off you for one moment and you are up to no good.
+
+@9139
+Besides, today we are here to show good places for a city.
+
+@9140
+O-Of course I know that. That is why I was going to show one myself...
+
+@9141
+Then hurry up and show it.
+
+@9142
+Y-Yes, I understand. Let me see, if it were me......
+
+@9143
+Ah, here! This is a fitting place to raise the banner of a new kingdom.
+
+@9144
+Fool! What do you mean to do at the far end of a desert!!
+
+@9145
+Eek!
+
+@9146
+Here! This is a fitting place to build a city.
+
+@9147
+Oh, a scenic spot surrounded by rivers and lakes.
+
+@9148
+Yes, and that makes it well suited to farming.
+
+@9149
+You can build a port within the domain, and it yields various special products.
+
+@9150
+If you want to start in Europe, this is the best place.
+
+@9151
+Place the city here?
+
+@9152
+Hmm, you do not care for it? Then take a look at another place.
+
+@9153
+I am Gessler, the great bailiff of Switzerland. Today I shall teach you in person where to place a city.
+
+@9154
+This place is rather good.
+
+@9155
+It is surrounded by mountains and desert, so the land is by no means rich, but it is blessed with special products.
+
+@9156
+It is fairly far from other powers, so you can take your time over domestic affairs at first.
+
+@9157
+Well? You will not easily find a place as good as this.
+
+@9158
+What!? You will not listen to what I say? Unforgivable! The whip for you!
+
+@9159
+Argh, you wicked bailiff! Up to no good again.
+
+@9160
+Ugh, you are the peasant from that time... Guh!
+
+@9161
+I am Marco Polo, merchant of Venice and great traveler.
+
+@9162
+Let me show you a place to put your city.
+
+@9163
+This area in the Ganges basin is rather good.
+
+@9164
+With its fertile soil and plentiful special products, you should be able to keep the nation strong and rich.
+
+@9165
+Another advantage is that the powers around it are not so very strong.
+
+@9166
+What do you say to building your kingdom here?
+
+@9167
+It is not to your liking? Then please look at the next place.
+
+@9168
+Then let me tell you, for I am well versed in the affairs of many lands.
+
+@9169
+What do you say to this place?
+
+@9170
+The best thing about it is that it yields gold as a special product.
+
+@9171
+The countries around it have a very fine culture, too, so by trading with them you can easily raise your own.
+
+@9172
+But as it is surrounded by strong nations, be prepared for the danger of an early invasion.
+
+@9173
+It is not to your liking? Then please look at the next place.
+
+@9174
+They say that if you have the culture item called Ginseng, you are more likely to be blessed with children. Oh my, how embarrassing...
+
+@9175
+......What? That is not what we are here for today?
+
+@9176
+Where to place the city? It sounds a bit dull, but I suppose it cannot be helped.
+
+@9177
+How about here?
+
+@9178
+The land is open, and it has a fair number of special products.
+
+@9179
+Best of all, you can recruit Mongol cavalry. That is a big plus.
+
+@9180
+Well, will you take this one?
+
+@9181
+Oh, what a pity. Then look at the next place.
+
+@9182
+Hello. I am Yesui, and I will show you a place to put your city.
+
+@9183
+Hello, I am her little sister Yesugen. Tell me, sister, where would be good?
+
+@9184
+Really, you turn up even when nobody calls you.
+
+@9185
+Sister, how about somewhere around here?
+
+@9186
+Really, you never listen to a word I say. Oh, this is the island of Borneo.
+
+@9187
+It feels just like a tropical island.
+
+@9188
+Here you are quite far from the other powers, so there is no fear of being invaded.
+
+@9189
+On the other hand, it is hard for you to invade them, too. Well, it may be good for people who like to take their time.
+
+@9190
+So it is for the easygoing. Well, will you take this one?
+
+@9191
+Oh, what a pity. That is the end of the places we have to show you.
+
+@9192
+Now bear in mind what we have told you, and place your city wherever you like.
+
+@9193
+{0258020b} is defeated by {0258020c} and destroyed
+
+@9194
+{0258020b} submits to {0258020c} and becomes part of it
+
+@9195
+{0258020b} falls as its royal line dies out
+
+@9196
+{021e0202} becomes the new ruler of {0258020b}
+
+@9197
+{0258020b}: {021e0201} cedes the throne to {021e0202}
+
+@9198
+{021e0201} breaks from {0258020b} and founds {0258020c}
+
+@9199
+{0258020b} makes {0258020c} its vassal
+
+@9200
+{0258020b} builds {026b0206} in {02900206}
+
+@9201
+A kurultai in Mongolia chooses Ogedei as successor
+
+@9202
+Yoritomo becomes shogun and opens the Kamakura Shogunate
+
+@9203
+Sorbon of France founds the University of {021e0201}
+
+@9204
+Sorbon of France founds the Sorbonne
+
+@9205
+Alexander, a general of Rus, distinguishes himself at the Battle of the Neva
+
+@9206
+Jingnan Campaign: Zhu Di ousts the Jianwen Emperor, becomes the Yongle Emperor
+
+@9207
+The Order of the Garter is founded in England
+
+@9208
+Yoritomo of Japan destroys the Oshu Fujiwara and becomes shogun
+
+@9209
+The Mongols subdue the neighboring tribes and unite the steppe
+
+@9210
+France settles its feud with England and sets out to conquer Europe
+
+@9211
+The Byzantine Empire takes Venice and regains its strength
+
+@9212
+Kamakura makes {026b0206} its foothold on the continent
+
+@9213
+The Yuan destroy Southern Song and at last hold all of China
+
+@9214
+Southern Song retakes Dadu and ends the Yuan threat to China
+
+@9215
+England takes Paris and gains a base for its advance into Europe
+
+@9216
+With Jin beaten, the Mongol Empire sets out to conquer the continent
+
+@9217
+Jin, driven to the wall, begins to strike back at the Mongols
+
+@9218
+The Holy Roman Empire succeeds in its crusade against Islam
+
+@9219
+Louis IX of France is roused to action by his mother's death
+
+@9220
+The Timurid Empire beats Tokhtamysh, villain of the Golden Horde
+
+@9221
+The Ming overthrow the Yuan and make their rule of China absolute
+
+@9222
+The Byzantine Empire takes Bursa and restores its authority
+
+@9223
+France ends its long years of struggle with England
+
+@9224
+Thomas Aquinas writes the Summa Theologica
+
+@9225
+Marco Polo writes The Travels of Marco Polo
+
+@9226
+Dante writes The Divine Comedy
+
+@9227
+Phagspa invents the Phags-pa Script
+
+@9228
+Ashikaga Yoshimitsu builds the Golden Pavilion
+
+@9229
+Boccaccio writes the Decameron
+
+@9230
+The nations of Europe ally against {0258020b}
+
+@9231
+The nations of Islam ally against {0258020b}
+
+@9232
+The nations of East Asia ally against {0258020b}
+
+@9233
+The nations of South Asia ally against {0258020b}
+
+@9234
+The Renaissance blooms in {0258020b}, at the height of its glory
+
+@9235
+{0258020b} unites Mongolia
+
+@9236
+{0258020b} unites Europe
+
+@9237
+{021e0201} founds {02850201} in {028c0201}
+
+@9238
+{0258020b}, led by {021e0201}, has conquered the world
+
+@9239
+The name of {0258020b} vanished from history
+
+@9240
+King {021e0201} dies and is succeeded by {021e0202}
+
+@9241
+{021e0201} cedes the throne to {021e0202}
+
+@9242
+{0210}{021e0201} breaks away and founds {0258020b}
+
+@9243
+{0210}{021e0201} defects to {0258020b} with {026b0206}
+
+@9244
+{0210}{021e0201} submits to us with {02860201}
+
+@9245
+{0210}{021e0201} runs away
+
+@9246
+{0210}{021e0201} defects to {0258020b}
+
+@9247
+The alliance with {0258020b} expires
+
+@9248
+{026b0206} prospers, known as the "{0210}"
+
+@9249
+King {021e0201} comes to be called "{0210}"
+
+@9250
+{0210}: invented in {026b0206}
+
+@9251
+Alliance concluded with {0258020b}
+
+@9252
+Marriage ties formed with {0258020b}
+
+@9253
+Joint front formed with {0258020c} against {0258020b}
+
+@9254
+{0258020b} made our vassal
+
+@9255
+Alliance with {0258020b} broken by us
+
+@9256
+{021e0201} of {0258020b} assassinated by us
+
+@9257
+{0210} obtained from {0258020b}
+
+@9258
+{026b0206} built in {02900206}
+
+@9259
+{026b0206} abandoned
+
+@9260
+{026b0206} captured from {0258020b}
+
+@9261
+{026b0206} captured
+
+@9262
+\s\sVictory won by overwhelming force
+
+@9263
+\s\sThe cunning of {021e0201} overcame the odds
+
+@9264
+\s\s{0258020b} becomes part of our nation
+
+@9265
+\s\sSpoils of war: {0210}
+
+@9266
+\s\sEnemy general {021e0201} joins us
+
+@9267
+\s\sEnemy general {021e0201} and {0215} others join us
+
+@9268
+Failed to capture {026b0206} from {0258020b}
+
+@9269
+\s\sEven a great army could not break the city's firm defense
+
+@9270
+\s\sHelplessly beaten by overwhelming force
+
+@9271
+\s\s{0210}{021e0201} joins the enemy
+
+@9272
+\s\s{0210}{021e0201} and {0215} others join the enemy
+
+@9273
+\s\s{0210} is beheaded
+
+@9274
+Attack on {026b0206} of {0258020b} ends undecided
+
+@9275
+{026b0206} defended against {0258020b}
+
+@9276
+\s\sA small force held out, thanks to {0210}{021e0201}
+
+@9277
+\s\sEasily repelled by the city's firm defense
+
+@9280
+{026b0206} lost to {0258020b}
+
+@9281
+\s\sThe enemy's great army could not be resisted
+
+@9282
+\s\sThe fierce attack of {021e0201} could not be withstood
+
+@9286
+{026b0206} held to a draw against {02850201}
+
+@9287
+Sorbon opens the University of {021e0201}
+
+@9288
+Sorbon opens the Sorbonne
+
+@9289
+The Order of the Garter is founded by order of Edward III
+
+@9290
+Yoritomo destroys the Oshu Fujiwara and becomes shogun
+
+@9291
+The neighboring tribes are subdued and the steppe united
+
+@9292
+The feud with England is settled; the conquest of Europe begins
+
+@9293
+Venice is taken, and our strength returns
+
+@9294
+{026b0206} is taken as a foothold on the continent
+
+@9295
+Southern Song has fallen; our rule of China is absolute
+
+@9296
+Dadu is taken, and the Yuan threat to China is ended
+
+@9297
+Paris is taken, a base for our advance into Europe
+
+@9298
+Jin has fallen; the conquest of the continent begins in earnest
+
+@9299
+Our counterattack against the Mongol invasion begins
+
+@9300
+The crusade against Islam ends in success
+
+@9301
+Louis IX is roused to action by his mother's death
+
+@9302
+Tokhtamysh, villain of the Golden Horde, is beaten
+
+@9303
+The Yuan are destroyed; our rule of China is absolute
+
+@9304
+Bursa is taken, and our authority restored
+
+@9305
+The struggle with England, our old enemy, is settled
+
+@9306
+The nations of Europe ally against us
+
+@9307
+The nations of Islam ally against us
+
+@9308
+The nations of East Asia ally against us
+
+@9309
+The nations of South Asia ally against us
+
+@9310
+At Dazaifu Tenmangu, {021e0201} learns of Sugawara no Michizane
+
+@9311
+At Mont Saint-Michel, {021e0201} learns of the Archangel Michael
+
+@9312
+In the streets of Baghdad, {021e0201} learns of the Arabian Nights
+
+@9313
+At Angkor Wat, {021e0201} learns of the Mahabharata
+
+@9314
+The Renaissance blooms; we are at the height of our glory
+
+@9315
+{021e0201} unites Mongolia
+
+@9316
+{021e0201} unites Europe
+
+@9317
+Alliance proposed by {0258020b} accepted
+
+@9318
+Marriage ties proposed by {0258020b} accepted
+
+@9319
+Joined {0258020c} in a common fight against {0258020b}
+
+@9320
+Yielded to the threats of {0258020b}
+
+@9321
+{0258020b} breaks its alliance with us
+
+@9322
+{0210}{021e0201} comes of age
+
+@9323
+{0210}{021e0201} marries into the royal family
+
+@9324
+{0210}{021e0201} is banished
+
+@9325
+{0210}{021e0201} dies
+
+@9326
+Son of {0210}
+
+@9327
+{0211} of {0210}.\s
+
+@9328
+Children: {0215}
+
+@9329
+(Reigned {0215}-{0216})
+
+@9330
+(Reigned until {0215})
+
+@9331
+Died in {0215}
+
+@9332
+Gave up the throne in {0215}
+
+@9333
+United the world in {0215}
+
+@9334
+Became the last king of this nation in {0215}
+
+@9336
+Points earned: {0215}
+
+@9337
+Known as "{0210}"
+
+@9338
+Peerless statesman, born general, brilliant mind
+
+@9338.1
+Outstanding both in politics and in war
+
+@9338.2
+A fine soldier and a master of stratagems
+
+@9338.3
+Broad knowledge, and the drive to put it to use
+
+@9338.4
+A fierce general, at his best on the battlefield
+
+@9338.5
+A schemer who wove his plots with skill
+
+@9339
+Of ordinary ability, but ruled with sincerity
+
+@9339.1
+No great talent, but hard work bore fruit
+
+@9339.2
+Of common ability; the charm lay in the person
+
+@9340
+Said to have had little ability, but who knows
+
+@9340.1
+Great luck more than made up for a lack of skill
+
+@9340.2
+Nobody knows how this one ever became king
+
+@9341
+A statesman skilled at enriching the nation
+
+@9341.1
+A ruler who left many marks, seen and unseen
+
+@9342
+Master of every arm, a general of the first rank
+
+@9342.1
+Charged like raging waves on land and sea
+
+@9342.2
+Met every foe, near or far, as the moment asked
+
+@9342.3
+Favored cavalry and tactics of breakthrough
+
+@9342.4
+A fine archer who won before the foe drew near
+
+@9342.5
+A master of sea battles, unrivaled on the waves
+
+@9342.6
+Could lead tens of thousands of soldiers as one
+
+@9342.7
+Fought hard, though favoring an arm ill-suited
+
+@9343
+Seldom took the field; left war to able retainers
+
+@9343.1
+Saved by Lady Luck from one peril after another
+
+@9343.2
+No lover of war: "he who flees, wins"
+
+@9344
+Preferred commanding to fighting in person
+
+@9344.1
+Seldom led the charge in person, it seems
+
+@9345
+Did better than most with any kind of troops
+
+@9345.1
+Commanded any arm with a warrior's courage
+
+@9346
+Nothing is known of any skill at command
+
+@9346.1
+Hardly a tale of war is told; skill unknown
+
+@9347
+Mastered every skill of state: a legend
+
+@9347.1
+Mastered every skill of war: a god of battle
+
+@9347.2
+Remarkable at volleys with the archers
+
+@9347.3
+Remarkable at charges with the cavalry
+
+@9347.4
+Remarkable for swift moves with the infantry
+
+@9347.5
+Skilled at attacking with fire
+
+@9347.6
+Skilled at surprise attacks from ambush
+
+@9347.7
+Skilled at siege tactics
+
+@9347.8
+Gifted at negotiating with other nations
+
+@9347.9
+Gifted at promoting culture
+
+@9347.10
+Gifted at discovering people of talent
+
+@9347.11
+Strove to enlarge the cities by building
+
+@9347.12
+Strove to build up the economy by commerce
+
+@9347.13
+Strove to raise production by farming
+
+@9347.14
+Not blessed with skills, but worked hard
+
+@9349
+Battles {0215}, won {0216}, drawn {0217}; as ruler {0218}, won {0219}
+
+@9351
+~
+
+@9351.1
+~
+
+@9351.2
+~
+
+@9351.3
+~
+
+@9353
+~
+
+@9353.1
+~
+
+@9354
+I would like to give this child the wisdom and the courage to live through these troubled times.
+
+@9354.1
+Born a prince of this nation, I hope the child grows into a general worthy of taking my place.
+
+@9354.2
+Shall I have the child taught the art of ruling, and raised as a general fit to succeed me...?
+
+@9355
+It seems there is no one but me who can carry out this great task.
+
+@9355.1
+Who else could be trusted with it but {021e0201}?
+
+@9355.2
+First I must set the example myself.
+
+@9356
+I shall not be content unless I train the child with my own hands.
+
+@9356.1
+To bring this child up well, that is my duty as a father.
+
+@9356.2
+The eyes of {021e0203} see no one but me. I must live up to that.
+
+@9357
+I am honored. I shall raise one of the finest generals in all {02850201}.
+
+@9357.1
+Since I put my own name forward, I shall be sure to raise a general worthy of succeeding to this nation.
+
+@9358
+Yes. I can entrust this child to no one else.
+
+@9359
+I believe that I am indeed the right one for this.
+
+@9359.1
+As you wish. As the elder brother, I too shall work harder, so as not to be outdone by {021e0203}.
+
+@9360
+Leave {021e0203} to me.
+
+@9361
+A great task like this is hard for anyone without ability such as mine. {C173}
+
+@9362
+From now on I shall be as strict as a lion with its cub. Climb back up, however deep the valley!
+
+@9362.1
+Can this nation be entrusted to you or not? That I shall find out for myself.
+
+@9362.2
+{021e0203}, the road is long and steep. Overcome it all, and show me!
+
+@9363
+Together with me, you shall grow into a general who bears the future of {02850201}.
+
+@9363.1
+Young {021e0203}, the road is long and steep, but let us walk it together!
+
+@9364
+No, let the child live free and easy, at least while still a child.
+
+@9364.1
+A child who carries my blood? There is no need for such worries.
+
+@9364.2
+Well, it will do as it is.
+
+@9364.3
+Oho, the child is laughing, too. So you say you do not need it either?
+
+@9364.4
+Forgive me, {021e0202}. I cannot spare anyone for that now.
+
+@9365
+Argh, what a bother! Enough, enough!
+
+@9365.1
+However fine the tutor, it will make no difference.
+
+@9365.2
+What good would come of that?
+
+@9366
+I already have {021e0203} in my care. Please forgive me.
+
+@9366.1
+To be honest, I have my hands full with {021e0203}. Such a lively child, I cannot look away for a moment. Ah, hey, not over there...
+
+@9367
+Oh, now that you mention it, you already have {021e0203}.
+
+@9367.1
+Forgive me, I cannot look after two. It is hard for me, too.
+
+@9368
+I have already been charged with teaching {021e0203}. Please forgive me.
+
+@9368.1
+Am I no more than a nursemaid to you, {C4}?
+
+@9369
+{021e0201} has come of age. The education by {021e0202} is over.
+
+@9370
+{C7}, thank you for guiding me for so long.
+
+@9370.1
+I, too, am grown up now. From now on I hope to make good use of what you have taught me, {C7}.
+
+@9370.2
+So from today I can serve as a general alongside you, {C7}.
+
+@9371
+Huh? You will not teach me any more?
+
+@9371.1
+I am better suited to action than to sitting at a desk.
+
+@9371.2
+Now then, time to show what I can really do.
+
+@9372
+Well, I give up. I am no match for {021e0202}.
+
+@9372.1
+Unfortunately, someone like me does not seem to have been of much use.
+
+@9372.2
+Hey, {021e0202}...? Will you not listen to the likes of me...
+
+@9373
+As a ruler, this one may even surpass me.
+
+@9373.1
+Oh, what is this! That I, the king, should be taught by my own child...
+
+@9374
+I hate to admit it, but it seems {021e0202} is better than me... I must not be outdone.
+
+@9375
+{C7}, from today you, too, go to the battlefield. Let us both do our best as generals.
+
+@9375.1
+From today you, too, are a general, {C7}. In all things, think deep and look far ahead.
+
+@9376
+I look forward to your work as a general of this nation.
+
+@9377
+You are all smooth talk, and it troubles me. I dread to think what lies ahead.
+
+@9378
+Now comes your true test, {C7}. Go and do great deeds to your heart's content.
+
+@9378.1
+Taking it all in, like cotton soaking up water... a truly fine pupil.
+
+@9379
+I never have, and no doubt never will again, but today at least I may praise you. Keep up the good work, my son...
+
+@9379.1
+With the knowledge and the strength you have gained, become one who rules this nation, no, the whole world.
+
+@9379.2
+Never grow proud of your own ability. Only by using what you were taught will you gain the true mark of a king.
+
+@9380
+Your talent is plain to see. But mark this well: from now on I am ready to cut down even my own son.
+
+@9381
+{C7}, have you mastered my skill of {0210}?
+
+@9382
+That ends the lessons on {0210}. {C7}, all that is left now is practice.
+
+@9382.1
+Tactics using {0210} are what I do best. Have you understood it as well, {C7}?
+
+@9383
+{021e0201} has died, and the education of Prince {021e0202} has been broken off.
+
+@9384
+{021e0201} has run away, and the education of Prince {021e0202} has been broken off.
+
+@9385
+{021e0201} has rebelled, and the education of Prince {021e0202} has been broken off.
+
+@9386
+{021e0201} has been banished, and the education of Prince {021e0202} has been broken off.
+
+@9387
+{021e0201} has changed sides, and the education of Prince {021e0202} has been broken off.
+
+@9388
+For some reason, {021e0201} of {02850201} is now called "{0210}".
+
+@9389
+{021e0201} of {02850201} has united the continent by every kind of cruelty, and is now feared as "{0210}".
+
+@9390
+{021e0201} of {02850201} has united the continent at the head of countless generals and cities, and is now hailed as "{0210}".
+
+@9391
+{021e0201} of {02850201} has committed every kind of cruelty, and is now feared as "{0210}".
+
+@9392
+With countless cities and generals under one command, {021e0201} of {02850201} is now called "{0210}".
+
+@9402
+For past deeds of valor, {021e0201} of {02850201} is now called "{0210}".
+
+@9410
+Having united the continent in a single lifetime, {021e0201} of {02850201} is now called "{0210}".
+
+@9411
+For the great deed of uniting the continent, {021e0201} of {02850201} is now called "{0210}".
+
+@9412
+With a taste for assassination and murder, {021e0201} of {02850201} is now feared as "{0210}".
+
+@9413
+With a taste for diplomacy by threat, {021e0201} of {02850201} is now called "{0210}".
+
+@9414
+For encouraging the Renaissance, {021e0201} of {02850201} is now called "{0210}".
+
+@9415
+Having broken every alliance, {021e0201} of {02850201} is now called "{0210}".
+
+@9416
+For the number of generals beheaded, {021e0201} of {02850201} is now called "{0210}".
+
+@9417
+For the number of generals banished, {021e0201} of {02850201} is now called "{0210}".
+
+@9418
+Unbeaten in every battle, {021e0201} of {02850201} is now called "{0210}".
+
+@9419
+For showing mercy even to prisoners, {021e0201} of {02850201} is now called "{0210}".
+
+@9420
+For devotion to increasing the family, {021e0201} of {02850201} is now called "{0210}".
+
+@9421
+For victory after victory in battle, {021e0201} of {02850201} is now called "{0210}".
+
+@9422
+For the sheer number of drawn battles, {021e0201} of {02850201} is now called "{0210}".
+
+@9431
+For past deeds of valor, {021e0201} of {02850201} is now called Nevsky ("{0210}").
+
+@9432
+As the cities of the realm grow ever greater, {021e0201} of {02850201} is now called "{0210}".
+
+@9434
+For devotion to collecting culture, {021e0201} of {02850201} is now called "{0210}".
+
+@9435
+For moving the capital so often and so carefully, {021e0201} of {02850201} is now called "{0210}".
+
+@9436
+For the number of settlers sent out, {021e0201} of {02850201} is now called "{0210}".
+
+@9437
+For the number of cities abandoned, {021e0201} of {02850201} is now called "{0210}".
+
+@9438
+For the number of battles fought in person, {021e0201} of {02850201} is now called "{0210}".
+
+@9443
+As ruler of countless cities, {021e0201} of {02850201} is now called "{0210}".
+
+@9444
+With countless generals in service, {021e0201} of {02850201} is now called "{0210}".
+
+@9445
+For great talent and the power to rule, {021e0201} of {02850201} is now called "{0210}".
+
+@9446
+As the cities of the realm grow, {021e0201} of {02850201} is now called "{0210}".
+
+@9456
+For favorite tactics in battle, {021e0201} of {02850201} is now called "{0210}".
+
+@9459
+For skill in combat and a favorite kind of troops, {021e0201} of {02850201} is now called "{0210}".
+
+@9463
+For special abilities, {021e0201} of {02850201} is now called "{0210}".
+
+@9468
+For great talent, {021e0201} of {02850201} is now called "{0210}".
+
+@9471
+For long experience as ruler, {021e0201} of {02850201} is now called "{0210}".
+
+@9472
+For youth as a ruler, {021e0201} of {02850201} is now called "{0210}".
+
+@9473
+As the number of cities grows, {021e0201} of {02850201} is now called "{0210}".
+
+@9474
+As the number of generals grows, {021e0201} of {02850201} is now called "{0210}".
+
+@9477
+With neither consort nor generals of the same blood, {021e0201} of {02850201} is now called "{0210}".
+
+@9478
+For a dislike of war, {021e0201} of {02850201} is now called "{0210}".
+
+@9480
+With nothing to show for a long reign, {021e0201} of {02850201} is now called "{0210}".
+
+@9481
+Having united the continent soon after succeeding to the throne, {021e0201} of {02850201} is now called "{0210}".
+

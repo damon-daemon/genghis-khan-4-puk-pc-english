@@ -1,0 +1,800 @@
+# country pool 0 (at most 18 letters)
+00002	Zipangu
+00015	Japon
+00028	Hapon
+0003b	Yamato
+# country pool 1 (at most 18 letters)
+00050	Dokan
+00063	Kunlun
+00076	Tanggula
+00089	U-Tsang
+0009c	Xizang
+# country pool 2 (at most 18 letters)
+000b1	Dektar
+000c4	Jangar
+000d7	Oirat
+000ea	Kyrgyz
+000fd	Garkhan
+# country pool 3 (at most 18 letters)
+00112	Dharmapa
+00125	Andhra
+00138	Magadha
+0014b	Varsha
+0015e	Rudra
+# country pool 4 (at most 18 letters)
+00173	Fergana
+00186	Azim
+00199	Saman
+001ac	Shahji
+001bf	Baji
+# country pool 5 (at most 18 letters)
+001d4	Canaan
+001e7	Bahram
+001fa	Giyaruk
+0020d	Karim
+00220	Vardana
+# country pool 6 (at most 18 letters)
+00235	Pero
+00248	Nomos
+0025b	Ptolemaios
+0026e	Hyksos
+00281	Fatima
+# country pool 7 (at most 18 letters)
+00296	Vandal
+002a9	Mauretania
+002bc	Numidia
+002cf	Idris
+002e2	Cyrenaica
+# country pool 8 (at most 18 letters)
+002f7	Macedonia
+0030a	Thrace
+0031d	Salonia
+00330	Doria
+00343	Nikephoros
+# country pool 9 (at most 18 letters)
+00358	Rurik
+0036b	Volga
+0037e	Fyodor
+00391	Simeon
+003a4	Elborg
+# country pool 10 (at most 18 letters)
+003b9	Loire
+003cc	Chateau
+003df	Brian
+003f2	Antoine
+00405	Delphine
+# country pool 11 (at most 18 letters)
+0041a	Albert
+0042d	Grenhill
+00440	Stuart
+00453	York
+00466	Stirling
+# country pool 12 (at most 18 letters)
+0047b	Racha
+0048e	Pinang
+004a1	Vijaya
+004b4	Surya
+004c7	Taramat
+# country pool 13 (at most 18 letters)
+004dc	Amur
+004ef	Ural
+00502	Yenisei
+00515	Baikal
+00528	Lena
+# country pool 14 (at most 18 letters)
+0053d	Rhine
+00550	Bavaria
+00563	Saxony
+00576	Bohemia
+00589	Hesse
+# country pool 15 (at most 18 letters)
+0059e	Tuscany
+005b1	Apennine
+005c4	Etruria
+005d7	Campania
+005ea	Adria
+# country pool 16 (at most 18 letters)
+005ff	Andalusia
+00612	Iberia
+00625	Catalonia
+00638	Cantabrica
+0064b	Guadiana
+# country pool 17 (at most 18 letters)
+00660	Taebaek
+00673	Datong
+00686	Daehan
+00699	Korea
+006ac	Cheonggu
+006bf	Haedong
+# country pool 18 (at most 18 letters)
+006d4	Rurik
+006e7	Volga
+006fa	Fyodor
+0070d	Simeon
+00720	Elborg
+# country pool 19 (at most 18 letters)
+00735	Fergana
+00748	Azim
+0075b	Saman
+0076e	Shahji
+00781	Baji
+# country pool 20 (at most 18 letters)
+00796	Arabia
+007a9	Makran
+007bc	Babylon
+007cf	Sasan
+007e2	Semnan
+# country pool 21 (at most 18 letters)
+007f7	Amur
+0080a	Ural
+0081d	Yenisei
+00830	Baikal
+00843	Lena
+# country pool 22 (at most 18 letters)
+00858	Bosnia
+0086b	Barents
+0087e	Trondheim
+00891	Lapland
+008a4	Vanern
+# country pool 23 (at most 18 letters)
+008b9	Taebaek
+008cc	Datong
+008df	Daehan
+008f2	Korea
+00905	Cheonggu
+00918	Haedong
+# country pool 24 (at most 18 letters)
+0092d	Taiwan
+00940	Zhina
+# country pool 25 (at most 18 letters)
+00955	Hainan
+00968	Wuzhi
+# country pool 26 (at most 18 letters)
+0097d	Mindanao
+00990	Luzon
+009a3	Celebes
+# country pool 27 (at most 18 letters)
+009b8	Kalimantan
+009cb	Sarawak
+# country pool 28 (at most 18 letters)
+009e0	Batak
+009f3	Barisan
+# country pool 29 (at most 18 letters)
+00a08	Sigiriya
+00a1b	Mihintale
+# country pool 30 (at most 18 letters)
+00a30	Andaman
+00a43	Bengal
+# country pool 31 (at most 18 letters)
+00a58	Socotra
+00a6b	Aden
+# country pool 32 (at most 18 letters)
+00a80	Cyprus
+00a93	Nicosia
+# country pool 33 (at most 18 letters)
+00aa8	Knossos
+00abb	Crete
+00ace	Minos
+# country pool 34 (at most 18 letters)
+00ae3	Evia
+00af6	Aegean
+# country pool 35 (at most 18 letters)
+00b0b	Sicily
+00b1e	Palermo
+# country pool 36 (at most 18 letters)
+00b33	Sardinia
+00b46	Sassari
+# country pool 37 (at most 18 letters)
+00b5b	Corsica
+00b6e	Corse
+# country pool 38 (at most 18 letters)
+00b83	Gotland
+00b96	Baltic
+# country pool 39 (at most 18 letters)
+00bab	Mallorca
+00bbe	Balearic
+# country pool 40 (at most 18 letters)
+00bd3	Ireland
+00be6	Celt
+# country pool 41 (at most 18 letters)
+00bfb	Dane
+# town pool 42 (at most 20 letters)
+00c10	Uji
+00c25	Kofu
+00c3a	Fukuhara
+00c4f	Fuchu
+00c64	Ominato
+00c79	Yoshino
+00c8e	Shirakawa
+00ca3	Urado
+00cb8	Iwaki
+00ccd	Itsukushima
+00ce2	Owada
+00cf7	Ito
+00d0c	Kumano
+00d21	Sendai
+00d36	Hirado
+00d4b	Nagoya
+00d60	Edo
+# town pool 43 (at most 20 letters)
+00d77	Datong
+00d8c	Nanjing
+00da1	Dading
+00db6	Dongjing
+00dcb	Taiyuan
+00de0	Guanping
+00df5	Kaiyuan
+00e0a	Shangjing
+00e1f	Ningxia
+00e34	Fengyuan
+00e49	Taizhou
+00e5e	Xiliang
+00e73	Dengzhou
+00e88	Ganzhou
+00e9d	Xingqing
+00eb2	Mizhou
+00ec7	Tongzhou
+00edc	Henan
+00ef1	Jingzhao
+# town pool 44 (at most 20 letters)
+00f08	Mingzhou
+00f1d	Wenzhou
+00f32	Chaozhou
+00f47	Guizhou
+00f5c	Leizhou
+00f71	Tianlin
+00f86	Qingzhong
+00f9b	Qingyuan
+00fb0	Qinzhou
+00fc5	Rui'an
+00fda	Longxing
+00fef	Tanzhou
+01004	Jizhou
+01019	Yingde
+0102e	Deqing
+01043	Nanchang
+01058	Xuzhou
+0106d	Lianzhou
+01082	Pingxing
+01097	Qingzhong
+# town pool 45 (at most 20 letters)
+010ae	Gerze
+010c3	Tokyarung
+010d8	Garyarsa
+010ed	Shigatse
+01102	Gyantse
+01117	Changtu
+0112c	Yushu
+01141	Rutog
+01156	Mango
+0116b	Razong
+01180	Xichuanhe
+01195	Bayingolin
+011aa	Amdo
+011bf	Nagchu
+011d4	Sorxian
+011e9	Batang
+011fe	Yarlung
+01213	Nam
+01228	Yamdrok
+0123d	Barga
+# town pool 46 (at most 20 letters)
+01254	Noin Ula
+01269	Otuken
+0127e	Karabalgasun
+01293	Hamil
+012a8	Beshbalik
+012bd	Karakhoja
+012d2	Tula
+012e7	Selenge
+012fc	Khalkha
+01311	Ursin
+01326	Angun
+0133b	Ingoda
+01350	Baidarak
+01365	Kherlen
+0137a	Manza
+0138f	Ekin
+013a4	Ulja
+013b9	Khoiten
+013ce	Khovd
+013e3	Kirko
+# town pool 47 (at most 20 letters)
+013fa	Lahore
+0140f	Multan
+01424	Taraori
+01439	Kannauj
+0144e	Chittor
+01463	Somnath
+01478	Kalyani
+0148d	Warangal
+014a2	Nadia
+014b7	Puri
+014cc	Gwalior
+014e1	Konark
+014f6	Nellore
+0150b	Aror
+01520	Mansura
+01535	Devagiri
+0154a	Thanjavur
+0155f	Prabhas
+01574	Quilon
+01589	Draksharama
+# town pool 48 (at most 20 letters)
+015a0	Bactra
+015b5	Ghazni
+015ca	Hecatompylos
+015df	Ecbatana
+015f4	Susa
+01609	Ctesiphon
+0161e	Seleucia
+01633	Merv
+01648	Kapur
+0165d	Mosarsa
+01672	Purushapura
+01687	Bamiyan
+0169c	Rayy
+016b1	Bactra
+016c6	Hirae
+016db	Suyab
+016f0	Charchan
+01705	Miran
+0171a	Karashahr
+0172f	Hami
+# town pool 49 (at most 20 letters)
+01746	Korzion
+0175b	Muscat
+01770	Miletus
+01785	Tyre
+0179a	Jeddah
+017af	Edessa
+017c4	Artaxata
+017d9	Pergamon
+017ee	Ephesus
+01803	Calais
+01818	Petra
+0182d	Bostra
+01842	Palmyra
+01857	Hatra
+0186c	Trapezus
+01881	Sinope
+01896	Sardis
+018ab	Ilion
+018c0	Qatif
+018d5	Aleppo
+# town pool 50 (at most 20 letters)
+018ec	Memphis
+01901	Ammonium
+01916	Syene
+0192b	Berenice
+01940	Myos Hormos
+01955	Pelusium
+0196a	Dongola
+0197f	Luxor
+01994	Akhetaten
+019a9	Abu Simbel
+019be	Buhen
+019d3	Thebes
+019e8	Lisht
+019fd	Coptos
+01a12	Damietta
+01a27	Karnak
+01a3c	Asyut
+01a51	Hathor
+01a66	Al-Fayyum
+01a7b	Kalabsha
+# town pool 51 (at most 20 letters)
+01a92	Carthage
+01aa7	Caesarea
+01abc	Sardae
+01ad1	Thamugadi
+01ae6	Hippo Regius
+01afb	Zama
+01b10	Thapsus
+01b25	Tenes
+01b3a	Sabratha
+01b4f	Leptis Magna
+01b64	Berenice
+01b79	Barca
+01b8e	Tripoli
+01ba3	Walila
+01bb8	Fez
+01bcd	Tangier
+01be2	Maghreb
+01bf7	Melilla
+01c0c	Kairouan
+01c21	Cyrene
+# town pool 52 (at most 20 letters)
+01c38	Delphi
+01c4d	Pella
+01c62	Larissa
+01c77	Phyle
+01c8c	Ambracia
+01ca1	Chaeronea
+01cb6	Sirmium
+01ccb	Aquincum
+01ce0	Hadrianopolis
+01cf5	Pharsalus
+01d0a	Pydna
+01d1f	Gran
+01d34	Sayo
+01d49	Epidamnos
+01d5e	Eretria
+01d73	Abdera
+01d88	Istros
+01d9d	Therme
+01db2	Salamis
+01dc7	Ofen
+# town pool 53 (at most 20 letters)
+01dde	Tanais
+01df3	Bulgar
+01e08	Kherson
+01e1d	Halych
+01e32	Vladimir
+01e47	Ryazan
+01e5c	Polotsk
+01e71	Olbia
+01e86	Ichiri
+01e9b	Torun
+01eb0	Elbing
+01ec5	Danzig
+01eda	Azom
+01eef	Vilna
+01f04	Pinsk
+01f19	Kazan
+01f2e	Poznan
+01f43	Smolensk
+01f58	Yelets
+01f6d	Tana
+# town pool 54 (at most 20 letters)
+01f84	Burgigala
+01f99	Torsa
+01fae	Lugdunum
+01fc3	La Tene
+01fd8	Egmort
+01fed	Narbo
+02002	Turones
+02017	Poitiers
+0202c	Lyon
+02041	Cluny
+02056	Vezelay
+0206b	Albi
+02080	Limoges
+02095	Sens
+020aa	Chartres
+020bf	Besancon
+020d4	Tarentaise
+020e9	Orleans
+020fe	Yastiyon
+02113	Clermont
+# town pool 55 (at most 20 letters)
+0212a	Danville
+0213f	Vincennes
+02154	Evans
+02169	Northwall
+0217e	Petersburg
+02193	Saintport
+021a8	Kingston
+021bd	Marlborough
+021d2	Millicent
+021e7	Westbourne
+021fc	Georgetown
+02211	Blore
+02226	Chester
+0223b	Maiton
+02250	Malcolm
+02265	Berek
+0227a	Owain
+0228f	Clarelles
+022a4	Bowmouth
+022b9	Carna
+# town pool 56 (at most 20 letters)
+022d0	Slamet
+022e5	Agung
+022fa	Palaya
+0230f	Mankato
+02324	Medawa
+02339	Muatera
+0234e	Hakam
+02363	Latina
+02378	Wiron
+0238d	Angai
+023a2	Panom
+023b7	Rupla
+023cc	Chauk
+023e1	Bienna
+023f6	Kauma
+0240b	Surmeli
+02420	Murli
+02435	Purnau
+0244a	Etcheva
+0245f	Ursua
+# town pool 57 (at most 20 letters)
+02476	Shilka
+0248b	Doenis
+024a0	Miroya
+024b5	Saranaf
+024ca	Chutov
+024df	Gitar
+024f4	Serbisk
+02509	Peterna
+0251e	Amusk
+02533	Rasshof
+02548	Rumyak
+0255d	Morska
+02572	Novbisk
+02587	Slokovo
+0259c	Solho
+025b1	Irkutsk
+025c6	Kineska
+025db	Kirniv
+025f0	Emisiya
+02605	Mirchisk
+# town pool 58 (at most 20 letters)
+0261c	Wirstadt
+02631	Neuhilfer
+02646	Rosenburg
+0265b	Ritterland
+02670	Fregen
+02685	Mussen
+0269a	Renfeld
+026af	Magdeberg
+026c4	Brandes
+026d9	Hafen
+026ee	Garten
+02703	Amplatz
+02718	Meister
+0272d	Kalmark
+02742	Gischer
+02757	Mehring
+0276c	Kneisel
+02781	Gastburg
+02796	Alzer
+027ab	Amdorf
+# town pool 59 (at most 20 letters)
+027c2	Arenza
+027d7	Trimonti
+027ec	Maggiore
+02801	Cassino
+02816	Giora
+0282b	Carelira
+02840	Brescia
+02855	Elmina
+0286a	Cremea
+0287f	Lambria
+02894	Merlana
+028a9	Cesaria
+028be	Corna
+028d3	Colonna
+028e8	Fergamo
+028fd	Maximia
+02912	Medicia
+02927	Trenta
+0293c	Verini
+02951	Alere
+# town pool 60 (at most 20 letters)
+02968	Astria
+0297d	Ercolia
+02992	Serat
+029a7	Salvad
+029bc	Casas
+029d1	Beles
+029e6	Ribarena
+029fb	Lacas
+02a10	Telsurua
+02a25	Alves
+02a3a	Barinas
+02a4f	San Fel
+02a64	El Jose
+02a79	Meriade
+02a8e	Veracruz
+02aa3	San Carlo
+02ab8	Lorencia
+02acd	Litbal
+02ae2	Valde
+02af7	Depasco
+# town pool 61 (at most 20 letters)
+02b0e	Xiyang
+02b23	Qinghong
+02b38	Bijin
+02b4d	Ashang
+02b62	Pingdi
+02b77	Chengjin
+02b8c	Bashan
+02ba1	Guiquan
+02bb6	Anshun
+02bcb	Yishun
+02be0	Ningzhou
+02bf5	Chengqiu
+02c0a	Qiangdao
+02c1f	Jinpu
+02c34	Linjin
+02c49	Gaosha
+02c5e	Ruiguan
+02c73	Cidian
+02c88	Xianmen
+02c9d	Yizhou
+# town pool 62 (at most 20 letters)
+02cb4	Tanais
+02cc9	Bulgar
+02cde	Kherson
+02cf3	Halych
+02d08	Vladimir
+02d1d	Ryazan
+02d32	Polotsk
+02d47	Olbia
+02d5c	Ichiri
+02d71	Torun
+02d86	Elbing
+02d9b	Danzig
+02db0	Azom
+02dc5	Vilna
+02dda	Pinsk
+02def	Kazan
+02e04	Poznan
+02e19	Smolensk
+02e2e	Yelets
+02e43	Tana
+# town pool 63 (at most 20 letters)
+02e5a	Bactra
+02e6f	Ghazni
+02e84	Hecatompylos
+02e99	Ecbatana
+02eae	Susa
+02ec3	Ctesiphon
+02ed8	Seleucia
+02eed	Merv
+02f02	Kapur
+02f17	Mosarsa
+02f2c	Purushapura
+02f41	Bamiyan
+02f56	Rayy
+02f6b	Bactra
+02f80	Hirae
+02f95	Suyab
+02faa	Charchan
+02fbf	Miran
+02fd4	Karashahr
+02fe9	Hami
+# town pool 64 (at most 20 letters)
+03000	Korzion
+03015	Muscat
+0302a	Miletus
+0303f	Tyre
+03054	Jeddah
+03069	Edessa
+0307e	Artaxata
+03093	Pergamon
+030a8	Ephesus
+030bd	Calais
+030d2	Petra
+030e7	Bostra
+030fc	Palmyra
+03111	Hatra
+03126	Trapezus
+0313b	Sinope
+03150	Sardis
+03165	Ilion
+0317a	Qatif
+0318f	Aleppo
+# town pool 65 (at most 20 letters)
+031a6	Shilka
+031bb	Doenis
+031d0	Miroya
+031e5	Saranaf
+031fa	Chutov
+0320f	Gitar
+03224	Serbisk
+03239	Peterna
+0324e	Amusk
+03263	Rasshof
+03278	Rumyak
+0328d	Morska
+032a2	Novbisk
+032b7	Slokovo
+032cc	Solho
+032e1	Irkutsk
+032f6	Kineska
+0330b	Kirniv
+03320	Emisiya
+03335	Mirchisk
+# town pool 66 (at most 20 letters)
+0334c	Oslo
+03361	Trondhelm
+03376	Muirana
+0338b	Vasteras
+033a0	Lulea
+033b5	Alesund
+033ca	Narvik
+033df	Ostersund
+033f4	Bodo
+03409	Orebro
+0341e	Goteborg
+03433	Malmo
+03448	Stavanger
+0345d	Kristiansund
+03472	Tromso
+03487	Boliden
+0349c	Gronsberg
+034b1	Karlstad
+034c6	Tarberg
+034db	Drammen
+# town pool 67 (at most 20 letters)
+034f2	Xiyang
+03507	Qinghong
+0351c	Bijin
+03531	Ashang
+03546	Pingdi
+0355b	Chengjin
+03570	Bashan
+03585	Guiquan
+0359a	Anshun
+035af	Yishun
+035c4	Ningzhou
+035d9	Chengqiu
+035ee	Qiangdao
+03603	Jinpu
+03618	Linjin
+0362d	Gaosha
+03642	Ruiguan
+03657	Cidian
+0366c	Xianmen
+03681	Yizhou
+# town pool 68 (at most 20 letters)
+03698	Taipei
+036ad	Tainan
+# town pool 69 (at most 20 letters)
+036c4	Dongfang
+036d9	Haikou
+# town pool 70 (at most 20 letters)
+036f0	Baguio
+03705	Negros
+0371a	Mayon
+0372f	Cagayan
+03744	Quezon
+# town pool 71 (at most 20 letters)
+0375b	Samarinda
+03770	Sarawak
+# town pool 72 (at most 20 letters)
+03787	Bengkulu
+0379c	Aceh
+037b1	Batak
+# town pool 73 (at most 20 letters)
+037c8	Sigiriya
+037dd	Mihintale
+# town pool 74 (at most 20 letters)
+037f4	Andaman
+03809	Nicobar
+# town pool 75 (at most 20 letters)
+03820	Socotra
+# town pool 76 (at most 20 letters)
+03837	Cyprus
+0384c	Nicosia
+# town pool 77 (at most 20 letters)
+03863	Heraklion
+03878	Crete
+0388d	Minos
+# town pool 78 (at most 20 letters)
+038a4	Evia
+038b9	Cyclades
+# town pool 79 (at most 20 letters)
+038d0	Messina
+# town pool 80 (at most 20 letters)
+038e7	Sardegna
+038fc	Sassari
+# town pool 81 (at most 20 letters)
+03913	Corse
+# town pool 82 (at most 20 letters)
+0392a	Gotland
+# town pool 83 (at most 20 letters)
+03941	Palma
+03956	Mallorca
+# town pool 84 (at most 20 letters)
+0396d	Dublin
+03982	Cork
+03997	Kilkenny
+039ac	Belfast
+039c1	Dundalk
+# town pool 85 (at most 20 letters)
+039d8	Copenhagen
+039ed	Zealand

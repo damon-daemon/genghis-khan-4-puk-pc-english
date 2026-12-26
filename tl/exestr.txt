@@ -1,0 +1,2585 @@
+# CKW95.EXE strings: VA<TAB>English (tools/exestr.py; "-" = keep the original)
+5d8230	Captured
+5d8238	Siege Tower
+5d8240	Camel Riders
+5d8248	Elephants
+5d8250	Cavalry
+5d8258	Archers
+5d8260	Infantry
+5d8868	-----
+5d8874	Attack %2d  Move %2d  Attacks %d
+5d8898	Army
+5d889c	Archers
+5d88a4	Cavalry
+5d88ac	Crusade
+5d88b4	Heavy Inf.
+5d88c0	Heavy Cav.
+5d88cc	Garter Knights
+5d88dc	Knights
+5d88e4	Holy Knights
+5d88f0	Elephants
+5d88f8	Royal Guard
+5d8904	Guard Archers
+5d8910	Guard Cavalry
+5d891c	Heavy Guards
+5d892c	Guard Elephants
+5d8938	Heavy Guard Cav.
+5d8948	Guard Knights
+5d8954	Assassins
+5d8960	Monks
+5d8968	Samurai
+5d8970	Horde
+5d897c	Navy
+5d8984	Vikings
+5d89e0	Ambush
+5d89e8	Siege
+5d89f0	Fire
+5d89f8	Volley
+5d8a00	Charge
+5d8a08	Mobile
+5d8a10	Recruit
+5d8a18	Diplomacy
+5d8a20	Culture
+5d8a28	Build
+5d8a30	Trade
+5d8a38	Farm
+5d8a40	Combat
+5d8a48	Wits
+5d8a50	Politics
+5d8a5c	Please insert the %s CD-ROM,\nthen press the Retry button.
+5d8ab4	PCM sound is not available on this system.\nThere will be no sound effects in the game.
+5d9288	Power --
+5d9294	--------
+5d92a8	---------
+5d92bc	Power%4d
+5d92c4	No. %s
+5d92d8	Plague
+5d92e0	Drought
+5d92e8	Cold
+5d9320	Tutor
+5d9328	Age
+5d9330	Sex
+5d9338	Name
+5d9360	There are no children
+5d93c0	Text files (*.txt)|*.txt||
+5d93e4	Son-in-law
+5d93ec	Kin
+5d93f4	Clan
+5d93fc	Grandpa
+5d9404	Grandson
+5d9408	Father
+5d9410	Prince
+5d9418	Vassal
+5d9424	%s (%d-%d)
+5d9430	%s (-%d)
+5d9460	An error occurred while accessing the file.\nThe operation was stopped.
+5d94ac	Text output is finished
+5d94c0	          (Scenario %s)\n
+5d94dc	Chronicle of %s\n
+5d94e8	Cannot open %s
+5d94f8	%4d %-4s   
+5d9518	World History\n
+5d9520	Our History\n
+5d9528	War History\n
+5d9530	Culture History\n
+5d9538	Ruler History\n
+5d9554	Rulers
+5d955c	Culture
+5d9564	Wars
+5d956c	Our Nation
+5d9574	World
+5d957c	-
+5d9590	Chronicle of %s
+5d959c	-
+5d95b8	Page %d/%d
+5d95f4	%4d %s
+5d96a0	Choose the city to move\nthe general to
+5d984c	Crafts
+5d9854	Clinic
+5d985c	Art Studio
+5d9868	Univ.
+5d9870	Sawmill
+5d9878	Port
+5d987c	Drill Field
+5d9884	Armory
+5d9890	Ranch
+5d9898	Farm
+5d98a0	City of Crafts
+5d98ac	City of Medicine
+5d98b8	City of Arts
+5d98c4	City of Learning
+5d98d0	City of Builders
+5d98dc	City of Water
+5d98e4	Military City
+5d98f0	City of Arms
+5d98fc	City of Herds
+5d9908	Granary City
+5d9914	Worst
+5d991c	Low
+5d9924	Average
+5d992c	High
+5d9934	Best
+5d993c	Domestic
+5d9948	Transport
+5d9954	Defensive
+5d9960	Aggressive
+5d996c	Direct
+5d9b10	Draft
+5d9b18	Trade
+5d9b20	Items
+5d9b28	Specialty
+5d9b30	Net
+5d9b38	Culture
+5d9b40	General
+5d9b48	City: %s
+5d9b64	Poor
+5d9b80	Move
+5d9b88	Attacks
+5d9b94	Atk
+5d9b9c	Cost
+5d9ba4	Draft
+5d9bac	Type
+5d9bcc	Value
+5d9bd4	Need
+5d9bdc	Held
+5d9bf0	%d / %d
+5d9bfc	City
+5d9c04	No general
+5d9c10	No more %s units can be created.
+5da460	Overview
+5da468	Draft
+5da474	Culture Lv
+5da480	General
+5da48c	Iron
+5da490	Herbs
+5da498	Wood
+5da4a0	Ivory
+5da4a8	Pearls
+5da4b0	Jade
+5da4b4	Coral
+5da4bc	Amber
+5da4c4	Tortoise
+5da4cc	Paintings
+5da4d4	Incense
+5da4dc	Gold
+5da4e0	Silver
+5da4e4	Copper
+5da4e8	Glassware
+5da4f0	Silverware
+5da4f8	Porcelain
+5da500	Celadon
+5da508	Cotton
+5da510	Wool
+5da518	Silk
+5da520	Furs
+5da528	Salt
+5da52c	Camels
+5da534	Elephants
+5da538	Horses
+5da53c	Spices
+5da544	Tea
+5da548	Sugar
+5da550	Olive Oil
+5da558	Wine
+5da55c	Flamethrower
+5da568	Gunners
+5da570	Catapult
+5da578	Mongol Cavalry
+5da584	Samurai
+5da58c	Hunter Cavalry
+5da598	Horse Archers
+5da5a4	Garter Knight
+5da5b4	Knight
+5da5bc	Shock Cavalry
+5da5c8	Lancers
+5da5d0	Crossbowmen
+5da5d8	Longbowmen
+5da5e0	Shortbowmen
+5da5e8	Assassins
+5da5f0	Vikings
+5da5f8	Warrior Monks
+5da600	Pikemen
+5da608	Heavy Infantry
+5da610	Light Infantry
+5da618	Crafts
+5da620	Medicine
+5da628	Arts
+5da630	Learning
+5da638	Sailing
+5da640	Tactics
+5da648	Arms
+5da650	Herding
+5da658	Farming
+5da660	Target City
+5da66c	Auto
+5da674	Nation
+5da67c	Wounded
+5da684	Garrison
+5da68c	Food
+5da694	Gold
+5da69c	General
+5da6a4	Defense
+5da6ac	Size
+5da6d0	Choose City
+5da6dc	Cities
+5da6e8	There are no cities
+5da720	Exchange food for gold
+5da73c	Exchange gold for food
+5da758	Sell
+5da760	Buy
+5da768	The budget is too small to\ninvite %s to the feast
+5da798	There are no seats left to\ninvite %s to the feast
+5da7c8	About %s
+5da7e0	Choose %s city
+5da7f8	the target
+5da804	the destination
+5da810	Army Unit: %s
+5da824	Transport Unit: %s
+5da838	What will you present to %s?
+5da854	Choose a cultural item
+5da874	Set the amount of gold
+5da88c	Choose either a cultural item or gold
+5dade8	No nations
+5dadf8	There are no units
+5dae10	There are no generals
+5dae20	There are no consorts
+5dae30	There are no princesses
+5dae40	There are no cultural items
+5dae5c	There are no specialties
+5db09c	General
+5db0a4	Unit
+5db0b0	Unit
+5db0b8	City
+5db0c0	City
+5db0c8	Facility
+5db0d0	Facility
+5db0d8	Specialty
+5db0e4	Road
+5db0ec	Road
+5db0f4	Coords
+5db0fc	Coords
+5db104	---
+5db10c	--
+5db114	-
+5db118	Done
+5db11c	No
+5db120	Yes
+5db124	No
+5db134	S
+5db138	A
+5db13c	B
+5db140	C
+5db144	D
+5db148	E
+5db14c	39
+5db154	38
+5db15c	37
+5db164	36
+5db16c	35
+5db174	34
+5db17c	33
+5db184	32
+5db18c	31
+5db194	30
+5db19c	29
+5db1a4	28
+5db1ac	27
+5db1b4	26
+5db1bc	25
+5db1c4	24
+5db1cc	23
+5db1d4	22
+5db1dc	21
+5db1e4	20
+5db1ec	19
+5db1f4	18
+5db1fc	17
+5db204	16
+5db20c	15
+5db214	14
+5db21c	13
+5db224	12
+5db22c	11
+5db234	10
+5db23c	9
+5db240	8
+5db244	7
+5db248	6
+5db24c	5
+5db250	4
+5db254	3
+5db258	2
+5db25c	1
+5db260	0
+5db264	Tundra
+5db274	Dry-winter cold
+5db288	Humid cold
+5db298	Oceanic
+5db2a8	Humid temperate
+5db2b8	Dry-winter mild
+5db2cc	Mediterranean
+5db2dc	Desert
+5db2e8	Steppe
+5db2f8	Savanna
+5db304	Rainforest
+5db314	Mongol
+5db31c	China
+5db324	Japan
+5db32c	W. Europe
+5db334	E. Europe
+5db33c	Islam
+5db344	India
+5db34c	Mongol
+5db354	China
+5db35c	Japan
+5db364	Crafts
+5db36c	Medicine
+5db374	Arts
+5db37c	Learning
+5db384	Build
+5db38c	Sailing
+5db394	Tactics
+5db39c	Arms
+5db3a4	Herding
+5db3ac	Farming
+5db3b4	Western
+5db3b8	Southern
+5db3bc	Eastern
+5db3c0	Northern
+5db3c4	Winter
+5db3c8	Autumn
+5db3cc	Midsummer
+5db3d4	Summer
+5db3d8	Spring
+5db3dc	New Year
+5db3e4	Wolf from the West
+5db3f8	Howl of the Wolves
+5db408	Blue Wolf Heirs
+5db41c	Wolf of the Steppe
+5db42c	Genghis Khan IV with Power-Up Kit
+5db464	Islam
+5db470	India
+5db478	W. Europe
+5db480	E. Europe
+5db7d8	is in disorder
+5db820	Mother
+5db828	Nation
+5db848	Choose Princess
+5db850	Princesses
+5db890	%s's %s: a feast in %s
+5db8b0	  That night...
+5db8e4	Age       %d
+5db8f4	Loyalty   %d
+5db904	Service   %d yrs
+5db914	Origin    %s
+5dba14	The skies are clear and the stars are lovely
+5dba34	The chill makes one long for company
+5dba50	I look forward to the cool evenings
+5dba64	The fresh green leaves are beautiful
+5dba84	The flowers are in lovely bloom
+5dbaa0	Please take care not to catch a cold
+5dbabc	Our conquest is still undone... next year, then
+5dbad8	You worked hard. I count on you next year, too
+5dbaf4	Well done, all of you, this past year
+5dbb0c	My appetite has been growing of late
+5dbb28	Now, let us taste this year's harvest!
+5dbb48	Let us all make merry and forget the heat
+5dbb64	I won't let the summer heat beat me
+5dbb80	I am always so sleepy these days
+5dbb9c	It is getting warmer little by little
+5dbbb8	Let us cut loose, at least at New Year
+5dbbd4	May this be a good year, too
+5dbbf0	A toast to the prosperity of our clan
+5dbc0c	I must set my goals for this year
+5dbc24	This year I shall soar higher still
+5dbc40	This red wine goes well with the meat
+5dbc60	Oho... what an unusual dish
+5dbc78	After the fast, my stomach can't... urgh
+5dbc98	Now this is a real curry
+5dbcb0	When it comes to meat, nothing beats mutton
+5dbcc8	Tea goes well with oily food
+5dbce8	A full imperial banquet
+5dbcf8	Kimchi warms the body
+5dbd14	Good food and wine... whoops
+5dbd30	I seem to be a little tipsy
+5dbd4c	Splendid dishes and fine wine...
+5dbd68	I so enjoyed today's feast
+5dbd88	Hee hee
+5dbd94	What dish is that?
+5dbda8	I don't drink, but feasts are fun
+5dbdc4	Oh, this meat is good
+5dbddc	Phew! I'm just getting started
+5dbdf0	Drink up, drink up...
+5dbe04	...Zzz... zzz...
+5dbe14	Well now, one more cup
+5dbe28	Wahahaha! Wine!
+5dbe3c	We must rest now and then
+5dbe54	Tomorrow we work hard again
+5dbe6c	It is good to talk like this
+5dbe8c	At times one wants to forget it all
+5dbea8	I am honored by the invitation
+5dbec0	Let us enjoy today to the full
+5dbedc	I am glad to hear all your voices
+5dbef4	A brief moment of rest
+5dbf08	If only it could always be like this
+5dbf24	Our nation is in safe hands
+5dbf3c	Feasts are such a delight
+5dbf68	Favor
+5dbf78	Do you approve?
+5dbf88	%s's %s negotiates with %s
+5dbfe8	Navy
+5dbff0	Build
+5dbff8	No tutor will be named for the prince.\nIs that OK?
+5dc024	Choose Heir
+5dc0a8	How close the ruler and consorts are
+5dc0c8	The clan's growth since its first ruler
+5dc0f0	Your diplomacy with other nations
+5dc110	Results and number of your caravans
+5dc12c	Your culture, by its items
+5dc148	How far each culture has grown at home
+5dc16c	Sum of ratings of all facilities built
+5dc190	Number and quality of your facilities
+5dc1b0	Sum of ratings of all generals hired
+5dc1d4	Number and quality of your generals
+5dc1f4	Number of battles your nation has fought
+5dc218	Total of battle ratings (5 points each)
+5dc240	Consort
+5dc244	Growth
+5dc24c	Trade
+5dc254	Items
+5dc260	Culture
+5dc268	Upkeep
+5dc270	Talent
+5dc278	Total
+5dc280	Battle
+5dc288	Kin
+5dc290	Relations
+5dc298	- %s: %s (%s) -
+5dc2b4	Current
+5dc2bc	%s Rating
+5dc2cc	%s: last year's rating
+5dc2dc	Rating
+5dc2ec	Sorbonne
+5dc2fc	Choose a name for the university
+5dc318	%s Univ.
+5dc320	Fall of %s
+5dc468	Princess
+5dc46c	%s,\nwhat is to be done with %s?
+5dc490	%s,\nwill you recruit %s?
+5dc4b0	Message: 
+5dc4c0	Did you want something of me?
+5dc4dc	%s Name
+5dc508	Scenario: %s
+5dc51c	Loading is finished
+5dc534	Saving is finished
+5dc5a8	Foreigner
+5dc5b0	Countryman
+5dc5b8	Son-in-law
+5dc5bc	Ruler
+5dc5c4	General 
+5dc5cc	Schemer 
+5dc5d4	Warrior 
+5dc5dc	Minister 
+5dc5e4	Stalwart 
+5dc668	Kin
+5dc670	Life
+5dc678	Combat
+5dc680	Domestic
+5dc688	Ability
+5dc690	General: %s
+5dc6c0	Relation
+5dc6c8	 Son-in-law
+5dc6cc	Nephew
+5dc6d0	Uncle
+5dc6d8	Brother
+5dc6e0	Son
+5dc6e8	Father-in-law
+5dc6f0	Father
+5dc6f4	Will this face do for me?
+5dc718	Banish %s?
+5dca9c	Tutor
+5dcaa4	Sell
+5dcaac	Buy
+5dcab4	Lord
+5dcabc	Recruit
+5dcac4	Settle
+5dcacc	Trade
+5dcad4	Move
+5dcadc	Spy
+5dcae4	Envoy
+5dcaec	Labor
+5dcaf4	Transport
+5dcafc	Army
+5dcb04	Skill
+5dcb0c	Combat Skills
+5dcb18	Domestic Skills
+5dcb24	Aptitude
+5dcb30	Pupil
+5dcb3c	Location
+5dcb44	City
+5dcb50	Origin
+5dcb5c	Acted
+5dcb64	Merit
+5dcb6c	Loyalty
+5dcb74	Rank
+5dcb98	Choose General
+5dcba4	Generals
+5dcbf4	There is not enough memory.\nTo play "%s",\nat least %s MB of memory is needed (recommended: %s MB)
+5dcc58	To play "%s",\na screen resolution of at least 800x600 is needed
+5dcca0	"%s" does not run in 16-color mode.\nSet the display to 256 colors or more, then start it again
+5dccfc	To play "%s",\nWindows 95 or Windows NT 4.00 or later is needed
+5dcd48	The application could not be initialized
+5dcf54	The game will end. Is that OK?
+5dcf8c	Cannot open %s
+5dcfa4	The size of %s has been changed
+5dcfc4	The number of colors in %s has been changed
+5dcfe0	The format of %s has been changed
+5dd004	%s is not a BMP file
+5dd070	%s leaves the game and the computer\ntakes over. Is that OK?
+5dd0c4	Command
+5dd0d0	Info
+5dd0d8	Wait
+5dd0e0	Power-Up
+5dd0ec	Move Map
+5dd0f8	Vassals
+5dd104	Lists
+5dd110	Map View
+5dd11c	Go To
+5dd12c	End Turn
+5dd134	&Close\tAlt+F4
+5dd148	&Restore
+5dd15c	Ma&ximize
+5dd168	Mi&nimize
+5dd174	&Move
+5dd180	&Size
+5dd190	Choose the place for the city
+5dd1b4	Choose a position on the map
+5dd1d0	The game will end and return to the opening screen.\nIs that OK?
+5dd274	Joan
+5dd280	Historical Event
+5dd530	Envoy
+5dd538	Farmer
+5dd540	Merchant
+5dd548	Minstrel
+5dd554	Biwa Player
+5dd560	Song Prince
+5dd56c	Gessler
+5dd578	Piper
+5dd584	Seer
+5dd58c	Soldier
+5dd594	The Pope
+5dd5a0	Priest
+5dd5a8	Doge of Venice
+5dd5b8	Blanche
+5dd5c4	Taoist
+5dd5cc	Sweden
+5dd5dc	Tolui
+5dd5e8	Edward I
+5dd5f8	Kulan
+5dd600	Yesui
+5dd60c	Yesugen
+5dd618	Naya'a
+5dd620	Kamakura
+5dd62c	William Tell
+5dd640	Recruit this person?
+5dd658	Dante
+5dd660	European League
+5dd670	Islamic League
+5dd680	East Asian League
+5dd690	South Asian League
+5dd6a0	Assassin
+5dd6a8	Jalal al-Din
+5dd6b4	Birger
+5dd6c0	Jianwen Emperor
+5dd6c8	Yongle Emperor
+5dd6d0	Taharten
+5dd710	Gold Income
+5dd71c	Food Income
+5dd728	Level %s
+5dd734	Level -
+5dd744	Build in %s's home style
+5dd760	No facility is chosen
+5dd780	Cultural Item: %s
+5dd7bc	Gain
+5dd7c4	Raises
+5dd7e8	Choose Item
+5dd7f8	Items
+5dda88	Abyssinia
+5dda94	Anuradhapura
+5ddaa4	Sukadana
+5ddab0	Pane
+5ddab8	Dongola
+5ddac4	Banjarmasin
+5ddad4	Aden
+5ddadc	Singapura
+5ddae8	Qaisaf
+5ddaf4	Madras
+5ddb00	Brunei
+5ddb0c	Warangal
+5ddb18	Deogir
+5ddb24	Kiajin
+5ddb30	Jeddah
+5ddb38	Dvaravati
+5ddb48	Muscat
+5ddb54	Somnath
+5ddb60	Pegu
+5ddb68	Hofuf
+5ddb70	Aswan
+5ddb7c	Medina
+5ddb88	Vijaya
+5ddb94	Mansura
+5ddba0	Tamralipti
+5ddbb0	Kannauj
+5ddbbc	Teredon
+5ddbc8	Isfahan
+5ddbd4	Sansho
+5ddbe0	Barca
+5ddbe8	Ava
+5ddbf0	Multan
+5ddbfc	Kerman
+5ddc08	Tripoli
+5ddc14	Guangzhou
+5ddc1c	Tarsus
+5ddc28	Tenes
+5ddc30	Baku
+5ddc38	Ryukyu
+5ddc40	Trebizond
+5ddc4c	Salonica
+5ddc58	Balkh
+5ddc60	Longxing
+5ddc68	Chongqing
+5ddc70	Kashgar
+5ddc7c	Khotan
+5ddc84	Golmud
+5ddc94	Dulan
+5ddca0	Rome
+5ddca8	Urgench
+5ddcb4	Cordoba
+5ddcc0	Xi'an
+5ddcc8	Nanjing
+5ddcd0	Sarai
+5ddcd8	Avignon
+5ddce4	Lisbon
+5ddcf0	Azov
+5ddcf8	Cluj
+5ddd04	Aksu
+5ddd0c	Talas
+5ddd14	Uralsk
+5ddd20	Mizhou
+5ddd28	Katalik
+5ddd34	Zurich
+5ddd40	Nantes
+5ddd48	Happo
+5ddd50	Moscow
+5ddd5c	Riga
+5ddd64	Bruges
+5ddd74	Liaoyang
+5ddd7c	Kyoto
+5ddd84	Lubeck
+5ddd94	Sayan
+5ddd9c	Copenhagen
+5dddac	Chagan
+5dddb8	Hamhung
+5dddc0	Dublin
+5dddcc	Edinburgh
+5ddddc	Muirana
+5dddec	Ezo
+5dde3c	OK
+5dde44	Detail
+5dde8c	Cannot read the variable map data file!
+5ddeb8	Cannot open the variable map data file!
+5ddee0	Cannot read the fixed map data file!
+5ddf0c	Cannot open the fixed map data file!
+5de00c	Sea Birds
+5de014	Swordfish
+5de01c	Mullet
+5de024	Whales
+5de04c	Sell: %d.%d  Buy: %d.%d
+5de064	River
+5de07c	%s (Level %s) 
+5de098	(Road) 
+5dfb38	Wall
+5dfb40	Village
+5dfb44	Town
+5dfb48	Gulf
+5dfb4c	Lake
+5dfb54	Mountains
+5dfb5c	Marsh
+5dfb64	Jungle
+5dfb6c	Forest
+5dfb74	Desert
+5dfb7c	Plains
+5dfb84	Coast
+5dfb8c	Open Sea
+5dfc30	Lost %d gold
+5dfc44	Gained %d food!
+5dfc60	Gained %d gold!
+5dfc7c	Lost %d food
+5dfc90	 Caravan (of %s)
+5dfca0	 and %d more
+5dfdc4	Ugh...
+5dfdd4	Not enough memory for the messages
+5dfdf8	The message file is missing
+5dfe38	Blank Map
+5dfe40	Control
+5dfe48	Region
+5dfe50	Terrain
+5dfeb8	Destination
+5dfed8	No more mobile units can be created
+5dffc4	Ignore
+5dffcc	Retry
+5dffd4	Abort
+5dffdc	No
+5dffe4	Yes
+5dffec	Cancel
+5dfff4	OK
+5dfffc	OK
+5e002c	Error
+5e0034	Confirm
+5e0064	Nation: %s
+5e0080	%d turns
+5e01a0	Power
+5e01a8	Title
+5e01b0	Power
+5e01b8	Joint target
+5e01c4	Asked by
+5e01cc	Allied w/
+5e01d4	Alliance
+5e01dc	Marriage
+5e01e4	Friendship
+5e0208	Choose Nation
+5e0210	Nations
+5e0220	Yelu Chucai
+5e022c	Richard I
+5e023c	John
+5e0244	Marco Polo
+5e0254	Latch
+5e0268	Is this place all right?
+5e0284	Too close to another city
+5e029c	No city can be built there
+5e02b4	No city can be built on a specialty
+5e02d4	New City
+5e0308	Beginner
+5e0314	Economy
+5e0320	Culture
+5e032c	Standard
+5e0334	Bonus %d/%d
+5e0344	Bonus %d/%d
+5e0358	Bonus %2d/%2d
+5e036c	New Ruler
+5e0374	This general's data will be reset.\nIs that OK?
+5e03a0	There are ruler ability bonus points left.\nFinish anyway?
+5e03e0	Type
+5e03e8	Capital
+5e03f0	Nation
+5e0400	Change %s Name
+5e040c	That %s name is already in use.\nPlease enter another %s name
+5e0444	Up to 16 letters
+5e0454	Choose the general's name
+5e046c	General's Name
+5e0478	That general's name is already in use.\nPlease enter another name
+5e04b4	New Ruler Opening
+5e06fc	Chen
+5e0700	Li
+5e0704	Zhao
+5e0708	Wang
+5e070c	Wanyan
+5e0718	Fujiwara
+5e0720	Wada
+5e0728	Satake
+5e0730	Hiki
+5e0738	Miura
+5e0740	Kudo
+5e0748	Kujo
+5e0750	Kiyohara
+5e0758	Kira
+5e0760	Chikugo
+5e0768	Ando
+5e0770	Saito
+5e0778	Takashina
+5e0780	Takeda
+5e0788	Chiba
+5e0790	Ota
+5e0798	Makabe
+5e07a0	Funada
+5e07a8	Bito
+5e07b0	Kato
+5e07b8	Muto
+5e07c0	Murakami
+5e07c8	Mori
+5e07d0	Moro
+5e07d8	Yamada
+5e07e0	Yoshida
+5e07e8	Yokoyama
+5e07f0	Wakasa
+5e07f8	Suruga
+5e0800	Ishikawa
+5e0808	Yori
+5e080c	Sane
+5e0810	Yoshi
+5e0814	Yasu
+5e0818	Kiyo
+5e081c	Tada
+5e0820	Tame
+5e0824	Michi
+5e0828	Mori
+5e082c	Sada
+5e0830	Masa
+5e0834	Toki
+5e0838	Chika
+5e083c	Masa
+5e0840	ie
+5e0844	taka
+5e0848	uji
+5e084c	tsuna
+5e0850	naga
+5e0854	fusa
+5e0858	hisa
+5e085c	nobu
+5e0860	Zhu
+5e0864	Liu
+5e0868	Zheng
+5e086c	Shi
+5e0870	Hu
+5e0874	Yang
+5e0878	Shiba
+5e0880	Toku
+5e0884	Yuan
+5e0888	Da
+5e088c	Jian
+5e0890	An
+5e0894	Fumi
+5e0898	Yong
+5e089c	Xiong
+5e08a0	Mei
+5e08a4	Aki
+5e08a8	Jun
+5e08ac	Rong
+5e08b0	Dun
+5e08b4	Guang
+5e08b8	Yan
+5e08bc	Yue
+5e08c0	Jun
+5e08c4	Shi
+5e08c8	Huan
+5e08cc	Bai
+5e08d0	Biao
+5e08d4	Hu
+5e08d8	Long
+5e08dc	Lang
+5e08e0	Tsuru
+5e08e4	Ying
+5e08e8	Jiu
+5e08ec	-kan
+5e08f4	Bota
+5e08fc	Dupa
+5e0904	Mtso
+5e090c	She
+5e0914	Dai
+5e091c	Gai
+5e0924	Toku
+5e092c	Gin
+5e0934	Kuru
+5e093c	Jin
+5e0944	Mur
+5e094c	Pal
+5e0954	Rupa
+5e095c	Ban
+5e0964	Jaya
+5e096c	Raja
+5e0978	Kura
+5e0980	Dora
+5e0988	Tu
+5e0990	Hatu
+5e0998	Rucha
+5e09a0	Kan
+5e09a8	Du
+5e09b0	Shan
+5e09b8	Beg
+5e09c0	Mur
+5e09c8	Hai
+5e09d0	Bayir
+5e09d8	Al-
+5e09e0	Ali 
+5e09e8	Ibn 
+5e09f4	Amr 
+5e0a00	Amaq 
+5e0a0c	Nizam 
+5e0a18	Il-
+5e0a20	Hasan 
+5e0a2c	Abi
+5e0a34	Kay
+5e0a3c	Mah
+5e0a44	Zita
+5e0a4c	Abel
+5e0a58	Mett
+5e0a60	Mimna
+5e0a6c	Hifna
+5e0a74	Hijan
+5e0a80	Haffa
+5e0a8c	Firaq
+5e0a98	Kaif
+5e0aa0	Yusef
+5e0aa8	Karushi
+5e0ab4	Jewde
+5e0ac0	Rahan
+5e0ac8	Braha
+5e0ad0	Minaf
+5e0adc	Baker
+5e0ae4	Wijee
+5e0af0	Keat
+5e0af8	Kere
+5e0b00	Lanti
+5e0b0c	Sukki
+5e0b18	Tikka
+5e0b24	Azir
+5e0b30	Ur
+5e0b38	Natum
+5e0b44	A-men
+5e0b50	Tehni
+5e0b58	Haim
+5e0b60	Selash
+5e0b6c	Riza
+5e0b74	Svoa
+5e0b80	Said
+5e0b8c	Rashin
+5e0b98	Ali
+5e0ba0	Gin
+5e0ba8	Mustar
+5e0bb4	Badi
+5e0bbc	Maruk
+5e0bc8	Bakkel
+5e0bd4	Bay
+5e0bdc	Kadam
+5e0be8	Sadam
+5e0bf0	Ir
+5e0bf8	Ifmar
+5e0c04	Muruk
+5e0c0c	Barn
+5e0c14	Nike
+5e0c1c	Os
+5e0c24	Us
+5e0c2c	Raq
+5e0c34	Bu
+5e0c38	Al
+5e0c40	Kutu
+5e0c48	Jil
+5e0c50	Bee
+5e0c58	Stul
+5e0c64	Alek
+5e0c6c	Andre
+5e0c78	Nicola
+5e0c80	Ilke
+5e0c88	Kara
+5e0c90	Kayan
+5e0c98	Reni
+5e0ca0	Resh
+5e0ca8	Kundu
+5e0cb4	Alekra
+5e0cc0	Banga
+5e0cc8	Savai
+5e0cd4	Milo
+5e0cdc	Dimi
+5e0ce4	Voila
+5e0cf0	Ra
+5e0cf4	Drag
+5e0cfc	Radu
+5e0d04	Vla
+5e0d0c	Vdo
+5e0d14	Fano
+5e0d1c	Ios
+5e0d24	Nikos
+5e0d2c	Ines
+5e0d34	Dor
+5e0d3c	tti
+5e0d44	Dart
+5e0d4c	Hunya
+5e0d54	Vila
+5e0d5c	Gosh
+5e0d64	tza
+5e0d6c	Mir
+5e0d74	Ye
+5e0d7c	Ash
+5e0d84	Lav
+5e0d8c	Siam
+5e0d94	Tif
+5e0d9c	sh
+5e0da4	Gios
+5e0dac	Ave
+5e0db4	Iva
+5e0dbc	Vise
+5e0dc4	Kaus
+5e0dcc	Kasta
+5e0dd4	Gast
+5e0ddc	Gyov
+5e0de4	Ki
+5e0de8	Ka
+5e0dec	Ma
+5e0df0	Savo
+5e0df8	Kure
+5e0e00	Go
+5e0e04	Sama
+5e0e0c	Shche
+5e0e14	Shida
+5e0e1c	Nido
+5e0e24	Mi
+5e0e28	Myu
+5e0e30	Vo
+5e0e38	E
+5e0e3c	Yu
+5e0e40	O
+5e0e44	Na
+5e0e48	Taga
+5e0e50	rescu
+5e0e58	rsky
+5e0e64	linsky
+5e0e70	rkov
+5e0e78	rnov
+5e0e80	chkov
+5e0e88	nov
+5e0e90	vich
+5e0e9c	niev
+5e0ea4	rolf
+5e0eac	yel
+5e0eb4	riko
+5e0ebc	tso
+5e0ec4	rizzo
+5e0ed0	chiev
+5e0ed8	novsky
+5e0ee4	nsky
+5e0ef0	rchin
+5e0ef8	var
+5e0f04	rinza
+5e0f10	ruga
+5e0f18	ve
+5e0f20	rolov
+5e0f28	rat
+5e0f30	velian
+5e0f3c	Jean 
+5e0f48	Guy de 
+5e0f54	Perier 
+5e0f60	Aime 
+5e0f6c	Simon 
+5e0f78	Alain 
+5e0f84	Henri 
+5e0f90	Gil 
+5e0f98	Pius 
+5e0fa4	Milon 
+5e0fb0	Le 
+5e0fb8	Remi 
+5e0fc0	Guerin 
+5e0fcc	Elif 
+5e0fd8	Max 
+5e0fe4	Rayly 
+5e0ff0	Ira 
+5e0ff8	Maurice 
+5e1004	Isaac 
+5e1010	Nicolas 
+5e101c	Saint-
+5e1024	Rio 
+5e102c	Ville-
+5e1038	Duo 
+5e1044	Troyes 
+5e1050	Comte
+5e1058	Gille
+5e1060	Perier
+5e1068	Vieux
+5e1070	Roland
+5e107c	Bourrier
+5e1088	Damia
+5e1090	Piaf
+5e109c	Rose
+5e10a4	Pio
+5e10ac	Michel
+5e10b8	Marche
+5e10c4	Destaso
+5e10d0	Potti
+5e10dc	Barre
+5e10e4	Magne
+5e10f0	Guidry
+5e10f8	Guine
+5e1100	Escale
+5e110c	Augu
+5e1118	Girac
+5e1124	Garnier
+5e1130	Depuis
+5e113c	Beine
+5e1144	Dufy
+5e1150	Des Ans
+5e115c	Leville
+5e1168	Villaret
+5e1174	Sable
+5e117c	Paillan
+5e1188	Francois
+5e1194	Jean
+5e119c	Julien
+5e11a8	Camille
+5e11b4	Auguste
+5e11c4	Lyon
+5e11cc	Francis
+5e11d8	Constance
+5e11e8	Julius
+5e11f4	Cesar
+5e1200	Arnaud
+5e120c	Arthur
+5e121c	Bernard
+5e1228	Albert
+5e1234	Adrien
+5e1240	Vincent
+5e1250	Lawrence
+5e125c	Geoffroy
+5e1268	Hubert
+5e1274	Felix
+5e1280	Jouot
+5e128c	Gilbert
+5e1298	Ulysse
+5e12a4	Emil
+5e12b0	Milon
+5e12b8	Claude
+5e12c4	Henri
+5e12cc	Joliot
+5e12d8	Geoffrey
+5e12e4	Justin
+5e12f4	Thomas 
+5e1300	Jeff 
+5e130c	John 
+5e1318	Lyle 
+5e1324	Bill 
+5e132c	Billy 
+5e1338	Gene 
+5e1344	Phil 
+5e1350	Rick 
+5e135c	Zack 
+5e1368	Oz 
+5e1370	Lewis 
+5e137c	Todd 
+5e1388	Rob 
+5e1390	Doug 
+5e1398	Sam 
+5e13a0	Paul 
+5e13ac	Alec 
+5e13b8	Ben 
+5e13c0	Kirk 
+5e13cc	Bert 
+5e13d8	Ike 
+5e13e4	Ness 
+5e13ec	Buck 
+5e13f8	Long
+5e1400	Young
+5e1408	Lawrence
+5e1414	Pitt
+5e141c	Robson
+5e1428	Pond
+5e1430	Eden
+5e143c	Wright
+5e1444	Ockham
+5e1450	Gate
+5e1458	Ridley
+5e1460	Little
+5e1468	Parker
+5e1474	Smith
+5e147c	Watts
+5e1484	Mead
+5e148c	Regal
+5e1498	Morton
+5e14a4	Load
+5e14ac	Brook
+5e14b8	Black
+5e14c4	White
+5e14d0	Green
+5e14dc	Wynn
+5e14e4	Henry
+5e14f0	James
+5e14fc	Robert
+5e1508	George
+5e1514	Edward
+5e1520	Harold
+5e152c	Jonathan
+5e1538	Daniel
+5e1544	William
+5e1550	Thomas
+5e155c	Douglas
+5e1568	Watson
+5e1574	Anthony
+5e1580	Edgar
+5e158c	Andrew
+5e1598	Adrian
+5e15a8	Howard
+5e15b4	Randall
+5e15c0	Gilbert
+5e15cc	Ralph
+5e15d4	Vivian
+5e15e4	Keith
+5e15ec	Steve
+5e15f8	David
+5e1604	Raymond
+5e1610	Frederick
+5e161c	Paul
+5e1624	Peter
+5e1630	Winston
+5e1640	Graham
+5e164c	Roger
+5e1658	Samson
+5e1664	Robin
+5e166c	Edmund
+5e1678	Paya
+5e1680	Nwe
+5e1688	Nagara
+5e1690	Vana
+5e1698	ja
+5e16a0	Mara
+5e16a8	Lal
+5e16b0	Chan
+5e16b8	Raya
+5e16c0	Sin
+5e16c8	ri
+5e16d0	Vna
+5e16d8	Van
+5e16e0	sha
+5e16e8	Liebe
+5e16f0	Riede
+5e16f8	Sieg
+5e1700	Hans
+5e1708	Brau
+5e1710	Hilde
+5e1718	Lanz
+5e1720	Feuer
+5e172c	Stein
+5e1738	Bern
+5e1740	Will
+5e1748	Hill
+5e1750	Jule
+5e175c	Kaul
+5e1764	Rainer
+5e1770	Roden
+5e177c	Schwarz
+5e1788	Hildes
+5e1794	Fisch
+5e17a0	Gott
+5e17a8	Volf
+5e17b4	Dean
+5e17c0	Ritzen
+5e17cc	Gorti
+5e17d8	hoft
+5e17e0	berg
+5e17e8	bain
+5e17f0	bart
+5e17f8	beck
+5e1800	back
+5e1808	graf
+5e1810	bach
+5e1818	heitz
+5e1820	dain
+5e1828	helm
+5e1830	marck
+5e1838	wig
+5e1840	muth
+5e1848	ring
+5e1850	weiss
+5e1858	reich
+5e1860	summer
+5e1868	mund
+5e1870	zig
+5e1878	kafs
+5e1880	luft
+5e1888	bram
+5e1890	raft
+5e1898	waltz
+5e18a0	Franz
+5e18ac	Wilhelm
+5e18bc	Ernst
+5e18c8	Heinrich
+5e18d8	Georg
+5e18e4	Wolf
+5e18f0	Erik
+5e18fc	Adolf
+5e1908	Theodor
+5e1914	Konstantin
+5e1924	Joachim
+5e1930	Albrecht
+5e1940	Siegmund
+5e1950	Raimund
+5e195c	Richard
+5e1968	Michael
+5e1974	Maximilian
+5e1984	Leopold
+5e1990	Matthias
+5e199c	Sigismund
+5e19ac	Klaus
+5e19b8	Johann
+5e19c0	Oskar
+5e19cc	Georges
+5e19d8	Martin
+5e19e4	Josef
+5e19f0	Prinz
+5e19fc	Karl
+5e1a04	Hermann
+5e1a10	Gregor
+5e1a1c	Jakob
+5e1a24	Quantz
+5e1a30	Erich
+5e1a3c	Gottlieb
+5e1a4c	Alfred
+5e1a5c	Ere 
+5e1a68	Trio 
+5e1a74	Mika 
+5e1a7c	Cicco 
+5e1a88	Marco 
+5e1a94	Julio 
+5e1aa0	Jacopo 
+5e1aac	Vito 
+5e1ab8	Ugo 
+5e1ac4	Carlo 
+5e1ad0	Aguire 
+5e1adc	Leon 
+5e1ae8	Paolo 
+5e1af4	Geni 
+5e1b00	Gae 
+5e1b08	Mario 
+5e1b14	Gio 
+5e1b1c	Tomaso 
+5e1b28	Aldo 
+5e1b34	Niccolo 
+5e1b40	Marino 
+5e1b4c	Orso 
+5e1b58	Banco 
+5e1b64	Tre 
+5e1b6c	Bottoni
+5e1b78	Micaelo
+5e1b84	Salo
+5e1b8c	Pedro
+5e1b94	Torri
+5e1b9c	Pozzo
+5e1ba8	Salini
+5e1bb4	Vino
+5e1bc0	Vito
+5e1bcc	Bossi
+5e1bd4	Rossi
+5e1bdc	Caccio
+5e1be8	Bottaro
+5e1bf4	Bosco
+5e1bfc	Papini
+5e1c08	Fianna
+5e1c14	Biure
+5e1c20	Rio
+5e1c28	Napoli
+5e1c30	Faro
+5e1c38	Rina
+5e1c40	Mira
+5e1c48	Cosimo
+5e1c50	Borgie
+5e1c5c	Pietta
+5e1c68	En
+5e1c70	Ren
+5e1c78	Kiri
+5e1c80	Vi
+5e1c88	Gri
+5e1c90	Ta
+5e1c94	Pri
+5e1c9c	Con
+5e1ca4	Mon
+5e1cac	Pie
+5e1cb4	Mari
+5e1cbc	Trevi
+5e1cc8	Col
+5e1cd0	Parte
+5e1cd8	liano
+5e1ce4	zio
+5e1cec	limani
+5e1cf8	Dan
+5e1d00	Uri
+5e1d08	tarini
+5e1d14	cogna
+5e1d20	Cor
+5e1d28	tario
+5e1d30	liere
+5e1d3c	Vizan
+5e1d48	Nico
+5e1d50	diano
+5e1d5c	Fisco
+5e1d68	Tova
+5e1d70	Vittorio
+5e1d80	Alessandro
+5e1d90	Bernardo
+5e1d9c	Cesare
+5e1da8	Giovanni
+5e1db4	Andrea
+5e1dc0	Antonio
+5e1dcc	Leonardo
+5e1dd8	Bonifazio
+5e1dec	Basilio
+5e1df8	Benedetto
+5e1e04	Arturo
+5e1e14	Gregorio
+5e1e20	Gerardo
+5e1e2c	Chirico
+5e1e34	Guido
+5e1e40	Maurizio
+5e1e4c	Pietro
+5e1e58	Leone
+5e1e64	Giacobo
+5e1e70	Giuseppe
+5e1e7c	Bruno
+5e1e88	Giacomo
+5e1e94	Elio
+5e1e9c	Victorio
+5e1eac	Marco
+5e1eb4	Paolo
+5e1ebc	Carlo
+5e1ec4	Giacomo
+5e1ed0	Guglielmo
+5e1edc	Salvatore
+5e1eec	Battista
+5e1ef8	Lorenzo
+5e1f04	Viole
+5e1f10	Viola
+5e1f1c	Rosario
+5e1f28	Calogero
+5e1f34	Genco
+5e1f40	Carmine
+5e1f4c	Emanuele
+5e1f5c	Raffaele
+5e1f6c	Cesario
+5e1f78	Francesco
+5e1f88	Castellano
+5e1f98	Silvio
+5e1fa4	Gennaro
+5e1fb0	Fabro
+5e1fbc	Michele
+5e1fc8	Sefino
+5e1fd4	Piesanti
+5e1fe4	Carlos 
+5e1ff0	Enrico 
+5e1ffc	Joseph 
+5e2008	Girolamo 
+5e2014	Roberto 
+5e2020	Daniel 
+5e202c	Felipe 
+5e2038	Julian 
+5e2044	Rodrigo 
+5e2050	Vicente 
+5e205c	Franco 
+5e2068	Thomson 
+5e2074	Donovan 
+5e2080	Patov
+5e2088	Lino
+5e2090	Leon
+5e2098	Keen
+5e20a0	Biske
+5e20a8	Anou
+5e20b0	Guise
+5e20b8	Porto
+5e20c0	Nuovo
+5e20c8	Nero
+5e20d0	Vari
+5e20d8	Colon
+5e20e0	Pizarro 
+5e20ec	Miguel 
+5e20f8	Mateo 
+5e2104	Pablo 
+5e2110	Pedro 
+5e211c	Cesar 
+5e2128	Don 
+5e2130	Jose 
+5e2138	Macia 
+5e2144	Sanz 
+5e2150	Dario 
+5e215c	Colosimo
+5e2168	Julian
+5e2174	Matia
+5e2180	Ludovico
+5e218c	Jacobo
+5e2194	Franco
+5e21a0	Santana
+5e21ac	Guerrero
+5e21b4	Sanche
+5e21c0	Sande
+5e21c8	Suria
+5e21d4	Arti
+5e21e0	Cirone
+5e21ec	Fernando
+5e21fc	Gaspar
+5e2208	Enrique
+5e2214	Ricardo
+5e2220	Victor
+5e222c	Esteban
+5e2238	Amadeo
+5e2244	Joan
+5e2250	Mateo
+5e2258	Sebastian
+5e2268	Garcia
+5e2274	Vasco
+5e2280	Manuel
+5e228c	Camilo
+5e2294	Felipe
+5e22a0	Afonso
+5e22ac	Miguel
+5e22b4	Frederico
+5e22c0	Diego
+5e22cc	Cesar
+5e22d4	Jorges
+5e22e0	Luis
+5e22e8	Guillermo
+5e22f4	Agustin
+5e2304	Hernando
+5e2310	Christofa
+5e2320	Domenico
+5e232c	Salve
+5e2338	Castrat
+5e2348	Gaspare
+5e2354	Park
+5e2358	Kwon
+5e235c	No
+5e2360	Lim
+5e2364	Shin
+5e2368	Heo
+5e236c	Hak
+5e2370	Geon
+5e2374	Ma
+5e2378	Yeong
+5e237c	Hyeon
+5e2380	Cheol
+5e2384	Min
+5e2388	Hwan
+5e238c	Jung
+5e2390	Seong
+5e2394	Heon
+5e2398	Hun
+5e239c	Ho
+5e23a0	Erik 
+5e23ac	Jonas 
+5e23b8	Johan 
+5e23c4	Oreli 
+5e23d0	Chris 
+5e23dc	Heran 
+5e23e8	Jan 
+5e23f0	Jacob 
+5e23fc	Theo 
+5e2404	Hans 
+5e2410	Karl 
+5e241c	Rudy 
+5e2428	Luke 
+5e2434	Dex 
+5e2440	Wulf
+5e2448	Schul
+5e2450	Hanson
+5e245c	Brolin
+5e2468	Orlik
+5e2474	Orlov
+5e2480	Killing
+5e248c	Bjorson
+5e2498	Pilson
+5e24a4	Holm
+5e24ac	Hansen
+5e24b8	Josten
+5e24c4	Joost
+5e24d0	Ludvik
+5e24dc	Volg
+5e24e8	Vance
+5e24f4	Villon
+5e2500	Burns
+5e250c	Florel
+5e2518	Gustaf
+5e2524	Karl
+5e252c	Oskar
+5e2538	Christofer
+5e2548	Magnus
+5e2554	Harald
+5e2560	Sven
+5e256c	Christian
+5e257c	Guttorm
+5e2588	Nils
+5e2590	Roald
+5e259c	Jalmari
+5e25a8	Jacobsen
+5e25b4	Levin
+5e25c0	Wisborg
+5e25d0	Axel
+5e25dc	Mauritz
+5e25e8	Jorg
+5e25f0	Anders
+5e25fc	Jan
+5e2604	Johan
+5e260c	Frey
+5e2614	Ymir
+5e261c	Vidar
+5e2628	Alf
+5e2630	Nathan
+5e263c	Jansson
+5e2648	Katioli
+5e2654	Thomson
+5e2660	Yerman
+5e266c	Gn
+5e2670	Kaoru
+5e2674	Yuki
+5e2678	Haruka
+5e267c	Koto
+5e2680	Aya
+5e2684	Akane
+5e2688	Kasumi
+5e268c	Tomoe
+5e2690	Katsura
+5e2694	Azusa
+5e2698	Tachibana
+5e269c	Ai
+5e26a0	Aoi
+5e26a4	Sakura
+5e26a8	Oto
+5e26ac	Ori
+5e26b0	Nagisa
+5e26b4	Murasaki
+5e26b8	Momo
+5e26bc	Shinobu
+5e26c0	Tae
+5e26c4	Fuji
+5e26c8	Suzu
+5e26cc	Mari
+5e26d0	Yui
+5e26d4	Yu
+5e26d8	Yumi
+5e26dc	Koi
+5e26e0	Yodo
+5e26e4	Tsuki
+5e26e8	Kiku
+5e26ec	Asa
+5e26f0	Hoshi
+5e26f4	Tsubaki
+5e26f8	Hana
+5e26fc	Midori
+5e2700	Kaze
+5e2704	Fue
+5e2708	Kaede
+5e270c	Cho
+5e2710	Tama
+5e2714	Hikari
+5e2718	Aya
+5e271c	Yoshi
+5e2720	Arare
+5e2724	Sen
+5e2728	Momo
+5e272c	Man
+5e2730	Yo
+5e2734	Yo
+5e2738	Miyako
+5e273c	Shizuku
+5e2740	Chitose
+5e2748	Otori
+5e274c	Suzume
+5e2750	Uguisu
+5e2754	Toki
+5e275c	Kiji
+5e2760	Shirasagi
+5e2768	Hashibami
+5e276c	Ushio
+5e2770	Tsuyu
+5e2774	Mutsu
+5e2778	Kisaragi
+5e2780	Yayoi
+5e2788	Kiri
+5e278c	Hibiki
+5e2790	Sazanami
+5e2794	Ren
+5e2798	Nara
+5e279c	Ma
+5e27a0	Satsuki
+5e27a4	Uri
+5e27a8	Kurenai
+5e27ac	Sumire
+5e27b0	Hibari
+5e27b8	Liang
+5e27bc	Ei
+5e27c0	Shige
+5e27c4	Yasu
+5e27c8	Masa
+5e27cc	Mi
+5e27d0	Sa
+5e27d4	Ta
+5e27d8	Tomo
+5e27dc	Hito
+5e27e0	Oki
+5e27e4	Megumi
+5e27e8	Taka
+5e27ec	Ama
+5e27f0	Ran
+5e27f4	Shizu
+5e27f8	Yu
+5e27fc	Teru
+5e2800	An
+5e2808	Lun
+5e2810	Lukna
+5e2818	Lan
+5e2820	Lin
+5e2828	Luk
+5e2830	Lik
+5e2838	Tori
+5e2840	Luche
+5e2848	Lichu
+5e2850	Shana
+5e2858	Haar
+5e2860	Rata
+5e2868	Ti
+5e2870	Zard
+5e2878	Lien
+5e2880	Ida
+5e2888	Tima
+5e2890	Dia
+5e2898	Lis
+5e28a0	Lett
+5e28a8	Rette
+5e28b0	Dora
+5e28b8	Sia
+5e28c0	Riche
+5e28cc	Anne
+5e28d4	Rix
+5e28dc	Grace
+5e28e8	Roxane
+5e28f4	Aimee
+5e28fc	Rosanna
+5e2908	Carla
+5e2910	Katherine
+5e291c	Catherine
+5e2928	Cindy
+5e2934	Karen
+5e293c	Charlotte
+5e294c	Charlotte
+5e295c	Christina
+5e296c	Christine
+5e297c	Christine
+5e298c	Clara
+5e2994	Claire
+5e299c	Iris
+5e29a4	Elizabeth
+5e29b0	Elisabeth
+5e29c0	Isabelle
+5e29cc	Emmanuelle
+5e29d8	Francisca
+5e29e8	Francoise
+5e29f8	Henrietta
+5e2a08	Helen
+5e2a10	Helene
+5e2a1c	Gloria
+5e2a28	Isabella
+5e2a34	Jane
+5e2a40	Jeanne
+5e2a4c	Margaret
+5e2a5c	Margarita
+5e2a6c	Mary
+5e2a74	Maria
+5e2a7c	Pamela
+5e2a84	Matilda
+5e2a90	Sally
+5e2a98	Sophie
+5e2aa4	Susanna
+5e2ab0	Eleanor
+5e2abc	Suzanne
+5e2ac8	Lorraine
+5e2ad4	Therese
+5e2ae0	Wilhelmine
+5e2af4	Luisa
+5e2b00	Julienne
+5e2b10	Natalie
+5e2b1c	Lillian
+5e2b28	Patricia
+5e2b34	Marian
+5e2b40	Sharon
+5e2b4c	Ellis
+5e2b54	Violetta
+5e2b64	Sylvia
+5e2b70	Laura
+5e2b78	Kelly
+5e2b80	Eileen
+5e2b8c	Olivia
+5e2b98	Loretta
+5e2ba4	Diana
+5e2bb0	Jennifer
+5e2bc0	Lydia
+5e2bcc	Victoria
+5e2bdc	Fran
+5e2be4	Joyce
+5e2bf0	Giulietta
+5e2c00	Julia
+5e2c08	Kazarin
+5e2c14	Anastasia
+5e2c24	Nikita
+5e2c30	Marta
+5e2c38	Sofia
+5e2c44	Bianca
+5e2c50	Sigria
+5e2c5c	Marianne
+5e2c68	Bozena
+5e2c74	Salome
+5e2c7c	Euphemia
+5e2c8c	Catalina
+5e2c98	Irene
+5e2ca4	Zora
+5e2cac	Pandora
+5e2cb8	Alexandra
+5e2cc8	Sandra
+5e2cd4	Anita
+5e2ce0	Evia
+5e2cec	Sarah
+5e2cf4	Elise
+5e2d00	Sevilla
+5e2d0c	Joju
+5e2d18	Gabriela
+5e2d24	Michaela
+5e2d30	Teriera
+5e2d3c	Eva
+5e2d44	Mariah
+5e2d50	Elvia
+5e2d5c	Prisia
+5e2d68	Helena
+5e2d70	Bradica
+5e2d7c	Mariya
+5e2d88	Julian
+5e2d94	Valerian
+5e2da4	Teresa
+5e2dac	Constancia
+5e2dbc	Stasia
+5e2dc8	Natasha
+5e2dd4	Fiana
+5e2de0	Erin
+5e2de8	Cynthia
+5e2df4	Antonia
+5e2e00	Sonia
+5e2e08	Lilith
+5e2e10	Ozaria
+5e2e1c	Rosamia
+5e2e28	Premia
+5e2e34	Athena
+5e2e3c	Miranda
+5e2e48	Cecilia
+5e2e54	Agnes
+5e2e60	Dalia
+5e2e68	Eltriche
+5e2e78	Claudia
+5e2e88	Mildia
+5e2e94	Nadia
+5e2ea0	Cassandra
+5e2eac	Lorena
+5e2eb8	Aleysia
+5e2ec4	Leibia
+5e2ed0	Kasha
+5e2edc	Muriella
+5e2ee8	Anice
+5e2ef4	Systia
+5e2f00	Tatiana
+5e2f0c	Ilia
+5e2f14	Lady
+5e2f1c	Pr.
+5e2f24	Gov.
+5e2f2c	Regime
+5e2f34	Court
+5e2f3c	Kingdom
+5e2f44	Land
+5e2f48	Dynasty
+5e2f50	Emp.
+5e2f58	League
+5e2f60	Duchy
+5e2f68	Later
+5e2f6c	Qi
+5e2f70	Qin
+5e2f74	Jin
+5e2f78	Zhou
+5e2f7c	Han
+5e2f80	Wei
+5e2f84	Lu
+5e2f88	Shu
+5e2f8c	Wu
+5e2f90	Chu
+5e2f94	Yue
+5e2f98	Jing
+5e2f9c	Jiang
+5e2fa0	Xu
+5e2fc8	Qutuz
+5e2fd4	Feast
+5e3010	Defend
+5e3018	Attack
+5e3020	Choose Defending Support
+5e3034	Choose Attacking Support
+5e3048	Defense
+5e3050	%s: %s
+5e305c	Call to Arms
+5e306c	Specialty: %s
+5e30a4	Base Value
+5e30b0	Affects
+5e30d8	Choose Specialty
+5e30e4	Goods
+5e3144	Arthur
+5e3150	Alexander
+5e3164	Ramesses
+5e3170	Hammurabi
+5e317c	Rama
+5e3184	Xie of Shang
+5e318c	Himiko
+5e3194	Event
+5e31c4	%s asks
+5e3260	No road shape is chosen
+5e32ac	Work on the chosen wall stops and the\norders of %d generals are canceled.\nIs that OK?
+5e3300	Done
+5e3308	Dist
+5e3310	Section
+5e3330	Join a road already being built,\nor open a new road.
+5e3370	Finished ones in dark
+5e338c	Show all roads
+5e33a4	Build Road
+5e33b0	No road project is chosen.
+5e33d0	Stop building the chosen road
+5e33f0	The save data file could not be opened
+5e343c	Clear Points     %4d
+5e3454	Bonus Points     %4d
+5e346c	Growth Points    %4d
+5e3484	Culture Points   %4d
+5e349c	Your Points      %4d
+5e34e0	%d  Kin          Growth  %7u  /  Consorts %7u
+5e3514	%d  Relations    Trade   %7u  /  Diplomacy%7u
+5e3548	%d  Culture      Culture %7u  /  Items    %7u
+5e357c	%d  Facilities   Upkeep  %7u  /  Building %7u
+5e35b0	%d  Generals     Talent  %7u  /  Recruits %7u
+5e35e4	%d  Battles      Battle  %7u  /  Total    %7u
+5e3670	%s will be overwritten. Is that OK?
+5e3698	New File
+5e36a4	Choose the file to save the data in
+5e36d0	Choose the file to load the data from
+5e36fc	Save
+5e3704	Saved
+5e3710	Game Date
+5e371c	Players
+5e3724	Nation
+5e372c	Ruler Now
+5e3738	File
+5e37b8	Ruler
+5e37d4	 %d 
+5e37dc	New Realm
+5e37e4	Choose this to create one
+5e3800	New Ruler (not made)
+5e3810	A new ruler is registered.\nIf you cancel, the new ruler's data will be erased.\nIs that OK?
+5e3868	Create a new ruler?
+5e388c	Remove the new ruler %s?
+5e38b4	8 players are registered already
+5e3c40	The Navigator
+5e3c4c	Commander of the Southern Voyages
+5e3c60	Zheng He
+5e3c68	Founder of Joseon Korea
+5e3c7c	Yi Seong-gye
+5e3c84	3rd Muromachi Shogun
+5e3c98	Yoshimitsu
+5e3ca4	Captain of the White Company
+5e3cb8	Hawkwood
+5e3cc8	The Valiant Black Prince
+5e3ce4	Edward
+5e3cf8	Founder of the Order of the Garter
+5e3d10	Edward III
+5e3d20	Genius of the Hundred Years' War
+5e3d30	du Guesclin
+5e3d40	The Wise
+5e3d48	Charles V
+5e3d58	Father of Bohemia
+5e3d68	Charles IV
+5e3d74	Poland's Only Great King
+5e3d90	Casimir III
+5e3da0	Lightning over the Balkans
+5e3db8	Bayezid
+5e3dc4	Ottoman Sultan
+5e3ddc	Murad I
+5e3de8	Schemer of the Yongle Emperor
+5e3df8	Yao Guangxiao
+5e3e00	Greatest Hero of the Early Ming
+5e3e10	Xu Da
+5e3e18	The Later Yongle Emperor
+5e3e28	Zhu Di
+5e3e30	Founder of the Ming
+5e3e3c	Zhu Yuanzhang
+5e3e44	Genghis Khan Reborn
+5e3e5c	Timur
+5e3e68	Victor of the Neva
+5e3e78	Alexander
+5e3e88	The Wandering Minstrel
+5e3ea0	Ulrich
+5e3eac	Author of the Goseibai Shikimoku
+5e3ec0	Hojo Yasutoki
+5e3ecc	The Victorious
+5e3ed4	Valdemar
+5e3ee4	Vanguard of the King of Rome
+5e3ef4	Ezzelino
+5e3f04	First Modern Man on a Throne
+5e3f18	Friedrich II
+5e3f2c	The Saint
+5e3f34	Louis IX
+5e3f40	Last Bulwark of the Jin
+5e3f50	Wanyan Heshang
+5e3f5c	Sage of the Western Regions
+5e3f68	Yalavach
+5e3f74	Brain of the Mongol Empire
+5e3f8c	Heir of Ogedei Khan
+5e3fa4	Guyuk
+5e3fac	The Wise Khan
+5e3fbc	Batu
+5e3fc4	Founder of the Ilkhanate
+5e3fd8	Hulagu
+5e3fe0	Founder of the Yuan
+5e3fec	Kublai
+5e3ff8	The Resolute 4th Khan
+5e4014	Mongke
+5e401c	Hero of the Jin Campaign
+5e4030	Keeper of the Yasa
+5e403c	Chagatai
+5e4048	2nd Khan of the Mongol Empire
+5e4064	Ogedei Khan
+5e4078	Hero of the Taiheiki
+5e408c	Kusunoki
+5e4098	The Scottish Patriot
+5e40b0	Wallace
+5e40bc	The Second Alexander
+5e40d4	Khalji
+5e40e0	Hero of the Bach Dang River
+5e40f0	Tran Hung Dao
+5e40f8	8th Kamakura Regent
+5e410c	Hojo Tokimune
+5e4118	The Traveler of Eurasia
+5e412c	Hero of the Habsburgs
+5e4140	Rudolf I
+5e4150	The Fair
+5e4158	Philippe IV
+5e4168	King of France
+5e4178	Philippe III
+5e4188	Conqueror of Wales
+5e419c	The King Who Bowed to Parliament
+5e41b0	Henry III
+5e41c0	Hero of the Medieval Islamic World
+5e41d8	Baybars
+5e41e4	The Unyielding General
+5e41f0	Zhang Shijie
+5e41f8	Last Chancellor of the Southern Song
+5e4208	Wen Tianxiang
+5e4210	Ruler of the Ilkhanate
+5e4224	Abaqa
+5e422c	Leader of Kublai's Foes
+5e4240	Kaidu
+5e424c	Greatest Servant of the Yuan
+5e425c	Bayan
+5e4264	Restorer of the Mongols
+5e4278	Kublai Khan
+5e428c	Chief of the Assassins
+5e429c	Sinan
+5e42a8	Outlaw of Sherwood
+5e42bc	Robin Hood
+5e42cc	Founder of the Ghurids
+5e42dc	Ghori
+5e42e8	The Tragic General
+5e42f4	Yoshitsune
+5e42fc	Last Lord of the Oshu Fujiwara
+5e4314	Yasuhira
+5e4320	Chief of the Eastern Warriors
+5e4330	Yoritomo
+5e4338	Guardian of Islam
+5e434c	Saladin
+5e4358	Holy Warrior of Byzantium
+5e436c	Theodoros
+5e4378	Byzantine Emperor
+5e438c	Isaac II
+5e439c	The Blind Doge of Venice
+5e43b0	Dandolo
+5e43bc	Barbarossa
+5e43c4	Friedrich I
+5e43d8	Augustus
+5e43e0	Philippe II
+5e43f0	The Lionheart
+5e43fc	Arrow of the Four Hounds
+5e4414	Jebe
+5e441c	Temujin's Old Foe
+5e442c	Jamukha
+5e4438	Fierce General of the Four Hounds
+5e4450	Subutai
+5e445c	The Lonely Guest
+5e4468	Jochi
+5e4470	The Blue Wolf
+5e4478	Genghis Khan
+5e53ec	Small Map
+5e54f0	Musicians
+5e5528	Dancer
+5e553c	Choose the nation to set against %s
+5e5590	How far will you extend the wall?
+5e55b0	Choose the start of the wall
+5e55dc	How far will you extend the road?
+5e55fc	Choose the start of the road
+5e5634	No road can be laid here
+5e5650	There is already a road in this section
+5e567c	This section is already\nplanned for road building
+5e56b0	No wall can be built here
+5e56cc	There is already a wall in this section
+5e56f8	This section is already\nplanned for wall building
+5e572c	Set the Site of the New City
+5e596c	Sultan
+5e5978	Khan
+5e5980	Emperor
+5e5988	Shogun
+5e5990	Mediocre 
+5e599c	Dozing 
+5e59a4	Knight of the Carpet
+5e59b0	Mighty 
+5e59b8	Governing 
+5e59c0	Wise 
+5e59c8	Fire 
+5e59d0	Fierce Horse 
+5e59dc	Bow-Drawing 
+5e59e8	Marching 
+5e59f4	Swift Ship 
+5e5a00	Trader 
+5e5a08	Builder 
+5e5a10	Arrow-Rain 
+5e5a18	Storming 
+5e5a20	Ambush 
+5e5a28	Discerning 
+5e5a30	Great Tribe's 
+5e5a3c	Strong Nation's 
+5e5a44	Feudal 
+5e5a4c	Superpower 
+5e5a58	Herdsman King
+5e5a60	Tiller King
+5e5a68	Builder King
+5e5a70	Tactician King
+5e5a78	Weapon King
+5e5a80	Scholar King
+5e5a88	Artisan King
+5e5a90	Artist King
+5e5a98	Healer King
+5e5aa0	Navigator King
+5e5aa8	Bountiful 
+5e5ab0	Warring 
+5e5ab8	Artful 
+5e5ac4	Learned 
+5e5ad0	Quiet Earth Mother
+5e5ae0	Fierce Sea God
+5e5aec	Balmy 
+5e5af4	Crafty 
+5e5afc	Emperor without Clothes
+5e5b08	Almighty 
+5e5b10	Virtuous 
+5e5b18	Earth 
+5e5b20	Battling 
+5e5b28	Purging 
+5e5b30	Pioneer 
+5e5b38	Settler 
+5e5b40	Cultured 
+5e5b48	Farmer King
+5e5b50	Sage of the Far West
+5e5b5c	Wise King
+5e5b64	Colonist King
+5e5b6c	Good King
+5e5b74	White King
+5e5b7c	Just King
+5e5b84	Balanced 
+5e5b8c	Winning 
+5e5b94	Emperor of the Ordu
+5e5ba4	Merciful 
+5e5bb0	Invincible 
+5e5bb8	Unjust 
+5e5bc0	Executioner 
+5e5bc8	Treacherous 
+5e5bd0	Renaissance 
+5e5bdc	Menacing 
+5e5be4	Dark 
+5e5bec	King of the Continent
+5e5bf4	King of Dawn
+5e5bfc	Black Prince
+5e5c10	The Thunderbolt
+5e5c18	Handsome King
+5e5c20	Barbarossa
+5e5c30	Burning Sands Serpent
+5e5c3c	Scion of Olympus
+5e5c50	Holy Sword Knight
+5e5c5c	Dragon of World's End
+5e5c6c	Tiger of Yellow Earth
+5e5c78	Elephant of the Jungle
+5e5c84	Silver Steppe Wolf
+5e5c90	Demon of the Ice Spear
+5e5c9c	Southern White Whale
+5e5ca8	Wild-Wave Pirate King
+5e5cb8	Gloom 
+5e5cc0	Eternal Emperor
+5e5cd0	Dark Lord of Despair
+5e5cdc	King of Afterglow
+5e5d00	Mutiny
+5e5d08	Secession
+5e5d58	Target
+5e5d60	Route
+5e5d68	Target
+5e5d70	Place
+5e5d78	Settle
+5e5d80	Trade
+5e5d88	Move
+5e5d90	Spy
+5e5d98	Labor
+5e5da0	Transport
+5e5da8	Army
+5e5db0	Settler
+5e5db8	Ship
+5e5dbc	Spy Ship
+5e5dc4	Envoy
+5e5dcc	Labor Unit
+5e5ddc	Ship
+5e5de4	Settlers
+5e5dec	Envoys
+5e5df4	Convoy
+5e5dfc	Settle
+5e5e04	Chaos
+5e5e0c	Destroy
+5e5e14	Assassinate
+5e5e1c	Strife
+5e5e24	Rumor
+5e5e2c	Revolt
+5e5e34	Win Over
+5e5e3c	Gift
+5e5e44	Joint Attack
+5e5e4c	Threaten
+5e5e54	Break Off
+5e5e5c	Ally
+5e5e64	Raze Wall
+5e5e70	Build Wall
+5e5e7c	Facility (Port)
+5e5e88	Facility (Village)
+5e5e94	Facility (Town)
+5e5ea0	Facility (Crafts)
+5e5eb0	Facility (Clinic)
+5e5ebc	Facility (Studio)
+5e5ecc	Facility (Univ.)
+5e5ed8	Facility (Sawmill)
+5e5ee8	Facility (Drill)
+5e5ef8	Facility (Armory)
+5e5f08	Facility (Ranch)
+5e5f14	Facility (Farm)
+5e5f20	Expand
+5e5f28	Supply
+5e5f30	Plunder
+5e5f38	Attack
+5e5f58	Enter %s?
+5e5f7c	Command canceled.\nUnit returned.
+5e5fa8	Cancel the command?
+5e5fc4	Cancel the command and\nreturn the unit to its place?
+5e5ff4	Cancel the sortie?
+5e600c	Cancel creating the unit?
+5e602c	There is no free place.\nEnter %s?
+5e6060	No generals
+5e6234	By Type
+5e6244	Morale
+5e624c	Men
+5e6254	Unit 5 Type
+5e6264	Unit 4 Type
+5e6274	Unit 3 Type
+5e6284	Unit 2 Type
+5e6294	Unit 1 Type
+5e62a4	Qty
+5e62b0	Goods Types
+5e62bc	Goal
+5e62c8	Order
+5e62d4	Commander
+5e62e0	Type
+5e6300	Choose Unit
+5e6310	Units
+5e6320	There are no soldiers
+5e6330	Create Unit %s
+5e6340	There is no food
+5e6358	%s has no soldiers
+5e636c	 & 
+5e6370	Unit %d
+5e637c	It carries no gold or food.\nIs that OK?
+5e63a8	It carries no gold.\nIs that OK?
+5e63cc	It carries no specialty goods.\nIs that OK?
+5e63f4	No generals
+5e6404	: none carried.\nIs that OK?
+5e6440	Present a tribute
+5e6450	Ask for a joint attack
+5e6460	Threaten
+5e646c	Break off relations
+5e6478	Join by marriage
+5e6488	Swear an alliance
+5e64c8	Choose the nation: %s
+5e64fc	Choose the city: %s
+5e6574	Choose the nation to stir up
+5e65d8	No army units can be supplied
+5e66e0	Destination
+5e66ec	Place to settle
+5e66fc	Target to confuse
+5e670c	Facility to destroy
+5e671c	Target to assassinate
+5e672c	Target of the rumor
+5e6740	Target to incite
+5e6758	Target to win over
+5e6768	Site of the port
+5e6778	Site of the village
+5e6788	Site of the town
+5e6798	Site of the workshop
+5e67ac	Site of the clinic
+5e67bc	Site of the art studio
+5e67d0	Site of the university
+5e67e0	Site of the sawmill
+5e67f4	Site of the drill field
+5e6808	Site of the armory
+5e681c	Site of the ranch
+5e682c	Site of the farm
+5e683c	Army unit to supply
+5e6854	Facility to plunder
+5e6864	Unit to attack
+5e6878	Choose: %s
+5e688c	Order
+5e68c8	Place/Unit
+5e68d4	Enter the action first, then set the target
+5e6934	No new wall can be started now
+5e6960	No new road can be started now
+5e698c	No city can be expanded.
+5e69e4	Join a wall already being built, or start a new one
+5e6a24	Show all walls
+5e6a3c	No wall project is chosen.
+5e6a5c	Stop building the chosen wall
+5e6a7c	Republic of Venice Toqto'a Beki the Khan Unit 5 Heavy Cavalry
+5e6ab0	9999 Midsummer Cloudy Turn 99
+5e6ac8	%-6s Move:%2s Effect:%2s
+5e6ae8	Pasture
+5e6af0	Wheat
+5e6af8	Paddy
+5e6b00	Rocks
+5e6b04	Forest
+5e6b08	Gate
+5e6b10	Wall
+5e6b18	Home
+5e6b20	Palace
+5e6b28	Lake
+5e6b2c	Sea
+5e6b30	River
+5e6b34	Wasteland
+5e6b3c	Select All
+5e6b44	Clear All
+5e6d18	Cavalry
+5e6d20	Loyalty
+5e6d2c	Wits
+5e6d38	Combat
+5e6d44	Soldiers
+5e6d4c	Units
+5e6d58	Moves Left
+5e6d64	Attacks Left
+5e6d74	Strength
+5e6d7c	Food
+5e6d84	Soldiers
+5e6d8c	Unit No.
+5e6d98	Commander
+5e6da4	Unit
+5e6dac	CWarMap.ck is missing
+5e6dc4	WHurdCG.ck is missing
+5e6ddc	WLandCG.ck is missing
+5e6df4	%s is missing
+5e6e04	Unit %s
+5e6e30	%s Unit %s
+5e6e40	General
+5e6e48	Type
+5e6e50	Regroup
+5e6e58	Retreat
+5e6e60	Turn
+5e6e6c	Open/Close Gate
+5e6e78	Rally
+5e6e80	Win Over
+5e6e88	Confuse
+5e6e90	Flame
+5e6e98	Gun
+5e6ea0	Stones
+5e6ea8	Fire Arrows
+5e6eb0	Arrows
+5e6eb8	Full Assault
+5e6ec4	Normal Attack
+5e6ed0	Open Gate
+5e6ed8	Close Gate
+5e6ee0	Burning
+5e6ee8	State
+5e6efc	Rampage
+5e6f04	Normal
+5e6f0c	The map file is missing
+5e6f38	Rain
+5e6f3c	Cloudy
+5e6f40	Clear
+5e6f44	%4u %2s %2s Turn %2u
+5e6f6c	Unit %s %s
+5e6f78	%s Defense:%u
+5e6f88	%s Morale:%u
+5e6f98	Consort: %s
+5e6fb4	Do I please you?
+5e703c	Pregnant
+5e7044	Culture
+5e7050	Years Wed
+5e705c	Husband
+5e7078	Choose Consort
+5e7080	Consorts
+5e7094	Working
+5e709c	Preparing
+5e70a8	%d turns until the work is done
+5e70c4	Abdicate
+5d9404@4bc75a	Sun
+5da4dc@4bc5ca	Jin 
+5da4dc@4be109	Kim 
+5db3b4@4c0ca6	Western 
+5db3b4@4c0da6	Western 
+5db3b8@4c0dab	Southern 
+5db3bc@4be176	Dong
+5db3bc@4c0ca1	Eastern 
+5db3bc@4c0da1	Eastern 
+5db3c0@4c0cab	Northern 
+5db3c4@4bfaa6	Fuyu
+5db3c8@4bfaab	Aki
+5db3d4@4bfab0	Natsu
+5db3d8@4bfab5	Haru
+5db828@4c0af6	
+5db828@4c0c21	
+5db828@4c1342	
+5dc240@4c0566	
+5dc468@4c04bf	-hime
+5dc468@4c0906	
+5e01e4@5e589c	Friendly 
+5e06fc@4bc5de	Chen 
+5e06fc@5e06f8	Tran 
+5e0700@4bc5e3	Li 
+5e0700@4be10e	Yi 
+5e0700@5e06f4	Li 
+5e0704@5e06f0	Zhao 
+5e0708@4bc5d9	Wang 
+5e0708@5e06ec	Wang 
+5e070c@5e06e8	Wanyan 
+5e0718@4bc432	Fujiwara 
+5e0720@4bc42d	Wada 
+5e0728@4bc428	Satake 
+5e0730@4bc423	Hiki 
+5e0738@4bc41e	Miura 
+5e0740@4bc419	Kudo 
+5e0748@4bc414	Kujo 
+5e0750@4bc40f	Kiyohara 
+5e0758@4bc40a	Kira 
+5e0760@4bc405	Chikugo 
+5e0768@4bc400	Ando 
+5e0770@4bc3fb	Saito 
+5e0778@4bc3f6	Takashina 
+5e0780@4bc3f1	Takeda 
+5e0788@4bc3ec	Chiba 
+5e0790@4bc3e7	Ota 
+5e0798@4bc3e2	Makabe 
+5e07a0@4bc3dd	Funada 
+5e07a8@4bc3d8	Bito 
+5e07b0@4bc3d3	Kato 
+5e07b8@4bc3ce	Muto 
+5e07c0@4bc3c9	Murakami 
+5e07c8@4bc3c4	Mori 
+5e07d0@4bc3bf	Moro 
+5e07d8@4bc3ba	Yamada 
+5e07e0@4bc3b5	Yoshida 
+5e07e8@4bc3b0	Yokoyama 
+5e07f0@4bc3ab	Wakasa 
+5e07f8@4bc3a6	Suruga 
+5e0800@4bc3a1	Ishikawa 
+5e0860@4bc5d4	Zhu 
+5e0864@4bc5cf	Liu 
+5e0868@4bc5c5	Zheng 
+5e0868@4be104	Jeong 
+5e086c@4bc5c0	Shi 
+5e0870@4bc5bb	Hu 
+5e0874@4bc5b6	Yang 
+5e0878@4bc5b1	Sima 
+5e0880@4bc664	De
+5e0880@4bfced	de
+5e0888@4be18f	Dae
+5e0890@4be0fa	An 
+5e0894@4bc64b	Wen
+5e08a0@4bc6df	ming
+5e08a0@4bfce3	ming
+5e08a4@4bc6da	zhao
+5e08a4@4bfc43	Zhao
+5e08a8@4bc6d5	shun
+5e08a8@4bfc48	Shun
+5e08ac@4bc6d0	rong
+5e08b0@4bc6cb	dun
+5e08b4@4bc6c6	guang
+5e08b8@4bc6c1	yan
+5e08c0@4be1f6	-jun
+5e08d0@4bc7df	biao
+5e08d4@4bc7da	hu
+5e08d8@4bc7d5	long
+5e08dc@4bc7d0	lang
+5e08e0@4bc7cb	he
+5e08e4@4bc7c6	ying
+5e08e4@4bfa74	Taka
+5e08e8@4bc7c1	jiu
+5e09d8@4bca64	al-
+5e1194@4bd571	jan
+5e12f4@4bde9b	Tomas 
+5e1370@4bdea0	Luis 
+5e14a4@4bd3aa	Lord
+5e16b8@4bd576	raya
+5e1860@4bd764	sommer
+5e2354@4be0ff	Park 
+5e2358@4be0f5	Gwon 
+5e235c@4be0f0	No 
+5e2360@4be0eb	Im 
+5e2364@4be0e6	Sin 
+5e2368@4be0e1	Heo 
+5e2374@4be185	Jin
+5e2374@4bfcde	zhen
+5e2384@4be214	-min
+5e2388@4be20f	-hwan
+5e238c@4be20a	-jung
+5e2390@4be205	-seong
+5e2394@4be200	-heon
+5e2398@4be1fb	-hun
+5e239c@4be1f1	-ho
+5e26e4@4bfc16	Yue
+5e26ec@4c0b05	
+5e26ec@4c0bcb	
+5e26ec@4c0c30	
+5e26f8@4bfc20	Hua
+5e2714@4bfc4d	Guang
+5e2734@4bfc1b	Yang
+5e27b8@4bfa01	Ryo
+5e27bc@4bfc3e	Yong
+5e27c0@4bfc39	Ci
+5e27c4@4bfc34	Gong
+5e27c8@4bfc2f	Zheng
+5e27cc@4bfc2a	Mei
+5e27d0@4bfc25	Sha
+5e27d4@4bfc11	Tai
+5e27d8@4bfce8	zhi
+5e27dc@4bfcd9	ren
+5e27e0@4bfcd4	xing
+5e27e4@4bfccf	hui
+5e27e8@4bfcca	gui
+5e27ec@4bfcc5	tian
+5e27f0@4bfcc0	lan
+5e27f4@4bfcbb	wen
+5e27f8@4bfcb6	you
+5e27fc@4bfcb1	hui
+5e2f14@4c04b5	 Gozen
+5e2f1c@4c0570	
+5e2f24@4c0a9b	
+5e2f2c@4c0a96	
+5e2f2c@4c0c2b	
+5e2f34@4c0a91	
+5e2f3c@4c0b00	
+5e2f3c@4c0b66	
+5e2f3c@4c0bc6	
+5e2f3c@4c0c3f	
+5e2f44@4c0afb	
+5e2f44@4c0c26	
+5e2f48@4c0af1	
+5e2f50@4c0b6b	
+5e2f50@4c0bc1	
+5e2f50@4c0c44	
+5e2f58@4c0b61	
+5e2f58@4c0c35	
+5e2f60@4c0c3a	
+5e2f68@4c0cb0	Later 
+5e2f68@4c0db0	Later 
+5d9418@5d9370	Retainer
+5d9410@5d9374	Son
+5d9408@5d9378	Father
+5d9404@5d937c	Grandson
+5d93fc@5d9380	Grandfather
+5d93f4@5d9384	Kinsman
+5d93ec@5d9388	Relative
+5db240@4b7efe	16
+5db240@4b9030	16
+5db23c@4b9533	18
+5db234@4b9693	20

@@ -1,0 +1,2042 @@
+# Help texts of CKW95.HLP / .CNT: KEY/PART<TAB>English, one per distinct paragraph (tools/hlp.py)
+t0/0	Menu Bar Commands: Overview
+1/0	Menu Bar Commands¶Choose an item from the list on the left. The explanation appears on the right.
+2.0/0	Menu Bar Commands
+2.1/0	File
+2.1/1	New
+2.1/2	Load
+2.1/3	Save
+2.1/4	Exit
+2.1/5	End Turn
+2.1/6	Go To
+2.1/7	Ruler
+2.1/8	Capital
+2.1/9	Unmoved
+2.1/10	Map View
+2.1/11	Small Map
+2.1/12	Medium Map
+2.1/13	Units
+2.1/14	Own Territory
+2.1/15	All Territories
+2.1/16	Roads
+2.1/17	Soldier Numbers
+2.1/18	Move Range
+2.1/19	Attack Range
+2.1/20	Lists
+2.1/21	Nations
+2.1/22	Cities
+2.1/23	Generals
+2.1/24	Consorts
+2.1/26	Cultural Items
+2.1/27	Specialties
+2.1/28	Culture Top 10
+2.1/29	Play Rating
+2.1/30	Chronicle
+2.1/31	Power Top 5
+2.1/32	Vassals
+2.1/35	Move Map
+2.1/36	Wait
+2.1/37	Auto
+2.1/38	Info
+2.1/39	Unit List
+2.1/40	Battle Status
+2.1/41	Toolbar
+2.1/42	Settings
+2.1/43	Leave to Computer
+2.1/44	Close All Windows
+2.1/46	Sound Effects
+2.1/47	Animation
+2.1/48	Message Speed
+2.1/49	News of Other Nations
+2.1/50	Our Battles
+2.1/51	Help
+2.1/52	Contents
+2.1/53	Search for Topic
+2.1/54	How to Use Help
+2.1/55	Show Tutorial
+2.1/56	About
+2.6/0	These commands are used throughout the game.
+2.7/0	They are shown in the menu bar.
+2.7/1	The strategy screen and the battle screen have different commands.
+6.8/0	Starts a new game, saves, loads or exits.
+6.9/0	On the battle screen only "Exit" can be used.
+11.9/0	{The scenario selection} opens again.
+11.9/1	The game you are playing is not saved. If you want to keep it, use "Save" first.
+16.9/0	{Loads} a saved game.
+16.10/0	(1) A list of the saved games appears. Choose the one you want to load.
+16.10/1	(2) When loading is finished, you return to the game.
+16.11/0	Choose [Cancel] to return to the game without loading.
+20.10/0	{Saves} the game.
+20.11/0	(1) A list of the saved games appears. If you choose an existing one, it is overwritten.
+20.12/0	Choose [New File] to make a new saved game.
+20.12/1	(2) When saving is finished, you return to the game.
+20.13/0	Choose [Cancel] to return to the game without saving.
+24.9/0	{Exits} the game.
+24.9/1	Choose [OK] when asked, and you return to Windows.
+28.9/0	Ends your commands for this turn.
+28.10/0	Can only be used on the strategy screen.
+32.8/0	Go To
+32.9/0	Moves the main map so that the chosen place is in the middle.
+36.9/0	Moves the main map so that the place where your ruler is lies in the middle.
+40.9/0	Moves the main map so that the city your ruler belongs to lies in the middle.
+45.9/0	Moves the main map so that a unit that has not yet received a command lies in the middle.
+50.9/0	Shows or hides the small and medium maps, the territories and the roads on the main map (strategy screen), and the soldier numbers, move range and attack range (battle screen). A check mark means "shown".
+55.9/0	Shows or hides the small map.
+55.9/1	A check mark means "shown".
+59.9/0	Shows or hides the medium map.
+59.9/2	Click a part of the picture below where * appears to see an explanation.
+63.9/0	Shows or hides the animation of the units on the main map.
+67.9/0	Shows or hides the territory of your nation.
+71.9/0	Shows or hides the territories of other nations.
+75.9/0	Shows or hides roads where they overlap other facilities.
+79.9/0	Shows or hides the number of soldiers.
+79.9/2	Can only be used on the battle screen.
+83.9/0	Shows or hides the move range when you look at the information of a unit.
+87.9/0	Shows or hides the attack range when you look at the information of a unit.
+91.9/0	Shows lists of all kinds of data.
+96.9/0	Lists all nations.
+96.9/1	Choose a nation from the list to see its data.
+101.9/0	Lists all cities.
+101.9/1	Choose a city from the list to see its data.
+106.9/0	Lists all generals.
+106.9/1	Choose a general from the list to see the general's data.
+110.9/0	Lists all consorts.
+110.9/1	Choose a consort from the list to see her data.
+114.9/0	Lists all units.
+114.9/1	Choose a unit from the list to see its data.
+119.9/0	Lists all cultural items.
+119.9/1	Choose a cultural item from the list to see its data.
+123.9/0	Lists all specialties.
+123.9/1	Choose a specialty from the list to see its data.
+t126/2	Culture Level
+128.9/0	Shows the ten cities with the highest culture level for each kind of culture.
+133.9/0	Lists the data of your own generals and units.
+138.9/0	Lists all your generals.
+142.9/0	Lists all your units.
+146.9/0	Moves the main map so that a place you set beforehand lies in the middle.
+146.10/0	How to set Move Map
+146.11/0	(1) Choose "Set" under [1st].
+146.11/1	(2) Click the square on the main map that you want to jump to.
+146.11/2	(3) After you have scrolled the main map, choose "Move" under [1st] of "Move Map", or "1" on the Move Map toolbar. The main map then moves so that the place you set lies in the middle.
+146.11/3	(4) Set [2nd] to [4th] in the same way.
+151.9/0	Ends the turn of the unit and goes on to the orders of the next unit.
+156.9/0	Leaves the unit to the computer ("Computer Control" in the menu).
+161.9/0	Shows the information of the units and the state of the battle.
+165.9/0	Shows the data of each unit.
+169.9/0	Shows the present state of the battle.
+174.9/0	Shows or hides the toolbars.
+174.10/0	A check mark means "shown".
+174.11/0	Strategy Screen
+174.12/0	[End Turn]>Shows or hides the End Turn toolbar.
+174.12/1	[Go To] Shows or hides the Go To toolbar.
+174.12/2	[Map View]>Shows or hides the Map View toolbar.
+174.12/3	[Lists]>Shows or hides the Lists toolbar.
+174.12/4	[Vassals]>Shows or hides the Vassals toolbar.
+174.12/5	[Move Map]>Shows or hides the Move Map toolbar.
+174.12/6	[Power-Up] Shows or hides the Power-Up toolbar.
+174.13/0	Battle Screen
+174.14/0	[Wait]>Shows or hides the Wait toolbar.
+174.14/1	[Info]>Shows or hides the Info toolbar.
+179.9/0	Sets how the game is played.
+184.9/0	Leaves your nation to the computer.
+184.9/1	If you leave all of your rulers to the computer, the game becomes an automatic demo.
+184.9/2	To stop the automatic demo, choose one of the following.
+184.10/0	How to stop the automatic demo
+184.12/0	Choose "{New}" from "File" in the menu bar and start a new game.
+184.13/0	Load a game
+184.14/0	Choose "{Load}" from "File" in the menu bar and load a game you saved.
+184.15/0	Exit
+184.16/0	Choose "{Exit}" from "File" in the menu bar, or end the game with the * button.
+188.9/0	Closes all windows except the main map.
+193.10/0	Sets the music.
+193.11/0	[Auto]>The music changes by itself with the progress of the game.
+193.11/1	[Japan] to [Western Europe]>Chooses the theme music of a cultural sphere.
+193.11/2	[Off]>Turns the music off.
+198.10/0	Sets the sound effects: [On (heard) / Off (not heard)].
+202.9/0	Sets the animation on the main map: [On (shown) / Off (not shown)].
+207.9/0	Sets how fast messages are shown: [Fast / Normal / Slow].
+211.9/0	Sets the news of other nations: [Detailed / Brief].
+211.10/0	[Detailed]>Shows the events and wars of other nations in detail.
+211.10/1	[Brief]>Shows the events and wars of other nations in short form.
+215.9/0	Sets whether you see the battles of your nation on the battle map: [Watch / Ask Each Time / Do Not Watch].
+219.9/0	Shows the help of Genghis Khan IV.
+224.9/0	Explains the strategy screen or the battle screen.
+228.9/0	Opens "Search for Topic" of the help.
+228.9/1	There you can search for the page you want to read.
+233.9/0	Explains how to use the help.
+238.10/0	Shows the tutorial.
+238.10/1	The tutorial explains the rules of the game in simple words.
+243.9/0	Shows the version of the game.
+t247/0	Winning and Losing
+249/0	Unifying the World
+250/0	The player wins by unifying the world. To unify the world,
+250/1	bring every {city} in the world (except ungoverned cities) under your rule.
+251/0	Defeat of the Player
+252/0	In either of the following cases the player is defeated and the game is over.
+253/0	You lose all your cities
+254/0	You have lost every city you ruled.
+255/0	There is no heir
+256/0	{Clan, kin or son-in-law}: the ruler dies while you have no general of these ranks.
+256/1	If there is a general who is clan, kin or a son-in-law, you can choose the heir from among them and go on playing.
+t257/0	How a Nation Works
+259/0	The ruler rules the nation
+260/0	One ruler rules one "nation".
+261/0	The nations take turns at giving commands. Such a chance is called a turn.
+262/0	A nation governs several cities
+263/0	A nation governs several "{cities}". In strategy a city is a source of income, in battle it is a base for attack and defense. Each city has one lord who governs it. In the city where the ruler is, the ruler is the lord; in the others you appoint the lord from among the generals there. The gold, food, soldiers and so on that commands need are stored in each city.
+265/0	Every city has its generals
+266/0	The "{generals}" who serve a ruler are placed in the cities under that ruler. The ruler chooses generals to carry out commands. Their abilities, aptitudes and skills affect the result.
+267/0	Generals lead units
+268/0	Generals lead "{units}" at the ruler's command. Units build facilities on the main map, fight other nations and so on.
+269/0	Army
+270/0	A unit that leads soldiers to fight other nations is called an "{army} (unit)". An army uses up a little food every turn, according to its number of soldiers. When its food is down to 0, soldiers begin to desert.
+271/0	When an army (unit) goes out on the sea or a lake, it becomes a navy (unit).
+t272/0	About Cities
+274/0	Capital and provinces
+275/0	The city where the ruler is is called the capital. When a nation rules several cities, all the others are "provinces". The lord of a province is appointed from among the generals in that city.
+276/0	Empty cities
+277/0	A city that belongs to a ruler but has no general at all. It still brings in income, but you cannot create units or use city commands there. If you attack an empty city, you win automatically.
+278/0	Ungoverned cities
+279/0	A city that belongs to no ruler. Move an army unit there and it becomes yours. Ungoverned cities cannot be attacked.
+280/0	Territory
+281/0	Cities receive gold every spring and autumn, and food every autumn.
+282/0	The income of a city comes from the squares in a certain area around it. The area from which a city receives income is called its "territory". The larger the city, the wider its territory. Build facilities on the land in the territory to raise the income of the city.
+282/1	Where the territories of two cities overlap, the overlapping part belongs to the city that took it first. But if that city shrinks and its territory with it, the other city can take the overlapping part away.
+284/0	The development of a city is shown by its "culture levels". There are ten kinds: Farming, Herding, Arms, Tactics, Sailing, Building, Learning, Arts, Medicine and Crafts.
+284/1	The culture levels affect the building of facilities, the income of gold and food, and more.
+285/0	How to raise culture levels
+286/0	Culture levels can be raised in these ways.
+287/0	Build facilities
+288/0	Building a facility raises the culture level related to it.
+289/0	Trade
+290/0	Trade raises the culture levels of both cities, according to the culture levels they have.
+291/0	Obtain {cultural items}
+292/0	Obtaining a cultural item raises the culture level related to it.
+t293/0	About Generals
+295/0	Loyalty
+296/0	Every general has a "loyalty". The lower it is, the more easily the general defects or revolts. You can raise it by holding a feast and talking with the general. It falls when there is too little gold for the pay in autumn, or through the plots of other nations.
+297/0	Rank of generals
+298/0	A general who serves a ruler has a "rank" in the nation. From high to low the ranks are: ruler, clan, kin, son-in-law, countryman, foreigner.
+299/0	[Clan]>The ruler and the ruler's sons and father.
+299/1	[Kin]>Blood relatives of the ruler other than the clan.
+299/2	[Son-in-law]>A general married to a daughter of the ruler.
+299/3	[Countryman]>A general from the same cultural sphere as the ruler.
+299/4	[Foreigner]>A general from another cultural sphere than the ruler.
+300/0	Effect on defection and revolt
+301/0	The higher the rank, the less likely the general is to defect or revolt.
+302/0	[Rank]>[Clan] [Kin] [Son-in-law] [Countryman] [Foreigner]
+303/0	[Chance of defection or revolt]>low «>» high
+304/0	Effect on the number of soldiers
+305/0	The higher the rank, the more soldiers the general can have in each unit of an army.
+306/0	[Rank]>[Ruler]>[Clan]>[Kin]>[Son-in-law]>[Countryman]>[Foreigner]
+306/1	[Most soldiers]>[1000]>[1000]>[800]>[800]>[600]>[600]
+t307/0	Specialties and Cultural Items
+310/0	{Specialties} are produced at special places on the main map. If such a place lies in the territory of a city, the city receives the specialty.
+310/1	By trading you can turn specialties into gold.
+311/0	Supply and demand
+312/0	The price of a specialty changes with the demand in each city. Trade with a city where the demand is high to get more gold for it.
+312/1	[Demand in the partner city]>>[Worst] [Low] [Average] [High] [Best]
+312/2	[Gold for the specialty]>little «                                » much
+314/0	A {cultural item} raises the culture level related to it. Some also affect the troop types you can choose and the commands.
+t315/0	Trade and Cultural Exchange
+317/0	Trade
+318/0	{Trade} means selling specialties for gold. You can trade between your own cities, or between your cities and those of an ally, if they are joined by a road.
+319/0	Cultural exchange
+320/0	Trade also brings cultural exchange. If the {culture levels} of the partner city are higher than those of your city, the levels of your city move closer to them. By trading again and again, you raise the culture levels of your city little by little.
+321/0	Roads and sea routes
+322/0	You can trade between your own cities, or between your cities and those of an ally, if they are joined by a {road}. Across the sea, trade uses "sea routes". A sea route has the same effect as a road.
+t323/0	Titles of Cities ("City of ...")
+325/0	When a culture level goes above 100 and is the highest in the world, the city may receive a title such as "City of Arms".
+326/0	A city with a title has a title marker beside the culture level in the city window and enjoys various benefits.
+326/1	The benefits depend on the title.
+327/0	Granary City| (culture: Farming)
+328/0	No more harm from drought and cold waves. Income from farms is doubled.
+329/0	City of Herds| (culture: Herding)
+330/0	No more harm from drought and cold waves. Income from ranches is doubled.
+331/0	City of Arms| (culture: Arms)
+332/0	The attack power of armies rises.
+333/0	Military City| (culture: Tactics)
+334/0	Wandering generals with high combat ability come to serve you. The morale of armies is at its highest. Twice as many soldiers are drafted. Generals sometimes learn combat skills.
+335/0	City of Water| (culture: Sailing)
+336/0	Units move twice as far at sea and are no longer wrecked by typhoons and the like.
+337/0	City of Builders| (culture: Building)
+338/0	No more harm from sandstorms, earthquakes, rats, locusts, typhoons and cold waves.
+339/0	City of Learning| (culture: Learning)
+340/0	Wandering generals with high politics and wits come to serve you. Generals sometimes learn domestic skills.
+341/0	City of Arts| (culture: Arts)
+342/0	The gold income from facilities is doubled. The loyalty of generals no longer falls.
+343/0	City of Medicine| (culture: Medicine)
+344/0	No more harm from plagues. All wounded soldiers recover within one turn. Consorts are certain to become pregnant.
+345/0	City of Crafts| (culture: Crafts)
+346/0	The specialty income from facilities is doubled. The gold income from trade is doubled.
+t347/0	Seasons and Events
+349/0	Seasons
+350/0	A year has six seasons: [New Year], [Spring], [Summer], [Midsummer], [Autumn] and [Winter]. The season changes every turn, so a year passes in six turns.
+351/0	Events
+352/0	Events affect the data of nations, cities and generals in many ways.
+353/0	Some events happen in a certain season, others at any time.
+354/0	New Year
+355/0	[New generals]>Generals who have not yet appeared come to serve you.
+356/0	Spring
+357/0	[Sandstorm]>A sandstorm passes. Facilities are destroyed.
+358/0	Midsummer
+359/0	[Typhoon]>A typhoon passes. Cities and facilities are damaged. Units on the water are wrecked. The autumn harvest is poor.
+359/1	[Drought]>There is a drought. The cities lose soldiers. The autumn harvest is poor.
+359/2	[Rats]>Rats appear in great numbers. Cities and facilities (except walls) are damaged. The autumn harvest is poor.
+359/3	[Locusts]>Locusts appear in great numbers. Cities and facilities (except walls) are damaged. The autumn harvest is poor.
+360/0	Autumn
+361/0	[Good harvest]>The food income rises.
+361/1	[Poor harvest]>The food income falls sharply.
+362/0	Winter
+363/0	[Cold wave]>A cold wave strikes. Units need 2 more movement points than usual to move. The autumn harvest is poor.
+364/0	Any time
+365/0	[Birth]>A consort bears a child. You can enter its name.
+365/1	[Earthquake]>There is an earthquake. Cities and facilities are damaged. Units on the water are wrecked.
+365/2	[Plague]>A plague spreads. The city loses soldiers. Its defense falls. No soldiers can be drafted.
+365/3	[A wandering general offers to serve]>A wandering general comes to you. If you agree, the general becomes your vassal.
+365/4	[A wandering general raises an army]>A wandering general takes an ungoverned or empty city and becomes a ruler.
+365/5	[Revolt]>A general with low loyalty revolts and seizes the city, then becomes a ruler or a general of another nation.
+365/6	[Flight]>A general with low loyalty runs away and becomes a general of another nation or a wandering general.
+366/0	[Education by a general]>One of your generals teaches the ruler's child. The child has higher abilities as an adult.
+t367/0	About Units
+369/0	What is a unit?
+370/0	A unit is a group of craftsmen or soldiers led by a general.
+371/0	The ruler gives orders to the generals who lead units, and so carries out the strategy.
+371/1	There are eight kinds: army, transport, labor, envoy, spy, caravan, mobile and settler units.
+371/2	Each kind of unit can receive different orders.
+372/0	Creating units
+373/0	To create a unit you need a general (or the ruler). Each general can lead one unit. To put a general in charge of a unit, use "Create Unit". Units are created in each city.
+374/0	You cannot create units in a city without generals.
+375/0	Orders to units
+376/0	At the ruler's orders, units move on the main map, build facilities, fight the armies of other nations and so on. To give an order to a unit, use a unit command.
+377/0	About squares
+378/0	The main map is divided into squares. Units move and build facilities square by square.
+379/0	Every square has its own terrain.
+380/0	Entering and leaving cities
+381/0	A unit that moves to one of your cities enters it.
+381/1	To send a unit in a city out on the main map (sortie), use "{Sortie}" of the Create Unit commands.
+382/0	Home city of a unit
+383/0	A unit belongs to the city it left (also when it is newly created). The home city affects its movement and other things.
+384/0	Disbanding units
+385/0	A unit is disbanded in any of the following cases.
+386/0	When a unit is disbanded, its leader becomes a general in the city again or turns into a {mobile unit}.
+386/1	A mobile unit has lost the functions of the former unit and can only move.
+387/0	You use the Disband command
+388/0	When you use "{Disband}" of the Create Unit commands on a unit in a city, the unit is disbanded. Its gold, food and soldiers go back to the city, and so does the general who led it.
+389/0	It is attacked by another nation
+390/0	When a transport, labor, caravan or settler unit is attacked, its goods are taken, and the general becomes a {prisoner} or a mobile unit.
+390/1	When an army unit is attacked, there is a {battle}.
+391/0	It fails in its task
+392/0	When a spy unit or the like fails in its task, the general may become a prisoner or a mobile unit.
+393/0	It loses a battle
+394/0	When the soldiers of Unit 1 of the main army or the morale fall to 0 in battle, the general becomes a prisoner or a mobile unit. After a retreat, too, the general becomes a mobile unit.
+395/0	It is wrecked on the water
+396/0	A unit wrecked on the water becomes a mobile unit.
+399/0	How to read and use the strategy screen:
+t401/0	City Window
+403/0	Click a city to open the city window.
+t405/0	Feast Screen
+407/0	Use the city command "Feast" to open the feast screen.
+t409/0	Diplomacy Screen
+411/0	The diplomacy screen opens when an envoy unit negotiates with another nation.
+t413/0	Unit Command Window
+415/0	Click a unit twice, or finish moving it, to open the unit command window.
+t417/0	General Information Window
+419/0	Double-click a general in a list, or choose one and click [Detail], to open the general information window.
+t421/0	Choose Target City Window
+423/0	When a target city is needed, for example for a unit on Auto, the Choose Target City window opens.
+t425/0	Choose Target Nation Window
+t429/0	Build Road Window
+431/0	The Build Road window opens when you leave the building of a road to a unit and then to another unit as well, or when you choose [Road] in the city window.
+432/0	If you chose [Road] in the city window, you can only stop the building of roads.
+t433/0	Build Wall Window
+435/0	The Build Wall window opens when you leave the building of a wall to a unit and then to another unit as well, or when you choose [Wall] in the city window.
+436/0	If you chose [Wall] in the city window, you can only stop the building of walls.
+t437/0	Moving Units
+439/0	Units move on the main map square by square.
+440/0	How to move
+441/0	(1) Click a unit once. * marks the squares it can move to.
+442/0	(2) Choose the * of the square you want to move to. If you do not want to move, click the unit once more.
+442/1	(3) When the unit has moved, the {unit command window} opens.
+443/0	Units on the same square
+444/0	Except for spy, envoy and mobile units, only one unit can stand on a square. But a unit can pass through a square with a unit of your own nation or of an ally to reach another square.
+445/0	Movement points
+446/0	Every unit has "movement points". They are used up square by square. In one turn a unit can only move as far as its points allow. How many it has depends on the kind and make-up of the unit. How many a square needs depends on the terrain.
+447/0	Movement points of units (except army units)
+448/0	For all units except armies, the points depend on the kind of unit.
+448/1	[Transport 20] [Labor 18] [Envoy 30] [Spy 30] [Mobile 30] [Caravan 20] [Settler 18]
+449/0	Movement points of army units
+450/0	For an army, they depend on the troop types of its units. If the types differ, the slowest one counts for the whole army.
+451/0	[Infantry 18] [Archers 18] [Cavalry 30 (camel riders and war elephants 25)] [Horse archers 30] [Weapons 15]
+452/0	Movement points needed
+453/0	[Lake 2] [Forest 4] [Marsh 6] [Road 1] [City 2] [Wall 3, see below]
+453/1	[Coast 2, see below (5 when coming from land other than a bay)]
+453/2	[Open sea: cannot be entered (2, see below)] [Plains 3] [Desert 6 (3 for an army of camel riders only)]
+453/3	[Jungle 4] [Marsh 6] [Mountains: cannot be entered] [River 6] [Bay 2]
+453/4	Only units from a city with a Sailing level of 100 or more can enter the open sea.
+453/5	Units from a City of Water need only 1 point for the coast and the open sea.
+454/0	Army units cannot move onto a wall, except where a road runs through it.
+454/1	Where heavy snow has fallen, 2 more points than usual are needed.
+t455/0	Units on Auto
+457/0	You can leave the carrying out of commands to a unit.
+458/0	How to set it
+459/0	(1) Click the "Auto" tab in the unit command window.
+459/1	(2) Choose the command under [Order]. If you choose [Facility], choose the kind of facility as well.
+460/0	(3) Choose the goal of the command you set under [Order].
+461/0	If you check "Repeat" for a labor unit, it carries out the same command every turn until you undo the order.
+464/0	How to set the goal
+465/0	Commands aimed at a square or unit
+466/0	Click the goal on the main map.
+467/0	Commands aimed at a nation
+468/0	Choose the nation from the map or the list in the "{Choose Target Nation window}".
+469/0	Commands aimed at a city
+470/0	Choose the city from the map or the list in the "{Choose Target City window}".
+471/0	Leaving the building of a road to units
+472/0	Click the start and the end of the road on the main map. If you leave a road to another unit as well, the "{Build Road window}" opens. To let the unit join in the work on a road, choose the road from the list. To build a new road, choose [New].
+473/0	Leaving the building of a wall to units
+474/0	Click the start and the end of the wall on the main map. If you leave a wall to another unit as well, the "{Build Wall window}" opens. To let the unit join in the work on a wall, choose the wall from the list. To build a new wall, choose [New].
+t475/0	Kinds of Units
+477/0	Each kind of unit looks different.
+478/0	Units that have already carried out a command are marked with |"E"|.
+478/1	Spy, envoy and mobile units of other nations are not shown on the main map.
+480/0	Attacks units and cities of other nations and plunders food from their facilities.
+480/1	Becomes a navy unit on the coast, the open sea or a lake.
+480/2	* On land (army)
+480/3	* On water (navy)
+481/0	Transport
+482/0	Carries gold and food to your own cities and units.
+482/1	* On land
+482/2	* On water
+483/0	Labor
+484/0	Builds facilities and roads and expands cities.
+485/0	Envoy
+486/0	Goes to other nations as a diplomat.
+487/0	Spy
+488/0	Plots against the units and cities of other nations.
+489/0	Caravan
+490/0	Trades specialties.
+491/0	Mobile
+492/0	Can only move. Any other unit that is disbanded on a square outside your cities becomes a mobile unit.
+493/0	Settler
+494/0	Moves to other land and founds a new city.
+t495/0	Kinds of Terrain
+497/0	Each kind of terrain looks different.
+498/0	* Plains
+498/1	* Desert
+498/2	* Forest
+498/3	* Jungle
+498/4	* Marsh
+498/5	* Bay
+498/6	* Coast
+498/7	* Open sea
+498/8	* Mountains
+498/9	* Lake
+t499/0	Kinds of Facilities
+501/0	Each kind of facility looks different.
+502/0	The income and effects depend on the facility. All facilities except roads have a level (Lv 1 to Lv 3): the higher, the greater the income and effects.
+502/1	{Building a facility} raises the culture level related to it. Each one costs 100 gold (a road 50, a wall 200), paid by the city.
+502/2	The level of a facility rises with the related culture level. For towns and villages, the total of all culture levels counts.
+502/3	A facility can only be built if the related culture level is 20 or more.
+502/4	Where the army of another nation (except an ally) plunders or a battle is fought, facilities may be destroyed.
+503/0	Earthquakes and typhoons may destroy facilities as well.
+504/0	The pictures differ from one cultural sphere to another.
+505/0	Town
+506/0	Brings in gold. Can be built on plains, desert and forest.
+507/0	Village
+508/0	Adds soldiers. Can be built on plains, desert and forest.
+510/0	Joins your own cities, or your cities and those of an ally, so that they can trade. Can be built on plains, desert, forest, jungle and marsh.
+511/0	Wall
+512/0	Army units cannot pass (except where a road runs through the wall).
+512/1	Good for the defense of a city if you build it around the city.
+512/2	Can be built if the Building level is 20 or more, but not on the sea, bays, specialty sites, mountains and lakes.
+513/0	Ranch| (culture: Herding)
+514/0	Brings in food. Can be built on plains and forest.
+515/0	Farm| (culture: Farming)
+516/0	Brings in food. Can be built on plains, marsh and forest.
+517/0	Port| (culture: Sailing)
+518/0	Brings in gold. Sea routes begin and end here. Can be built on bays.
+519/0	Craft Workshop| (culture: Crafts)
+520/0	Raises the income of specialties. Can be built on plains, desert and forest.
+521/0	Art Studio| (culture: Arts)
+522/0	The loyalty of your generals falls less easily. Can be built on plains, desert and forest.
+523/0	Sawmill| (culture: Building)
+524/0	Facilities are built in fewer turns and stand up better to disasters. Can be built on plains, desert and forest.
+524/2	Clinic| (culture: Medicine)
+524/3	Plagues spread less easily. Wounded soldiers recover in fewer turns. Your generals live longer. Can be built on plains, desert and forest.
+524/5	Armory| (culture: Arms)
+524/6	The attack power of armies rises. Troops cost less. Can be built on plains, desert and forest.
+525/0	Drill Field| (culture: Tactics)
+526/0	Troops cost less. The morale of armies rises. Can be built on plains, desert and forest.
+527/0	University| (culture: Learning)
+528/0	You can recruit wandering generals of high ability. Can be built on plains, desert and forest.
+t530/0	Armies and Their Units
+532/0	The make-up of an army
+533/0	One {army unit} on the main map is one "army" in battle. An army is led by one general. It has at most five units, Unit 1 to Unit 5. When the soldiers of Unit 1 fall to 0 in battle, the whole army is wiped out.
+534/0	Main army and reinforcements
+535/0	The army that used "Attack" on the main map and the army it attacked are called the "main armies". All other armies in the battle are called "reinforcements". In a siege, the defender chooses the leader of the main army from the generals in the city. When its main army is wiped out, a side loses the battle.
+536/0	Movement points of units
+537/0	Every unit has "movement points", which are used up when it moves. In one turn it can only move as far as they allow. They depend on the troop type.
+538/0	Number of attacks
+539/0	The "number of attacks" is how often a unit can attack in one turn. It depends on the troop type. An attack uses up one, and so do "Rally", "Confuse", "Win Over" and "Gate". When none is left, the unit cannot attack in that turn.
+t540/0	Starving out a City
+542/0	If you surround a city of another nation on the main map, you can starve it out.
+543/0	The income of gold, food and so on of the city falls to 0, and it can create only envoy, spy and mobile units. It cannot buy or sell food, either.
+543/1	Move your army units to all squares next to the city (at most four). The siege begins from the next turn.
+543/2	If you attack when the food of the city is down to 0, you win without a battle.
+t544/0	Beginning and End of a Battle
+545/0	About battles
+546/0	Field battle
+547/0	A battle between armies. The army that used "Attack" is the attacker, the other one the defender. Each army places at most five units on the battle map.
+548/0	Siege
+549/0	A battle in which an army attacks a city. The army that used "Attack" is the attacker, the city the defender. The gates and the palace have a defense value, which falls when they are attacked. When the defense of the palace is down to 0, the city falls to the attacker.
+550/0	Beginning of a battle
+551/0	There is a battle in any of the following cases.
+552/0	A battle is either a field battle or a siege.
+552/1	A) You attack the army of another nation (or are attacked by it). » field battle
+552/2	B) You attack the city of another nation (or your city is attacked). » siege
+552/3	C) You join a battle between armies of other nations as reinforcements. » field battle
+552/4	D) You join a siege between other nations as reinforcements of the attacker. » siege
+553/0	End of a battle
+554/0	The battle ends when any of the following happens.
+554/1	A) All units have had 10 turns. » draw
+554/2	B) The soldiers of Unit 1 of the enemy's main army fall to 0. » that side loses
+554/3	C) The enemy's morale falls to 0. » that side loses
+554/4	D) A side uses "Retreat". » that side loses
+554/5	E) The enemy's palace is destroyed. » the defender loses
+555/0	F) The food falls to 0. » that side loses
+556/0	In cases B) to F) the enemy's army unit is disbanded, and you may be able to take the general prisoner.
+t557/0	Choose Support Window
+559/0	When you attack (or are attacked), your armies on the four squares around the attacked army can join the same battle. So can the armies of an ally with whom you have agreed on a joint attack.
+560/0	Choose the armies that join in the Choose Support window.
+t561/0	Treatment of Prisoners
+563/0	If you have captured an enemy general, you decide after the battle what is to be done with the prisoner. You may capture a general when you bring the enemy's morale down to 0 or wipe out the main army.
+564/0	You may also capture the general when the enemy's army uses "Retreat".
+565/0	Recruit
+566/0	Recruits the prisoner as your general. The prisoner may refuse. If it works, the general becomes one of your mobile units on the spot.
+567/0	Free
+568/0	Lets the prisoner go. The general returns to the enemy's ruler or becomes a wandering general.
+569/0	Behead
+570/0	Beheads the prisoner.
+t572/0	Battle Screen (Field Battle)
+574/0	When you attack an army (or are attacked), the battle screen opens.
+t576/0	Troop Types
+578/0	The attacks a unit can use, its movement points and its number of attacks depend on its troop type.
+579/0	Which troop types an army can have depends on your cultural items and specialties. Troops cost less in cities with high Tactics and Arms levels and in a City of Arms.
+579/1	The strength of a unit depends on the attack power of its type, the morale of the army, the abilities and aptitudes of the general and more.
+579/2	On the water every unit has 10 movement points, whatever its type.
+580/0	Infantry
+581/0	[Attacks] Normal, Full Assault, (Charge), Fire, (Assassinate)
+582/0	"Charge" only for units whose general has the combat skill Charge.
+582/1	"Assassinate" only for Assassins.
+583/0	Light Infantry
+584/0	[Attack] 20  [Cost] 8  [Move] 10  [Attacks] 2
+585/0	Heavy Infantry
+586/0	[Attack] 45  [Cost] 18  [Move] 7  [Attacks] 1
+586/1	Only for nations with the cultural item Plate Armor.
+587/0	Pikemen
+588/0	[Attack] 30  [Cost] 10  [Move] 8  [Attacks] 1
+589/0	Warrior Monks
+590/0	[Attack] 33  [Cost] 15  [Move] 9  [Attacks] 1
+591/0	Vikings
+592/0	[Attack] 34  [Cost] 23  [Move] 9  [Attacks] 1
+592/1	Their attack power is higher on the water.
+593/0	Assassins
+594/0	[Attack] 10  [Cost] 31  [Move] 10  [Attacks] 2
+594/1	Attack power is lower under a general who is not from the Islamic sphere.
+595/0	Crusaders
+596/0	[Attack] 28  [Cost] 20  [Move] 8  [Attacks] 2
+596/1	Attack power is lower under a general who is not from the Western or Eastern European sphere.
+597/0	Archers
+598/0	[Attacks] Normal, (Fire), Arrows, (Fire Arrows)
+598/1	"Fire" and "Fire Arrows" only for units whose general has the combat skill Fire.
+599/0	Shortbowmen
+600/0	[Attack] 9 (arrows 27)  [Cost] 14  [Move] 8  [Attacks] 1
+601/0	Longbowmen
+602/0	[Attack] 16 (arrows 48)  [Cost] 22  [Move] 8  [Attacks] 1
+602/1	Only for nations with the cultural item Longbow.
+603/0	Crossbowmen
+604/0	[Attack] 13 (arrows 39)  [Cost] 20  [Move] 8  [Attacks] 1
+604/1	Only for nations with the cultural item Crossbow.
+605/0	Cavalry
+606/0	[Attacks] Normal, Charge, (Fire)
+606/1	Only for cities with horses in their territory (except camel riders and war elephants).
+606/2	"Fire" only for units whose general has the combat skill Fire.
+607/0	Lancers
+608/0	[Attack] 40  [Cost] 23  [Move] 14  [Attacks] 1
+609/0	Shock Cavalry
+610/0	[Attack] 45  [Cost] 25  [Move] 14  [Attacks] 1
+611/0	Knights
+612/0	[Attack] 47  [Cost] 26  [Move] 14  [Attacks] 1
+613/0	Garter Knights
+614/0	[Attack] 53  [Cost] 28  [Move] 16  [Attacks] 1
+615/0	Camel Riders
+616/0	[Attack] 35  [Cost] 19  [Move] 13  [Attacks] 1
+616/1	Only for cities with camels in their territory.
+617/0	Under a general who is not from the Islamic sphere, the cavalry aptitude has only half its effect.
+619/0	War Elephants
+620/0	[Attack] 70  [Cost] 29  [Move] 11  [Attacks] 1
+620/1	Only for cities with elephants in their territory.
+621/0	Under a general who is not from the Indian sphere, the cavalry aptitude has only half its effect.
+623/0	Horse Archers
+624/0	[Attacks] Normal, Charge, (Fire), Arrows, (Fire Arrows)
+624/1	"Fire" and "Fire Arrows" only for units whose general has the combat skill Fire.
+625/0	Light Horse Archers
+626/0	[Attack] 20  [Cost] 18  [Move] 15  [Attacks] 2
+626/1	Only for cities with horses in their territory.
+627/0	Hunter Cavalry
+628/0	[Attack] 25  [Cost] 20  [Move] 16  [Attacks] 2
+629/0	Samurai
+630/0	[Attack] 35 (arrows 26)  [Cost] 26  [Move] 13  [Attacks] 2
+630/2	Attack power is lower under a general who is not from the Japanese sphere.
+631/0	Mongol Cavalry
+632/0	[Attack] 37 (arrows 27)  [Cost] 27  [Move] 16  [Attacks] 2
+632/2	Attack power is lower under a general who is not from the Mongol sphere.
+634/0	Weapons
+635/0	Catapult
+636/0	[Attacks] Normal, (Fire), Stones
+636/1	[Attack] 4 (stones 48)  [Cost] 18  [Move] 6  [Attacks] 1
+636/2	Only for nations with the cultural item Catapult or Huihui Cannon.
+637/0	From outside the walls it can hit units and the palace inside.
+637/1	"Stones" cannot be used on the water.
+639/0	Gunners
+640/0	[Attacks] Normal, (Fire), Gun
+640/1	[Attack] 6 (gun 60)  [Cost] 26  [Move] 6  [Attacks] 1
+640/2	Only for nations with the cultural item Thunder Crash Bomb or Urban's Cannon.
+641/1	"Gun" cannot be used on the water.
+643/0	Flamethrower
+644/0	[Attacks] Normal, (Fire), Flame
+644/1	[Attack] 5  [Cost] 25  [Move] 6  [Attacks] 1
+645/0	Only for nations with the cultural item Greek Fire or Fire-Oil Sprayer.
+647/0	Siege Tower
+648/0	[Attacks] Normal, (Fire)
+648/1	[Attack] 8 (arrows 32)  [Cost] 29  [Move] 6  [Attacks] 2
+649/0	Only for nations with the cultural item Siege Tower.
+650/0	In a field battle it turns into shortbowmen.
+t651/0	State of Units
+653/0	Enemy tricks and the like can put a unit in an abnormal state.
+653/1	Confused units
+654/0	Their strength falls sharply. They cannot use commands until the confusion ends. Sometimes they confuse other units of their own side as well.
+655/0	Units on fire
+656/0	Their strength falls sharply. They lose soldiers. They cannot use commands until the fire is out.
+657/0	Units on a rampage
+658/0	Their strength falls. They cannot use commands until the rampage ends. They move and attack as they please.
+t659/0	Battle Screen (Siege)
+661/0	When you attack a city (or your city is attacked), the battle screen opens.
+t664/0	Strategy Commands
+665/0	Strategy Commands¶Choose an item from the list on the left. The explanation appears on the right.
+666.1/0	City Commands
+666.1/2	Lord
+666.1/3	Feast
+666.1/4	Marriage
+666.1/5	Banish
+666.1/7	Sell
+666.1/8	Buy
+666.1/9	Raze
+666.1/10	Cede
+666.1/11	Create Unit
+666.1/20	Sortie
+666.1/21	Disband
+666.7/0	These commands are used on the strategy screen. There are city commands and Create Unit commands.
+666.8/0	They are shown in the city window.
+670.8/0	Matters of the generals, trade with merchants, drafting, feasts and so on.
+670.9/0	The general who carries out a command is chosen from among the generals in the city.
+670.9/1	Each general (and the ruler) can carry out one of "Feast", "Recruit", "Sell" and "Buy" per turn.
+674.9/0	Leaves the government of the city to its lord.
+674.9/1	Cannot be used in the capital.
+674.10/0	Setting the policy
+674.11/0	When you leave a city to its lord, you set the policy.
+674.11/1	[Attack] Attacks enemy cities whenever possible. Choose the city to attack.
+674.11/2	[Defend] Attacks enemy cities only with a great advantage. Choose the city to attack.
+674.11/3	[Domestic] Concentrates on the domestic affairs of the city.
+674.11/4	[Transport] Carries spare food and gold to another of your cities. Choose the city.
+679.9/0	Changes the lord of a province. The higher the wits of the lord, the less harm the spies of other nations do. A lord with low loyalty or rank may revolt and become independent.
+679.9/1	Cannot be used in the capital or in a city with one general or none.
+683.9/0	Holds a feast. The generals and consorts in the city can take part, eight in all. The cost depends on the number of guests. The ruler or the lord must be in the city. Talking with a general raises the general's loyalty; talking with a consort raises her affection. With every talk the ruler's vigor bar gets shorter. When it is empty, you cannot talk any more.
+683.9/1	Choose [Exit] to end the feast.
+683.9/2	A consort whose affection has grown may visit the ruler's chamber. After a night together she may become pregnant.
+683.9/3	(See {Feast Screen})
+687.9/0	Marries a daughter of the ruler to one of your generals. The general's rank becomes son-in-law. You need a daughter of 8 or older. Generals who are clan, kin or already sons-in-law cannot be chosen.
+691.9/0	Banishes a general, who becomes a wandering general.
+695.9/0	Looks for wandering generals in the town and recruits them ("Hire" in the city window).
+695.9/1	Choose the general who does the search. The result is reported in the next turn.
+695.9/2	If a wandering general is found, you decide whether to recruit the person. If it works, the wandering general becomes your general. The domestic skill Hire of the searching general makes success more likely.
+699.9/0	Sells food to the merchants for gold. Choose the general who does it. The price depends on the market and on the general's domestic skill Trade.
+703.9/0	Buys food from the merchants. Choose the general who does it. The price depends on the market and on the general's domestic skill Trade.
+t706/1	Create Unit Commands
+708.9/0	Creates a unit and places it on the main map. The leader is chosen from among the generals in the city. Every unit except a caravan needs one general (or the ruler).
+713.9/0	Creates an army unit.
+713.9/1	It needs soldiers, food and gold. Choose the leader to open the Create Army Unit window.
+718.9/0	Creates a transport unit.
+723.9/0	Creates a spy unit.
+723.9/1	It takes along gold to pay for its plots.
+728.9/0	Creates an envoy unit.
+728.9/1	It takes along gold for presents.
+733.9/0	Creates a labor unit.
+738.9/0	Creates a caravan unit.
+738.9/1	You need another city of your own or of an ally that is joined by a road (or sea route). Choose the specialties to trade.
+742.9/0	Creates a mobile unit.
+747.9/0	Creates a settler unit. Only possible when the size of the city is 8. It falls to 4 when you create the unit.
+751.10/0	Moves a unit in the city out on the main map.
+755.9/0	Disbands a unit in the city. Its gold, food and soldiers go to the city.
+t759/0	Unit Commands
+760/0	Unit Commands¶Choose an item from the list on the left. The explanation appears on the right.
+761.1/1	Attack
+761.1/2	Plunder
+761.1/4	Supply
+761.1/6	Win Over
+761.1/7	Revolt
+761.1/8	Rumor
+761.1/9	Strife
+761.1/10	Assassinate
+761.1/11	Destroy
+761.1/12	Confuse
+761.1/14	Ally
+761.1/15	Marriage
+761.1/16	Break Off
+761.1/17	Threaten
+761.1/18	Present
+761.1/19	Joint Attack
+761.1/21	Facility
+761.1/22	Expand
+761.1/24	Build Wall
+761.1/29	Settle
+761.7/0	Each kind of unit has its own commands. They are shown in the unit command window.
+761.7/1	Each unit can carry out one per turn.
+t764/1	Army Unit
+766.8/0	Attacks other nations and plunders facilities.
+766.8/1	Cannot be used by a confused army unit.
+766.8/2	Cannot be used against the units, cities and facilities of an ally.
+771.10/0	Attacks a unit or city of another nation. Can be used on a square next to it.
+771.10/1	Choose the unit or city to attack.
+771.10/2	When an army unit or city is attacked, the army units on the four squares around the target can join the same battle.
+771.10/3	(See {Battle Screen (Field Battle)})
+771.10/4	(See {Battle Screen (Siege)})
+771.10/5	(See {Choose Support Window})
+775.9/0	Takes food from a facility of another nation for the army unit. Can be used on a square with such a facility.
+775.9/1	The plundered facility is destroyed.
+775.9/2	The loyalty of the general who does it may fall.
+t778/1	Transport Unit
+780.9/0	Carries goods to your cities and units.
+780.9/1	If it is attacked by the army of another nation, the goods are taken, and it becomes a mobile unit or its general a prisoner.
+784.9/0	Supplies gold and food to one of your units or cities.
+784.9/1	Can be used on a square next to your unit or city.
+784.9/2	Choose the unit or city to supply.
+t786/1	Spy Unit
+788.9/0	Plots against other nations. If it fails, the general who leads the unit may become a prisoner. Cannot be used against the units, cities and facilities of an ally.
+788.9/1	The higher the general's wits, the more likely the success.
+792.9/0	Makes a general of another nation defect to you.
+792.9/1	Can be used on a square next to a city or unit of another nation.
+792.9/2	If it works, the general becomes yours. If the general was leading a unit, the whole unit becomes yours.
+797.9/0	Makes a general of another nation revolt.
+797.9/2	If it works, the general revolts and may become independent.
+802.9/0	Lowers the loyalty of a general of another nation.
+802.9/2	If it works, the general's loyalty falls. Generals with low loyalty revolt or defect more easily.
+807.9/0	Stirs up the ruler of another nation against a third one.
+807.9/1	Can be used on a square next to the capital of another nation.
+807.9/2	If it works, the friendship between the two nations falls and war becomes more likely.
+812.9/0	Assassinates a general of another nation.
+812.9/2	If it works, the general dies.
+817.9/0	Damages a city or facility of another nation.
+817.9/1	If it works on a city, its defense falls. When the defense falls to a certain value, the size of the city falls, too.
+817.9/2	If it works on a facility, the facility is destroyed.
+t820/2	Confuse
+822.9/0	Throws an army of another nation into confusion.
+822.9/1	Can be used on a square next to an army unit of another nation.
+822.9/2	If it works, the army unit is confused. Its morale and movement points fall, and for some turns it cannot carry out unit commands.
+t825/1	Envoy Unit
+827.9/0	Negotiates with other nations. The general's domestic skill Diplomacy makes success more likely.
+827.9/1	The general's wits also affect the result.
+827.9/2	(See {Diplomacy Screen})
+832.9/0	Forms an alliance with another nation. If it works, you are allies and the friendship rises. The alliance has a number of turns left, which falls by 1 every turn from the day it is formed. At 0 the alliance has ended. You can trade with the cities of an ally.
+832.9/1	You cannot attack an ally or use spies against it.
+836.9/0	Marries a daughter of the ruler into another nation. You need a daughter of 8 or older. If it works, the nations are joined by marriage and an alliance, and the friendship rises.
+840.9/0	Breaks off relations with an ally and ends the alliance.
+840.9/1	The friendship with the former ally falls.
+840.9/2	The loyalty of your own generals may fall.
+845.9/0	Threatens another nation to make it submit. If it works, all cities and generals of its ruler become yours. If you threaten an ally, the loyalty of your generals falls. If it fails, the friendship with the nation falls.
+850.9/0	Presents gold or a cultural item to another nation. If it works, the friendship rises. A nation on friendly terms attacks less readily and is easier to win as an ally.
+854.9/0	Asks an ally for a joint attack. If it works, you can fight together: when an army unit of the ally stands on a square next to the target on the strategy map, it joins the battle as reinforcements.
+t856/1	Labor Unit
+858.9/0	Builds facilities and roads and expands cities.
+862.9/0	Builds a facility. The terrain it can be built on and its income depend on the kind. A facility can only be built if the related culture level of the city is 20 or more. It costs 100 gold, paid by the city.
+862.9/1	Building takes 1 to 5 turns. The higher the abilities of the unit's general and the culture level, the fewer turns are needed.
+862.10/0	Domestic skills that help building
+862.11/0	If the general has the domestic skill that belongs to the facility, fewer turns are needed.
+862.12/0	[Facility]>[Domestic skill]
+862.12/1	[Farm, ranch, village]>[Farm]
+862.12/2	[Armory, craft workshop, port, town]>[Trade]
+862.12/3	[Sawmill, drill field]>[Build]
+862.12/4	[University, art studio, clinic]>[Culture]
+862.12/5	(See {Kinds of Facilities})
+867.9/0	Expands a city and raises its defense.
+867.9/1	Can be used on a square next to your city.
+867.9/2	Expanding costs gold, paid by the city. The larger the city, the more is needed.
+867.9/3	Several units (at most 4) can work on one city at the same time. When the defense reaches a certain value, the size of the city (at most 8) rises. The larger the city, the wider its territory.
+867.9/4	A high defense also raises the defense of the gates and the palace in a siege and the number of soldiers the city can hold.
+867.9/5	If the general has the domestic skill Build, the defense rises faster.
+872.9/0	Builds a road. Can be used on plains, desert, forest, jungle and marsh.
+872.9/1	It costs 50 gold, paid by the city.
+872.9/2	If the general has the domestic skill Build, fewer turns are needed.
+872.9/3	When the road is finished, caravans can trade with your cities and those of allies that it joins.
+872.9/4	(See {Build Road Window})
+t875/1	Caravan Unit
+877.9/0	Trades with another city.
+881.9/0	Trades with another city of your own or of an ally that is joined by a road.
+881.9/1	Choose the amount of the specialties to trade and the city to trade with.
+881.9/2	When the caravan has sold the specialties and returns, you receive gold, and there is a cultural exchange.
+881.9/3	If the unit's general has the domestic skill Trade, you get more gold for the specialties.
+881.9/4	If the unit's general has the domestic skill Culture, the cultural exchange has more effect.
+t883/1	Mobile Unit
+885.9/0	Only moves.
+t889/1	Settler Unit
+891.9/0	Leaves a city that has reached the largest size (8).
+891.9/1	If it is attacked on the way by the army of another nation, it is disbanded, its general becomes a prisoner or a mobile unit, and its gold and food may be taken.
+891.9/2	The size of the old city does not return, even if the settler unit is disbanded.
+896.9/0	Founds a new city.
+896.9/1	Can be used on plains, desert and forest.
+896.9/2	The gold and food of the settler unit go to the new city.
+t902/0	Title of the data
+903/0	About Data
+904/0	Generals, consorts, nations, cities, units, units of an army, specialties and cultural items all have their own data.
+905/1	General Data
+905/2	Consort Data
+905/3	Nation Data
+905/4	City Data
+905/5	Unit Data
+905/6	Data of an Army's Units
+905/7	Specialty Data
+905/8	Cultural Item Data
+908/0	Basic information
+909/0	The basic information of a general.
+910/0	[Merit (at most 255)]>The general's deeds. Grows as the general carries out commands. (With high merit, more gold is paid every autumn.)
+910/1	[Loyalty (at most 100)]>Loyalty to the ruler. Talk with the general at a feast to raise it. (With high loyalty, defection and revolt are less likely.)
+911/0	Abilities
+912/0	The abilities of a general.
+913/0	[Politics]>Skill in politics. (When it is high, recruiting works more often and facilities are built in fewer turns.)
+913/1	[Combat]>Skill in combat. (Affects the strength of units in battle.)
+913/2	[Wits]>Cleverness. (When it is high, spying and diplomacy work more often, and so do Fire, Confuse and Win Over in battle.)
+914/0	Rank
+915/0	There are six ranks. From high to low: ruler, clan, kin, son-in-law, countryman, foreigner. The higher the rank, the more soldiers each unit of the general's army can have.
+916/0	Domestic skills
+917/0	They affect the turns needed to build facilities and the success of commands.
+918/0	[Farm]>Better at building farms, ranches and villages.
+918/1	[Trade]>Better at building armories, craft workshops, ports and towns. More profit from trade.
+918/2	[Build]>Better at building sawmills, drill fields, roads and walls and at expanding cities.
+918/3	[Culture]>Better at building universities, art studios and clinics. More effect of the cultural exchange in trade.
+918/4	[Diplomacy]>The negotiations of envoy units work more often.
+918/5	[Hire]>The city command "Recruit" works more often.
+919/0	Combat skills
+920/0	They affect the commands you can use in battle and more.
+921/0	[Mobile]>The units have more movement points. No effect for a navy.
+921/1	[Charge]>"Charge" can be used as an attack.
+921/2	[Volley]>With "Arrows" the unit shoots twice in a row.
+921/3	[Fire]>"Fire" and "Fire Arrows" can be used as attacks.
+921/4	[Siege]>Breaks gates more easily in a siege. Can climb over the walls into the city.
+921/5	[Ambush]>"Ambush" can be used.
+922/0	Aptitude
+923/0	There are four: infantry, archers, cavalry and navy. Each has one of six grades, from high to low S, A, B, C, D and E, shown by the number and size of the stars (S = 3 large stars, E = 1 small star). A general with a high aptitude makes such units stronger in battle.
+924/0	Expertise
+925/0	The expertise in the domestic skills Farm, Trade, Build and Culture. It grows when the general builds facilities that belong to the skill. When it is high enough, the general learns the skill.
+926/0	Life
+927/0	Introduces the general.
+930/0	[Nation]>The nation the consort belongs to.
+931/0	[Origin]>The region the consort comes from.
+931/1	[Culture]>The cultural sphere the consort comes from. It affects the abilities of her children.
+931/2	[Father]>The name of her father.
+931/3	[Husband]>The name of her husband.
+931/4	[Years wed]>How many years she has been married to her present husband.
+935/0	[Cities]>The number of cities ruled.
+936/0	[Generals]>The number of generals.
+936/1	[Men]>All soldiers in the cities and units.
+936/2	[Friendship (at most 15)]>The friendship between your nation and this one. (When it is high, you are less likely to be attacked.)
+936/3	[Marriage]>Whether the nations are joined by marriage. (If so, you are less likely to be attacked.)
+936/4	[Alliance (at most 120)]>The time left of the alliance. At 0 it ends. (Allies cannot attack each other.)
+936/5	[Cultural items]>The cultural items of the nation, including those won by taking the cities of other nations and the like.
+936/6	[Power]>The power of the nation. Gold and food income and costs, the number of cities and generals and more count for it.
+940/0	General
+941/0	[Size (at most 8)]>How large the city is. Rises with the defense. (The larger, the wider the territory.)
+941/1	[Defense (at most 800)]>How well the city is defended. (When it is high, the city grows, and the gates and the palace have a higher defense in battle.)
+941/2	[Gold (at most 50,000)]>The gold in the city. Every autumn some is paid out, according to the number of generals and their merit.
+941/3	[Food (at most 50,000)]>The food in the city. Every autumn some is used, according to the number of soldiers.
+941/4	[Generals]>The number of generals in the city, including those who lead units.
+941/5	[Wounded]>Soldiers wounded in battle. Every turn some recover and join the soldiers again.
+942/0	[Soldiers (limit set by the defense of the city)]>The soldiers in the city. With "Draft" their number rises a little every turn.
+942/1	[Specialties (at most 200 of each)]>The kinds and amounts of specialties in the city. Grow a little every turn if a specialty site lies in the territory. Bring in gold when sold by trade.
+943/0	Culture
+944/0	Shows the culture levels of the city. There are ten kinds: Farming, Herding, Arms, Tactics, Sailing, Building, Learning, Arts, Medicine and Crafts. Facilities of a culture can only be built if its level is 20 or more.
+945/0	Net
+946/0	Shows the income and costs of gold, food and soldiers.
+947/0	[Held]>What the city has now.
+947/1	[Income]>The expected income. Gold: next spring or autumn. Food: next autumn. Soldiers: next turn.
+947/2	[Costs]>The expected costs next autumn.
+949/0	Shows the specialties in the city.
+950/0	Items
+951/0	Shows the cultural items in the city.
+953/0	Shows information about trade.
+954/0	[City]>The cities you can trade with.
+954/1	[Specialty]>The specialties those cities have.
+954/2	[Need]>The demand for the specialties in those cities (Worst, Low, Average, High, Best). (The higher, the better they sell.)
+955/0	Draft
+956/0	The troop types you can have in the city. They depend on cultural items and specialty sites.
+960/0	[Acted]>Whether the unit has carried out a command this turn.
+961/0	[Nation]>The nation the unit belongs to.
+961/1	[City]>The city the unit left. It affects movement and more.
+961/2	[Order]>What the unit does on Auto. "-" if it is not on Auto.
+961/3	[Goal]>The place the order is aimed at.
+961/4	[Location]>The region where the unit is.
+965/0	Unit
+966/0	[Unit No.]>The number of the unit. When Unit 1 has no more soldiers, the army is wiped out.
+966/1	[Type]>The troop type.
+966/2	[Men]>The number of soldiers.
+966/3	[Food]>The food of the unit. At 0 the army is wiped out.
+966/4	[Strength]>How well the unit fights. When it is high, the unit does more damage and suffers less. It depends on the attack, the troop type, the morale, the abilities and aptitudes of the general, the terrain and more.
+966/5	[Morale]>The morale of the unit. When it is high, the unit fights better.
+966/6	[Attacks left]>How often the unit can still attack in this turn.
+966/7	[Attacks]>How often the unit can attack in one turn.
+967/0	[Moves left]>How far the unit can still move in this turn.
+967/1	[Moves]>How far the unit can move in one turn.
+969/0	[General's Combat]>The general's combat ability. Affects the strength of the unit.
+969/1	[General's Wits]>The general's wits. Affect the success of "Fire", "Confuse" and "Win Over".
+969/2	[Mobile] to [Ambush]>Whether the general has these combat skills.
+969/3	[Infantry] to [Navy]>The aptitudes of the general.
+973/0	[Affects]>The culture the specialty affects. A facility of this culture on a square next to the specialty site has a higher income.
+974/0	[Base value]>The base value of the specialty. The price in trade is based on it.
+978/0	[Culture]>The kind of culture level the cultural item raises.
+979/0	[Gain]>By how much it raises the culture level.
+t983/0	Battle Commands
+984/0	Battle Commands¶Choose an item from the list on the left. The explanation appears on the right.
+985.1/0	Acting Unit
+985.1/1	Ambush
+985.1/2	Rally
+985.1/5	Retreat
+985.1/6	Regroup
+985.1/7	Gate
+985.1/10	Normal
+985.1/11	Full Assault
+985.1/12	Charge
+985.1/13	Fire
+985.1/14	Arrows
+985.1/15	Fire Arrows
+985.1/16	Stones
+985.1/17	Gun
+985.1/18	Flame
+985.1/20	Turn
+985.7/0	These commands are used on the battle screen.
+985.7/1	Each unit carries them out for itself.
+985.7/2	How many commands a unit can use in one turn depends on its number of attacks, which depends on its troop type.
+990.8/0	Shows the information of the unit whose turn it is. Uses up no attack and can be used as often as you like.
+995.9/0	Puts the unit in ambush.
+995.9/1	The unit hides and waits for the enemy. While in ambush it can only move. When an enemy unit moves to a square next to it, it makes a surprise attack by itself. After one surprise attack the ambush ends and the unit is in its normal state again.
+995.9/2	Only for Assassins, or for infantry and archers whose general has the combat skill Ambush.
+995.9/3	Unit 1 cannot use it.
+1000.9/0	Encourages the whole army.
+1000.9/1	If it works, units recover from confusion and rampage and the morale rises. The higher the morale, the stronger the units.
+1000.9/2	Only Unit 1 can use it.
+1005.9/0	Confuses an enemy unit.
+1005.9/1	If it works, the enemy unit is confused. Its morale and strength fall, and for some turns it cannot use commands.
+1005.9/3	Only Unit 1 of the main army can use it.
+1010.9/0	Makes the general who leads an enemy army defect to you.
+1010.9/1	If it works, the general and the whole army become yours.
+1010.9/2	Cannot be used against the enemy's main army.
+1015.9/0	Makes the army retreat.
+1015.9/1	In a siege the defender cannot use it.
+1015.9/2	Only for Unit 1, at the edge of the battle map.
+t1018/1	Regroup
+1020.9/0	Sets up a unit that was wiped out again and sends it out of the palace.
+1020.9/1	Costs 1.5 times as much as usual.
+1020.9/2	Unit 1 cannot be regrouped.
+1020.9/3	Only for the main army of the defender.
+1025.9/0	Opens and closes the gates.
+1025.9/1	Cannot be used when the gate has been destroyed.
+1025.9/2	Only for the defender.
+1030.9/0	Moves the unit.
+1030.9/1	How far it can move depends on its movement points: the more it has, the farther it can go at once.
+1030.9/2	If the general has the combat skill Mobile, the unit has more movement points.
+1030.9/3	Leaving a square next to an enemy unit or a gate uses up more movement points.
+1035.9/0	Attacks enemy units, gates and the palace.
+1039.8/0	Attack Commands
+1039.9/0	A normal attack.
+1044.9/0	All units attack at once.
+1044.9/1	Only for infantry, when several of your units (infantry, cavalry, archers, horse archers) stand next to the enemy unit. Cannot be used against gates and the palace.
+1049.9/0	The unit charges.
+1049.9/1	Only for cavalry and horse archers, or if the general has the combat skill Charge. The unit is stronger, but the enemy strikes back more easily. Cannot be used against gates and the palace. It may fail.
+1054.9/0	Sets fire to the enemy.
+1054.9/1	Only for infantry, or if the general has the combat skill Fire.
+1054.9/2	Cannot be used in rain or snow.
+1059.9/0	Shoots arrows.
+1059.9/1	If the general has the combat skill Volley, the unit shoots twice. Cannot be used against gates and the palace.
+1064.9/0	Shoots fire arrows.
+1064.9/1	Only for archers and horse archers whose general has the combat skill Fire. Cannot be used in rain or snow.
+1069.9/0	Hurls rocks with a catapult.
+1069.9/1	Only for catapults. Cannot be used by a navy.
+1074.9/0	Fires a cannon.
+1074.9/1	Only for gunners. Cannot be used by a navy, or in rain or snow.
+1079.9/0	Attacks with a flamethrower.
+1079.9/1	Only for flamethrowers. Cannot be used in rain or snow.
+1084.9/0	Assassinates the enemy general.
+1084.9/1	If it works, the general dies and the army is wiped out. Only for Assassins.
+1089.9/0	Turns the unit in another direction.
+1089.9/1	Uses up no attack and can be used as often as you like.
+1094.9/0	Shows the information of the unit.
+1101/0	Pop-up texts for the screens of the Getting Started part.
+1104/0	Contents
+1105/0	Click here to see the contents of the help.
+1108/0	Index
+1109/0	Click here to see the keywords you can search for.
+1110/0	Enter a keyword to find the topics that belong to it.
+1110/1	They appear in a list. Choose one to open its help page.
+1114/0	Back
+1115/0	Click here to return to the help page you saw before.
+1118/0	Print
+1119/0	Prints the help page you are reading.
+1122/0	«
+1123/0	You can read the help pages one after another.
+1123/1	Click here to see the previous help page.
+1123/2	
+1126/0	»
+1127/1	Click here to see the next help page.
+1131/0	Click here to close the help.
+1134/0	Related Topics
+1135/0	Click here to see the titles of help pages
+1135/1	related to the one you are reading.
+1138/0	Pop-up window
+1139/0	A window that explains words and the like.
+1139/1	Click text with a dotted underline,
+1139/2	or a part of a picture where the mouse cursor becomes a *,
+1139/3	and the window opens with an explanation.
+1142/0	Contents tab
+1143/0	Click here to see the contents.
+1146/0	Index tab
+1147/0	Click here to see the keywords.
+1150/0	Open book
+1151/0	* The topics of the level below are shown.
+1151/1	Double-click it or click the [Close] button to close it.
+1154/0	Closed book
+1155/0	* The topics of the level below are not shown.
+1155/1	Double-click it or click the [Open] button to open it.
+1158/0	Topic
+1159/0	* Double-click it or press the [Display] button
+1159/1	to open the help page.
+1162/0	Enter a keyword
+1163/0	Type the first few letters of the word you are looking for.
+1163/1	The list shows the keywords that begin with these letters.
+1166/0	Choose a keyword
+1167/0	Double-click a keyword in the list,
+1167/1	or click it and then the [Display] button,
+1167/2	to see the topics that belong to it.
+1170/0	Ascending order
+1171/0	Click here to sort the list from the lowest number to the highest.
+1171/1	Signs are sorted in this order: cross, triangle, circle, double circle.
+1174/0	Descending order
+1175/0	Click here to sort the list from the highest number to the lowest.
+1175/1	Signs are sorted in this order: double circle, circle, triangle, cross.
+1178/0	Sort by
+1179/0	Click here to see a list of the columns.
+1179/2	(Picture)
+1179/4	Choose a column to sort by it.
+1182/0	Column names
+1183/0	Click one to sort by it.
+1186/0	Scroll bar
+1187/0	Appears when the list is too long to be shown at once.
+1190/0	Number bar
+1191/0	Drag the scale to enter a number.
+1194/0	Tabs
+1195/0	Switch between the kinds of data.
+1198/0	Data
+1199/0	Double-click for details.
+1202/0	Detail
+1203/0	Choose an entry and click here for details.
+1206/0	Cancel
+1207/0	Closes the list window.
+1210/0	? button
+1211/0	Explains the window.
+1215/0	Pop-up texts for "Related Topics" of the Getting Started part.
+1217/1	How to use "Daikoukai Jidai Gaiden Help"
+1219/1	Using "Search for Topic"
+1221/1	Opening Help Pages
+1223/1	User Support
+1223/2	Support Sheet
+1223/3	System Requirements
+1227/2	Checking the Display Driver
+1231/1	Troubleshooting
+1235/1	Starting a New Game
+1237/1	Saving a Game
+1237/2	Loading a Game
+1241/1	How to Use "Genghis Khan IV Help"
+1243/1	From Start to Exit
+1245/0	Texts of the Getting Started part.
+t1246/0	How to Use "Genghis Khan IV with Power-Up Kit - Help"
+1248/0	This help explains the game, its rules and the words used in it in detail. It also tells you how to set up and start the game and where to turn when there is trouble.
+1249/0	It is used in the same way as any other Windows online help.
+1250/0	How to open the help
+1251/0	Choose [Search for Topic] from the [Help] menu in the menu bar during the game to see the contents of the help. Click a topic to read the explanation.
+1251/1	If a dialog box or the like has a [Help] button, click it to open the help page that belongs to it.
+1252/0	How to close the help
+1253/0	To close the help, choose [Exit] from the [File] menu in its menu bar, or click its [Exit] button.
+1255/0	Opening Help Pages    {Related Topics}
+1256/0	Click "Contents" in the [Help] menu of the menu bar, or the [?] button of a window, to open the help at the page that explains what you are doing in the game.
+1257/0	Nothing appears when there is nothing to explain, for example during an animation.
+1259/0	Using "Search for Topic"    {Related Topics}
+1260/0	Click [Contents] at the top left of the help to open the "Help Topics" window. To search by the contents, click the "Contents" tab; to search by keywords, click the "Index" tab.
+1261/0	Searching by the contents
+1262/0	Click the "Contents" tab.
+1263/0	Searching by keywords
+1264/0	Click the "Index" tab.
+1265/0	On Windows NT 4.0
+1266/0	On Windows NT 4.0 there is one more tab, "Find". See the manual or the online help of Windows NT 4.0 for how to use it.
+t1267/0	System requirements
+1269/0	This product needs the following.
+1270/0	Computer
+1271/0	CPU: Pentium(R) 100 MHz or faster (Pentium 133 MHz or faster recommended).
+1273/0	Microsoft Windows 95 Japanese version (below: Windows 95) / Microsoft Windows 98 Japanese version (below: Windows 98) / Microsoft Windows NT 4.0 Japanese version (below: Windows NT 4.0)
+1274/0	Below, "Windows" stands for Windows 95, Windows 98 and Windows NT 4.0 unless something else is said.
+1275/0	Memory
+1276/0	About 16 MB or more (24 MB or more recommended).
+1276/1	On Windows NT 4.0: 24 MB or more (32 MB or more recommended).
+1277/0	Hard disk
+1278/0	20 MB or more of free space.
+1279/0	If Genghis Khan IV itself is not set up yet, 100 MB more is needed.
+1280/0	CD-ROM drive
+1281/0	Double speed or faster.
+1282/0	Display
+1283/0	A color display with 800 x 600 pixels or more and 256 colors or more.
+1284/0	With High Color or True Color, the game may be very slow on some CPUs.
+1285/0	Keyboard and mouse
+1286/0	Any that work with Windows.
+1287/0	Sound card (only if you want to hear the sound effects and music)
+1288/0	Sound effects: must be able to play 8-bit, 22 kHz WAVE files.
+1288/1	Music: must be able to play CD audio (CD-DA).
+1289/0	Set the volume with "Volume Control".
+1290/1	The full name of Windows 95 is Microsoft Windows 95 operating system.
+1290/2	The full name of Windows 98 is Microsoft Windows 98 operating system.
+1290/3	The full name of Windows NT 4.0 Workstation is Microsoft Windows NT Workstation operating system Version 4.0.
+1290/4	Microsoft, Windows and Windows NT are registered trademarks of Microsoft Corporation in the United States and other countries.
+1290/5	Pentium is a registered trademark of Intel Corporation.
+1290/6	All other names of companies and products are trademarks or registered trademarks of their owners.
+1290/7	This document and the program are protected by copyright law. They may not be used without our permission.
+1291/0	We do not permit the copying, rental or second-hand sale of programs whose copyright we hold. We give no support for copies and second-hand goods.
+1291/1	Please understand that we cannot take responsibility for the effects of using this program.
+t1292/0	Setting Up the CD-ROM Drive
+1293/0	Setting Up the CD-ROM Drive    {Related Topics}
+1294/0	Genghis Khan IV with Power-Up Kit uses the CD-ROM drive during the setup and while it runs. Set up a CD-ROM drive and make sure that it works.
+1295/0	For details on how to connect it, see the manual of your computer or CD-ROM drive.
+1297/0	Troubleshooting    {Related Topics}
+1298/0	This part shows the steps to solve a problem. Click the one you have and follow the steps.
+1299/0	If none of these is your problem, or if it does not go away, please contact our {User Support}.
+1299/2	{*}{The game does not start}
+1299/3	{*}{The game stops while running}
+1299/4	{*}{The screen is not shown correctly}
+1300/0	{*}{Music or sound effects are not played correctly}
+1300/1	{*}{An error message appears}
+1300/2	{*}{The game is slow}
+1300/3	{*}{Movies are not played or stop}
+1303/0	User Support    {Related Topics}
+1304/0	If the product you bought does not start, or no longer works after you have played it a few times, please send
+1304/1	the warranty card and
+1304/2	the {support sheet} (please fill it in)
+1305/0	to User Support for Genghis Khan IV with Power-Up Kit. We will look into the trouble and proceed as follows.
+1305/1	1. If the fault is ours, for example a problem in production, we will take care of it.
+1305/2	2. If the fault is not ours, for example a CD-ROM damaged by carelessness or a problem of your equipment, we cannot support you. We ask for your understanding.
+1305/3	3. We do not exchange products bought by mistake.
+1306/0	4. We give no support at all for copies and second-hand goods.
+1307/0	Checking and repairing a faulty product may take some time. If the trouble is not described, it takes longer to find the cause.
+1307/1	We cannot answer for anything lost in the mail.
+1309/0	Address (1998):
+1310/0	KOEI Co., Ltd., 1-18-12 Minowa-cho, Kohoku-ku, Yokohama 223-8503, Japan
+1310/1	User Support, Genghis Khan IV with Power-Up Kit
+1311/0	With the postal code, the address is not needed on mail within Japan.
+1311/1	Please understand that we cannot answer questions about the contents of the game.
+1312/0	Questions (1998):
+1313/0	Phone 045 (561) 6861, Monday to Friday (except holidays) 10:00-17:00
+1314/0	News of new products (1998):
+1315/0	Phone 045 (561) 1100 (computer games only)
+1317/0	Support Sheet    {Related Topics}
+1318/0	This is the support sheet of Genghis Khan IV with Power-Up Kit.
+1319/0	Please print it when you write to User Support.
+1321/0	Name                                             Phone
+1321/2	Address
+1321/5	Your System
+1322/0	>Computer>(Maker / model:>)
+1322/1	>OS>[ ] Windows 95 ([ ] preinstalled  [ ] other>)
+1322/2	>>[ ] Windows 98 ([ ] preinstalled  [ ] other>)
+1322/3	>>[ ] Windows NT 4.0 ([ ] preinstalled  [ ] other>)
+1322/4	>Memory>(Size:>) MB
+1322/5	>Hard disk>[ ] built in  [ ] added (maker / model:>)
+1322/6	>CD-ROM drive>[ ] built in  [ ] added (maker / model:>)
+1322/7	>Display>(Maker / model / resolution:>)
+1322/8	>Video card>(Maker / model:>)
+1323/0	>{Display driver}>(Manufacturer / version / current files:>)
+1323/1	>Screen settings>Size: (        ×        ) pixels
+1323/2	>>Colors: (>)
+1323/3	>Sound card>(Maker / model:>)
+1323/4	>Error message>[ ] no  [ ] yes
+1323/5	>>(Name of the error:>)
+1323/6	>>Where: module (      ), address (      )
+1323/7	>Other cards>[ ] no  [ ] yes
+1323/8	>>(Maker / model:>)
+1324/0	What is wrong (please describe it as exactly as you can)
+1326/0	Checking the Display Driver    {Related Topics}
+1327/0	To fill in the support sheet, look up the manufacturer, version and current files of the display driver as follows.
+1328/1	(1) Click this button: {*}. "Display Properties" opens.
+1328/2	(2) Under "Settings" click [Change Display Type].
+1328/3	(3) In the "Change Display Type" window look at "Manufacturer / Version / Current files" under "Adapter Type". Enter them under "Display driver" of the support sheet.
+1330/0	On Windows NT 4.0 some buttons have other names. If you do not have the necessary rights, you may not be able to check the display driver. Please ask your administrator.
+1333/0	The steps from the start to the end of the game:
+1335/0	Starting the Game
+1335/1	Starting a New Game
+1335/2	Saving a Game
+1335/3	Loading a Game
+1335/4	Exiting the Game
+t1337/0	Starting the Game
+1338/0	Starting the Game    {Related Topics}
+1339/0	Start the game from Windows. The product must be set up first. For the setup see the startup manual (pages 2 to 5).
+1340/0	(1) Start Windows
+1341/0	Start Windows. If it is already running, close all other applications.
+1342/0	(2) Insert the CD-ROM
+1343/0	Put the CD-ROM of this product into the CD-ROM drive, and the "Start Menu" appears. Click [Start Game].
+1343/1	If the start menu does not appear, click [Start], then Genghis Khan IV with Power-Up Kit under "KOEI" in the "Programs" menu.
+1344/0	(3) The game starts
+1345/0	The game starts with the opening.
+1345/1	Click, and the game begins.
+1348/0	(1) Choose a scenario
+1349/0	"Choose Scenario" appears. Besides the scenarios of the base game there are two {new scenarios}.
+1350/1	(2) Choose a ruler
+1351/0	"Choose Players" appears. Choose "New Ruler" to {create a ruler of your own} and play.
+1354/0	Saves the game you are playing.
+1355/0	(1) Choose "{Save}" from [{File}] in the menu bar.
+1355/1	(2) A list of the saved games appears. If you choose an existing one, it is overwritten.
+1356/1	(3) When saving is finished, you return to the game.
+1360/0	Loads a saved game and goes on with it. You can also load another game while you are playing.
+1361/0	(1) Choose [Load] on the {game start screen}.
+1361/1	To go on with another saved game while you are playing, choose "{Load}" from [{File}] in the menu bar.
+1361/2	(2) A list of the saved games appears. Choose the one you want to load.
+1361/3	(3) When loading is finished, you return to the game.
+t1363/0	Exiting the Game
+1365/0	Ends the game.
+1366/0	There are three ways to end the game.
+1367/0	With the File menu
+1368/0	(1) Choose "{Exit}" from [{File}] in the menu bar.
+1368/1	(2) You are asked "The game will end. Is that OK?"
+1368/2	Choose [OK] to end the game.
+1369/0	With the * button
+1370/0	(1) Click the * button at the top right of the window.
+1370/1	(2) You are asked "The game will end. Is that OK?"
+1370/2	Choose [Yes] to end the game.
+1371/0	With the icon
+1372/0	(1) Click the * at the top left of the window.
+1372/1	(2) Choose [Close].
+1372/2	(3) You are asked "The game will end. Is that OK?"
+t1373/0	Removing the Game
+1374/0	Removing the Game    {Related Topics}
+1375/0	If you no longer need this product, remove it as follows.
+1376/0	(1) Open "Add/Remove Programs"
+1377/0	Click this button: {*}. "Add/Remove Programs Properties" opens.
+1378/0	(2) Remove Genghis Khan IV with Power-Up Kit
+1379/0	Choose Genghis Khan IV with Power-Up Kit from the list under "Install/Uninstall" and click [Add/Remove].
+1379/1	Click [Yes] when you are asked.
+1379/2	The KOEI uninstaller starts and removes the game.
+1380/0	(3) Restart Windows
+1381/0	Click [Start], then [Shut Down] (Windows 95, Windows 98 and Windows NT 4.0).
+1381/1	Choose [Restart the computer] and click [Yes].
+1381/2	When Windows has restarted, the game is removed.
+t1382/0	Using the Mouse
+1383/0	Using the Mouse    |How to Operate the Game
+1384/0	Genghis Khan IV with Power-Up Kit is operated with the mouse only.
+1385/0	Basic use of the mouse
+1386/0	Move the cursor
+1387/0	Move the mouse.
+1388/0	Click
+1389/0	Press the left button once.
+1390/0	Right-click
+1391/0	Press the right button once.
+1392/0	Double-click
+1393/0	Press the left button twice in a row.
+1394/0	Drag and drop
+1395/0	Move the mouse while holding down the left button (drag) and let go of the button where you like (drop).
+t1396/0	Entering and Canceling Commands
+1397/0	Entering and Canceling Commands    |How to Operate the Game
+1398/0	Commands are entered and canceled with the following buttons.
+1398/1	OK
+1399/0	Carries out the command.
+1400/0	Undo
+1401/0	Takes back a number or the like that you entered.
+1403/0	Cancels the command.
+1404/0	Yes
+1405/0	Accepts the terms offered on the diplomacy screen.
+1406/0	No
+1407/0	Refuses the terms offered in an event or the like.
+1408/0	OK (messages)
+1409/0	Confirms the message of an event or the like.
+1410/0	Close
+1411/0	Closes the window.
+t1412/0	Entering Names
+1413/0	Entering Names    |How to Operate the Game
+1414/0	Sometimes you can give names in the game.
+1415/0	Type the name on the keyboard.
+1415/1	You can give names in these cases.
+1416/0	When you create a new ruler
+1417/0	You can name the new ruler and the ruler's generals.
+1418/0	When a child is born (event "Birth")
+1419/0	You can name the child.
+1420/0	When a settler unit uses "Settle"
+1421/0	You can name the new city.
+t1422/0	Entering Numbers
+1423/0	Entering Numbers    |How to Operate the Game
+1425/0	Numbers are entered with the number bar.
+t1427/0	Using Lists
+1428/0	Using Lists    |How to Operate the Game
+1429/0	The list windows have the following functions.
+1436/0	[Before you think something is wrong] What is the trouble?
+1437/0	If something seems to be wrong, click the item that fits. You will see how to solve the problem.
+1438/0	If none of these is your problem, or if it does not go away, please contact us.
+1441/0	The Game Does Not Start
+1442/1	When the game does not start, an error message may appear instead.
+1443/0	Which error message appeared?
+1444/1	{}{The message "There is not enough memory" appears.}
+1444/3	{}{The message "Cannot open the CD device" appears.}
+1444/5	{}{Another error message appears.}
+1444/7	{}{No error message appears.}
+1444/10	{}{Back to the contents of Troubleshooting}
+1447/0	The Message "There is not enough memory" Appears
+1448/1	If other applications are running on Windows, there may not be enough memory to start the game.
+1449/0	Are other applications running on Windows?
+1450/1	{}{Yes, other applications are running.}
+1450/3	{}{No, no other applications are running.}
+1452/0	Other Applications Are Running
+1453/1	Close all other applications, then start this product.
+1454/0	Did this product start?
+1455/1	{}{Yes, it started. Close the online help.}
+1455/3	{}{No, it does not start.}
+1457/0	No Other Applications Are Running
+1458/1	Your computer must meet the {system requirements}. If it does not, the game does not start. Please check how much memory and how much free space on the hard disk your computer has.
+1459/0	Does your computer meet the system requirements?
+1460/1	{}{Yes, it meets the system requirements.}
+1460/3	{}{No, it does not meet the system requirements.}
+1460/5	{}{I do not know what my computer has.}
+1462/0	The System Requirements Are Not Met / I Do Not Know What My Computer Has
+1463/1	If your computer does not meet the system requirements, or if you do not know, please ask the store where you bought it.
+1463/3	{}{Close the online help.}
+1465/0	The System Requirements Are Met
+1466/1	To play, you must set the product up as described in the manual. If the setup was not done correctly, the game does not start.
+1467/0	Did you set it up as described in the manual?
+1468/1	{}{Yes, I set it up as described.}
+1468/3	{}{No, I did not set it up as described.}
+1470/0	It Was Not Set Up as Described
+1471/1	Please set it up correctly as described in the manual.
+1472/0	Did it start?
+1475/0	Please Contact User Support
+1476/1	Unfortunately this part cannot solve your problem. Please contact our User Support.
+1476/3	{}{Contact User Support.}
+1478/0	The Message "Cannot open the CD device" Appears
+1479/1	Check the CD-ROM drive as follows.
+1479/2	(1) Put an ordinary audio CD into the CD-ROM drive and click this button: {*}. "CD Player" opens.
+1479/3	(2) Click *.
+1480/0	Was the audio CD played?
+1481/1	{}{Yes, it was played correctly.}
+1481/3	{}{CD Player does not open.}
+1483/0	CD Player Does Not Open
+1485/0	To play, you need a CD-ROM drive of double speed or faster. Please set it up correctly. The drive must be installed and connected, and its device driver must be set.
+1486/0	For details on how to connect it, see the manual of your computer or CD-ROM drive.
+1489/0	The Game Stops While Running
+1490/1	If other applications are running, there may not be enough memory, and the product may stop or the picture may be disturbed. Close all other applications, then start this product.
+1490/4	{}{No other applications are running.}
+1493/0	Music or Sound Effects Are Not Played
+1494/1	If other applications are running, the music and sound effects of this product may not be played correctly. Close all other applications, then start this product again.
+1494/3	{}{No other applications are running.}
+1497/0	No Other Applications Are Running
+1498/1	Is the volume turned down? Try turning up the volume of the computer or of the external speakers.
+1499/0	Were the music and sound effects played?
+1500/1	{}{Yes, they were played. Close the online help.}
+1500/3	{}{No, they are not played.}
+1502/0	The Screen Is Not Shown Correctly
+1503/1	Color changes made by other applications can affect the game. Close the other applications and check again.
+1505/0	Music or Sound Effects Are Not Played
+1506/1	We will test the sound. Please close this product.
+1507/0	Did you close this product?
+1508/1	{}{Yes, I closed it. Start the test.}
+1508/3	{}{No test. Close the online help.}
+1510/0	Starting the Test
+1511/1	We will test the PCM sound. Please do the following.
+1511/3	(1) Click this button: {*}. "Media Player" opens.
+1512/0	On some systems another player may start.
+1514/0	Was the sound effect played?
+1515/1	{}{Yes, it was played.}
+1515/3	{}{No, it is not played.}
+1515/5	{}{Media Player does not open.}
+1517/0	The Sound Effect Is Not Played / Media Player Does Not Open
+1518/1	This product uses PCM sound for the sound effects. Check in the manual of your computer and the like whether it supports PCM sound and can play 8-bit, mono, 22 kHz WAVE files. If not, you need a sound card that supports PCM sound.
+1521/0	The Sound Effect Was Played
+1522/1	We will test the CD audio. Please do the following.
+1523/0	Was the audio CD played?
+1524/1	{}{Yes, the CD was played.}
+1524/3	{}{No, the CD is not played.}
+1526/0	The CD Is Not Played
+1527/1	Is the audio output connected? If it is not, CD audio cannot be heard. Please connect it.
+1528/0	If the CD-ROM drive is external or was added later
+1529/0	Do one of the following.
+1529/1	(A) |Connect the PHONE (or LINE OUT) jack of the CD-ROM drive to the LINE IN jack of the computer.
+1529/2	(B) |Connect external speakers to the CD-ROM drive.
+1529/3	You can use an ordinary audio cable.
+1531/0	If the CD-ROM drive is built in
+1532/0	On some computers the audio output must be connected even if the CD-ROM drive is built in. See the manual of your computer.
+1536/0	The CD Was Played
+1537/1	All sound devices work normally. Unfortunately this part cannot solve your problem. Please contact our User Support.
+1540/0	An Error Message Appears
+1541/1	On some systems an error message may appear when the product starts or while it is running.
+1542/0	Which message appeared?
+1545/0	Another Error Message Appears
+1546/1	If the product stops with an error message at the start or while running, there may be a problem with Windows 95 or Windows NT. Please check your Windows 95 or Windows NT. If you cannot find the cause and the error does not go away, write down the error message and contact our User Support.
+1549/0	The Game Is Slow
+1550/1	The {system requirements} recommend 24 MB of memory. With about 12 MB, the missing memory is swapped to the hard disk, which may make the game slow. Please check how much memory your computer has.
+1550/2	On Windows NT 4.0, 32 MB or more is recommended.
+1551/0	Does your computer have 24 MB of memory or more?
+1552/1	{}{Yes, it has 24 MB or more.}
+1552/3	{}{No, it has less than 24 MB.}
+1552/5	{} {I do not know what my computer has.}
+1554/0	The Computer Has 24 MB or More
+1555/1	Is the display set to 256 colors? This product runs with 256 colors or more, but with High Color or more it may be very slow on some CPUs. In that case set the display to 256 colors.
+1556/0	Is the display set to 256 colors?
+1557/1	{}{Yes, it is set to 256 colors.}
+1557/3	{}{No, it is not set to 256 colors.}
+1557/5	{}{I do not know whether it is set to 256 colors.}
+1559/0	The Display Is Not Set to 256 Colors
+1560/1	Set the display to 256 colors as follows.
+1560/3	(1) Click this button: {*}. "Settings" of "Display Properties" opens.
+1560/4	(2) Click the arrow under "Color palette" and choose "256 Color".
+1560/5	(3) Click [OK]. The setting takes effect when you restart Windows 95 (on some systems a restart is not needed).
+1563/0	I Do Not Know Whether It Is Set to 256 Colors
+1564/1	Check whether the display is set to 256 colors as follows.
+1564/4	(2) Look at the setting under "Color palette".
+1566/3	{}{No, it is not set to 256 colors.}
+1568/0	Movies Are Not Played or Stop
+1569/1	Check whether movies can be played as follows.
+1571/0	(2) |Click *.
+1572/0	Was the movie played?
+1573/1	{}{Yes, it was played.}
+1573/3	{}{No, it is not played.}
+1575/0	The Movie Was Played
+1576/1	If "Show video in" is set to "Full screen", the game may stop or the picture may be disturbed. Change the setting as follows.
+1576/3	(1) Click this button: {*}. "Video" of "Multimedia Properties" opens.
+1576/4	(2) Under "Show video in" click "Window".
+1576/5	(3) Click [OK].
+1578/0	On Windows NT 4.0, problems may occur if "Maximize compatibility with 16-bit" is checked under [Detail] of [Video] in [Multimedia Properties]. In that case remove the check mark.
+1578/2	{}{It is already set to [Window].}
+1580/0	The Movie Is Not Played
+1581/1	The video functions of Windows are not installed. Install them as follows.
+1581/3	(1) Click this button: {*}. "Add/Remove Programs Properties" opens. Click the "Windows Setup" tab.
+1581/4	(2) Choose "Multimedia" from the list of "Components" and click [Details]. "Multimedia" opens.
+1581/5	(3) Check the box to the left of "Video Compression".
+1581/6	(4) Click [OK].
+1582/0	(5) Click [Apply].
+1582/1	(6) "Copying Files" appears. Insert the CD-ROM or floppy disk for the Windows setup and click [OK].
+1582/2	(7) When the files have been copied, click [OK] to close "Add/Remove Programs".
+1588/0	Click a city to choose the ruler you want to play.
+1591/0	Check Box
+1592/0	Check it to choose the ruler you want to play.
+1592/1	You can choose up to eight.
+1595/0	List of Rulers
+1596/0	Choose a name to see the ruler's life.
+1600/0	Shows the life of the ruler chosen in the list.
+1603/0	Scenario
+1604/0	Introduces the chosen scenario.
+1608/0	{Loads} a saved game and goes on with it.
+1611/0	Start
+1612/0	Starts the game.
+1612/1	If no ruler is chosen, the game runs as a demo.
+1616/0	Cancels the game.
+1623/0	Menu Bar
+1627/0	Square Information
+1628/0	Shown when the cursor is on a square.
+1631/0	Command Toolbar
+1632/0	Put the cursor on a button to see the name of the command.
+1632/1	Click it to use the command.
+1636/0	Shown when you click a city.
+1639/0	Main Map
+1640/0	Shows the continents, divided into small squares.
+1640/1	Put the cursor at the edge and it changes into an arrow. Click to scroll in the direction of the arrow.
+1643/0	Market
+1644/0	The rates for selling and buying food.
+1644/1	(Sell) Gold you get for 1 food.
+1644/2	(Buy) Gold you pay for 1 food.
+1648/0	Shown with "Small Map" of "Map View". Double-click it or drag the white frame to move the main map.
+1651/0	Territory of the City
+1656/0	Put the cursor on it to see the name of the general.
+1660/0	Put the cursor on it to see the name of the city.
+1663/0	Territory of a City of Another Nation
+1667/0	Specialty Site
+1668/0	If it lies in the territory, the city receives the specialty.
+1668/1	Right-click it for information about the specialty.
+1672/0	Right-click it for information about the facility.
+1675/0	City Data Tabs
+1676/0	Switch between the kinds of city data.
+1684/0	Shows the data of the nation.
+1688/0	Lists the generals who belong to the city.
+1692/0	Lists the units that belong to the city.
+1696/0	{The Build Road window} opens.
+1696/1	There you can stop the building of a road.
+1700/0	{The Build Wall window} opens.
+1700/1	There you can stop the building of a wall.
+1704/0	Only shown for your own cities.
+1707/0	Window Buttons
+1708/0	Switch to the city windows of your other cities.
+1711/0	Draft Check Box
+1712/0	When it is checked, soldiers are drafted in the city.
+1716/0	Put the cursor on a button to see the name of the unit. Click it to create the unit.
+1720/0	Closes the city window.
+1724/0	Explains the window.
+1728/0	Click to talk.
+1735/0	Talk Window
+1736/0	Opens when you click a consort or general. Choose what to talk about.
+1739/0	The Consort's Affection
+1740/0	Rises and falls with your talks.
+1743/0	The Ruler's Vigor
+1744/0	Gets shorter with every talk. When it is empty, you cannot talk any more.
+1748/0	Ends the feast.
+1755/0	Kind of Present
+1756/0	Choose the kind of present to give.
+1759/0	Cultural Item
+1760/0	Choose the cultural item to give.
+1764/0	Drag the bar to enter the amount of gold to give.
+1767/0	Number Buttons
+1768/0	Enter the amount of gold to give.
+1771/0	OK
+1772/0	Decides on the present and goes on to the negotiations.
+1775/0	None
+1776/0	Goes on to the negotiations without a present.
+1779/0	Target
+1780/0	Choose the target of the command.
+1787/0	Command / Auto Tabs
+1788/0	Switch between giving a command and putting the unit on Auto.
+1792/0	Sends a unit in the city out on the main map.
+1796/0	Disbands a unit in the city.
+1796/1	Its gold, food and soldiers go back to the city.
+1800/0	Shows the data of the general who leads the unit.
+1803/0	Line Up
+1804/0	Sorts the units by the number of soldiers, the largest first.
+1804/1	Only shown for army units.
+1808/0	Cancels the command to the unit.
+1812/0	Carries out the command to the unit.
+1819/0	General Data Tabs
+1820/0	Switch between the kinds of data of the general.
+1828/0	Marries the general to a daughter of the ruler.
+1828/1	Not possible for the ruler, clan, kin and sons-in-law.
+1832/0	Banishes the general, who becomes a wandering general.
+1835/0	Children
+1836/0	Shows the children of the ruler.
+1840/0	Shows the consorts of the general.
+1844/0	Shows the unit the general leads.
+1852/0	Closes the window.
+1856/0	Click a city to choose it.
+1859/0	List of Cities
+1860/0	Choose the target city of the command.
+1864/0	Confirms the choice and goes on.
+1868/0	Cancels the choice and returns to the window before.
+1876/0	Click a nation to choose it.
+1879/0	List of Nations
+1880/0	Choose the target nation of the command.
+1896/0	Shows the road.
+1899/0	Roads Being Built
+1900/0	Choose the road the unit is to work on.
+1903/0	Show All Roads
+1904/0	Shows all roads of the main map on the medium map.
+1907/0	Show Finished Sections in Dark Colors
+1908/0	Shows finished roads in a dark color on the medium map.
+1912/0	Builds a new road.
+1916/0	Shows the wall.
+1919/0	Walls Being Built
+1920/0	Choose the wall the unit is to work on.
+1923/0	Show All Walls
+1924/0	Shows all walls of the main map on the medium map.
+1928/0	Shows finished walls in a dark color on the medium map.
+1932/0	Builds a new wall.
+1947/0	Order
+1948/0	Choose the command the unit carries out on Auto.
+1951/0	Goal
+1952/0	Choose the goal of the command.
+1955/0	Repeat Check Box (labor units only)
+1956/0	When it is checked, the command is repeated every turn.
+1960/0	Undoes the order. The unit is no longer on Auto.
+1963/0	Join Check Box
+1964/0	When it is checked, the army joins the battle.
+1968/0	Confirms the armies that join and goes on to the battle.
+1972/1	Only for the attacker.
+1976/0	Frees the prisoner, who returns to the enemy's ruler or becomes a wandering general.
+1980/0	Beheads the prisoner.
+1984/0	Recruits the prisoner, who may refuse. Cannot be chosen if the prisoner is a ruler.
+1988/0	Shows the detailed data of the general.
+2004/0	Put the cursor on a button to see the name of the command. Click it to use the command.
+2011/0	Unit Information
+2012/0	Shown when the cursor is on a unit on the battle map.
+2015/0	Main Army of the Attacker
+2019/0	Main Army of the Defender
+2023/0	Unit Whose Turn It Is
+2027/0	Reinforcements of the Attacker
+2031/0	Reinforcements of the Defender
+2035/0	Number of Turns
+2036/0	At 10 the battle is a draw.
+2040/0	Where the unit can move. The numbers are the movement points needed.
+2043/0	Attack Range
+2044/0	Squares that can be attacked directly.
+2048/0	Squares that can be attacked from a distance.
+2064/0	Shown when the cursor is on a unit.
+2100/0	The defender can open and close it. A closed gate cannot be passed. It is destroyed when its defense is down to 0. The palace and units inside cannot be attacked from a distance from outside.
+2103/0	Palace
+2104/0	Only shown in a siege. When its defense is down to 0, the attacker wins.
+2107/0	Tabs
+2108/0	Switch between the kinds of medium maps.
+2112/0	Put the cursor on a city to see its name.
+2116/0	Check it to show the cities on the medium map.
+2120/0	Check it to show the roads on the medium map.
+2123/0	Sea Routes
+2124/0	Check it to show the sea routes on the medium map.
+2127/0	Region
+2128/0	Put the cursor on the medium map to see the name of the region.
+2132/0	Closes the medium map.
+2140/0	Shown when the cursor is on a unit on the siege map.
+2143/0	City Wall
+2144/0	Cannot be entered. Only siege towers, catapults and gunners can attack over it from outside.
+2147/0	Buildings and Trees (Except the Palace)
+2148/0	Cannot be entered.
+2151/0	Off
+2152/0	Does not leave the city to a general.
+2155/0	Policy
+2156/0	Choose the policy.
+2159/0	Target City
+2160/0	Choose the city the policy is aimed at.
+2164/0	Confirms the policy.
+2168/0	Cancels and returns to the city window.
+2176/0	List of Consorts
+2177/0	Choose the consorts who take part in the feast.
+2180/0	List of Generals
+2181/0	Choose the generals who take part in the feast.
+2184/0	In / Out
+2185/0	Choose a general or consort from the list and click here to add the person to the guests.
+2189/0	Choose a general or consort among the guests and click here to take the person off.
+2192/0	Consorts Among the Guests
+2193/0	Lists the consorts who will take part in the feast.
+2196/0	Generals Among the Guests
+2197/0	Lists the generals who will take part in the feast.
+2200/0	Number of guests and cost of the feast
+2205/0	Confirms the guests and holds the feast.
+2209/0	Cancels the feast and returns to the city window.
+2217/0	Shows detailed information about the general.
+2220/0	Change
+2221/0	Choose the general and the princess to be married.
+2225/0	Holds the marriage.
+2229/0	Cancels the marriage and returns to the city window.
+2241/0	Banishes the general.
+2245/0	Cancels and returns to the city window.
+2249/0	Shows the detailed data of the general.
+2257/0	Enter the numbers. The bars for the amount sold and the gold of the city move together.
+2265/0	Sells the food.
+2269/0	Cancels the sale and returns to the city window.
+2277/0	Drag to enter the numbers. The bars for the food bought and the gold of the city move together.
+2285/0	Buys the food.
+2289/0	Cancels the purchase and returns to the city window.
+2300/0	Maximum
+2301/0	Click to enter the highest numbers of men and food.
+2305/0	Creates the army unit.
+2309/0	Cancels the army unit and returns to the city window.
+2312/0	Type
+2313/0	Choose the troop type of the unit. The cost depends on the type.
+2316/0	Set All Types
+2317/0	Sets the troop type of all units at once.
+2320/0	Number Bar (Men)
+2321/0	Drag the bar to enter the number of men in the unit.
+2324/0	Number Buttons (Men)
+2325/0	Enter the number of men in the unit.
+2328/0	Cost
+2329/0	The cost of the unit. It depends on the troop type and the number of men.
+2332/0	Number Bar (Food)
+2333/0	Drag the bar to enter the amount of food for the unit.
+2336/0	Number Buttons (Food)
+2337/0	Enter the amount of food for the unit.
+2340/0	How many turns the food lasts
+2344/0	What is left in the city after the army is set up
+2352/0	Name of the unit's general
+2356/0	City Name
+2361/0	Enter what the unit takes along. The bars of the unit and the city move together.
+2365/0	Creates the unit.
+2369/0	Cancels the unit and returns to the city window.
+2377/0	Enter what the unit takes along.
+2445/0	Choose the specialties to trade.
+2501/0	Confirms the new face.
+2505/0	Cancels and returns to the general information.
+2508/0	List of Faces
+2509/0	Click the face you want.
+2512/0	Previous
+2513/0	Shows the page of faces before this one.
+2516/0	Next
+2517/0	Shows the next page of faces.
+2520/0	Nation
+2521/0	Type the name of the nation.
+2524/0	Capital
+2525/0	Type the name of the capital.
+2528/0	Name
+2529/0	Type the name of the ruler.
+2532/0	Type
+2533/0	Choose the type of the nation: Standard, Culture, Economy or Beginner.
+2536/0	New Face
+2537/0	Changes the picture of the face.
+2540/0	Reset Bonus
+2541/0	Takes back the bonus points you have given out.
+2544/0	Auto Stats
+2545/0	Sets the abilities and bonus points automatically.
+2548/0	Age
+2549/0	Drag the bar to change the age.
+2553/0	Click to change the age.
+2557/0	Click to raise the ability.
+2561/0	Click to lower the ability.
+2565/0	Click to raise it by one. After 3 large stars (S) comes 1 small star (E) again.
+2568/0	Skills
+2569/0	Every click switches the skill on or off. Blue = has it, black = does not.
+2572/0	Prince
+2573/0	Check it to make the general a son of the ruler.
+2576/0	Delete
+2577/0	Deletes the general.
+2581/0	Confirms the new ruler and returns to {Choose Players}.
+2585/0	Cancels the new ruler and returns to {Choose Players}.
+2593/0	Type the name of the general.
+2597/0	Click to lower it by one.
+2600/0	Change Stats
+2601/0	Changes the abilities of the general.
+2605/0	The strongest troop type the nation can have.
+2608/0	Face of the ruler
+2612/0	Points of power
+2613/0	Gold and food income and costs, the number of cities and generals and more count for it.
+2624/0	World History
+2625/0	Shows wars, changes of culture, changes of rulers and more all over the world.
+2628/0	Our History
+2629/0	Shows all records about your nation.
+2632/0	War History
+2633/0	Shows the records of your nation's wars.
+2636/0	Culture History
+2637/0	Shows the records of how your nation's culture changed.
+2640/0	Ruler History
+2641/0	Shows the records of all rulers of your nation. Appears from the second ruler on.
+2645/0	Shows the chronicle of the kind chosen with the buttons.
+2648/0	Text Output
+2649/0	Saves the chronicle as a text file.
+2653/0	Closes the chronicle.
+2660/0	Section
+2661/0	Switches between the sections of the rating.
+2664/0	Topic
+2665/0	Switches between the topics of the rating.
+2669/0	Closes the rating.
+2677/0	Shows how you have played as a graph.
+2681/0	Shows how you have played in points.
+2685/0	Introduces the chosen scenario.
+2688/0	Choose Scenario
+2689/0	Click a scenario to choose it.
+2693/0	Confirms the scenario to play.
+t2696/0	What the Power-Up Kit Adds
+2697/0	Power-Up Kit
+2699/0	The Power-Up Kit adds the following to Genghis Khan IV.
+2700/0	Create New Ruler
+2701/0	You can create a ruler of your own and play.
+2703/0	Rates how you play topic by topic in points and shows it as a graph.
+2705/0	Records what happens in your game and shows it as a chronicle.
+2707/0	Shows the five nations with the greatest power.
+2708/0	New Scenarios
+2709/0	There are two new scenarios.
+2711/0	You can change the faces of rulers, generals and consorts.
+2712/0	New Commands
+2713/0	{Raze}, {Cede} and {Build Wall} are the new commands.
+2714/0	Titles of rulers
+2715/0	Depending on how you play, a ruler may receive a special title such as "Augustus" or "The Lionheart". You can see it under "Power-Up" in the nation information ("Nations" of "Lists").
+2716/0	Education of princes
+2717/0	When a boy is born, you name him and can then choose a teacher from among the ruler and the generals of the clan. The abilities of the teacher affect the abilities of the grown child.
+2718/0	New troop type
+2719/0	{New Scenario 2} has a special event that brings the Garter Knights to England as a new {troop type}.
+2720/0	More historical events
+2721/0	Many historical events have been added, such as the deeds of Timur and the rise of the Yongle Emperor.
+2726/0	How to Create a New Ruler
+2727/0	(1) Choose the city
+2728/0	{Choose Players} lists the new rulers. Choose one, and you are asked whether you want to create a new ruler. Choose "Yes" to see the main map.
+2728/1	Choose [OK] when you are offered advice about the city to learn what to look for in a place.
+2728/2	Click the strategy map to choose the place of your city.
+2729/0	(2) Create the ruler and generals
+2730/0	The Create New Ruler window opens. Use its buttons to set up the ruler and generals.
+2731/0	(3) Start the game
+2732/0	The new ruler is entered in the list of rulers.
+2732/1	To create another one, choose another new ruler from the list and repeat steps (1) and (2).
+2732/2	You can create up to three new rulers.
+2732/3	Choose [Start] to start the game.
+t2733/0	How the Play Rating Works
+2736/1	Every New Year you see the results of the past year.
+2736/2	All ratings so far are kept.
+2736/3	Choose "Play Rating" from "Lists" in the menu bar, or * on the command toolbar.
+2737/0	What Is Rated
+2738/0	Combat
+2739/0	[Battle]  Rates how skillfully you fight.
+2739/1	The abilities of the generals, the strength of the armies, the number of turns until the victory and more count.
+2739/2	[Total]  Rates how much you fight. The total number of battles counts.
+2741/0	[Talent]  Rates the number of your generals and their abilities.
+2741/1	[Recruit]  Rates how often you recruit and the abilities of the recruited generals.
+2743/0	[Upkeep]  Rates the facilities of level 2 or more and the cities you rule.
+2743/1	[Build]  Rates the facilities you built and the cities you founded.
+2745/0	[Culture]  Rates how far your culture has developed.
+2745/1	The culture levels of your cities and more count.
+2745/2	[Items]  Rates the number of cultural items you own and discovered.
+2746/0	Relations
+2747/0	[Trade]  Rates how far your trade has developed.
+2747/1	The results of your caravans and more count.
+2747/2	[Diplomacy]  Rates the results of your diplomacy.
+2747/3	Alliances with other nations and more count.
+2748/0	Kin
+2749/0	[Growth]  Rates how the clan of the ruler flourishes.
+2749/1	[Consorts]  Rates how close the ruler is to the consorts.
+2753/1	Choose "Chronicle" from "Lists" in the menu bar, or * on the command toolbar.
+2757/1	Choose "Power Top 5" from "Lists" in the menu bar.
+2757/2	The Power Top 5 is updated every New Year.
+2762/0	New Scenario 1: Howl of the Wolves (1229)
+2763/0	Genghis Khan has died, and his power has passed to Ogedei, the second Khan. Tolui, Batu and other fierce generals with the blood of the blue wolf in their veins ride to all corners of the earth. It is the time when the Mongol Empire reaches its height and rules more land than ever, from the Far East to Eastern Europe. At the peak of their strength, the wolves are about to set out for new conquests.
+2764/0	New Scenario 2: Wolf from the West (1370)
+2765/0	While the Yuan, once masters of China, are on the road to ruin, Timur, who calls himself a descendant of Genghis Khan, has taken up arms in Central Asia and built a great empire. In England, Edward the Black Prince wins victory after victory over France in the Hundred Years' War; in Japan, Ashikaga Yoshimitsu opens the new age of Muromachi. The wolves of Mongolia have grown weak, but the world is still in turmoil.
+2770/0	Changing the Face of a Ruler or General
+2771/0	Changes the picture of a ruler or general.
+2771/1	(1) Choose the ruler or general from the list of generals, or choose [General] in the unit command window, to open the general information. Choose [New Face] under [General].
+2771/2	{Creating a new ruler}: choose [New Face] in the Create New Ruler window.
+2771/3	(2) The faces you can choose from appear in a list.
+2771/4	Choose the new face.
+2771/5	For rulers you can choose from the faces of all cultural spheres, for generals only from those of their own.
+2772/1	(3) You are asked whether you want to change the face. Choose [OK] to change it, or [Cancel] to return to the general information without a change.
+2773/0	Changing the Face of a Consort
+2774/0	Changes the picture of a consort.
+2774/1	(1) Choose the consort from the list of consorts to open the consort information.
+2774/2	(2) Choose [New Face] there.
+2774/3	(3) The faces you can choose from appear in a list. Go on as with the face of a general.
+t2775/0	The Raze Command
+2778/0	The command "Raze" has been added to the city commands.
+2778/1	Gives up a city.
+2778/2	The place where the city was becomes a road or empty land.
+2778/3	All goods and soldiers in the city are lost.
+2778/4	The facilities built around the city remain.
+2778/5	Cannot be used when you have only one city.
+t2779/0	The Cede Command
+2782/0	The command "Cede" has been added to the city commands.
+2782/1	Cedes the throne to a prince.
+2782/2	The former ruler becomes a general of the clan.
+2782/3	The loyalty of your generals may fall.
+t2783/0	The Build Wall Command
+2786/0	The command "Build Wall" has been added to the commands of labor units.
+2786/1	Builds a wall.
+2786/2	Army units cannot pass a wall (except where a road runs through it).
+2786/3	Walls are good for the defense of a city if you build them around it.
+2786/4	Only for labor units from a city with a Building level of 20 or more. Cannot be built on the sea, bays, specialty sites, mountains and lakes.
+2786/5	(See {Build Wall Window})
+k3/0	CD-ROM drive
+k9/0	Add/Remove Programs
+k10/0	Uninstalling
+k11/0	Locusts
+k13/0	Online help
+k16/0	Cancel
+k17/0	Cancel
+k18/0	Click
+k20/0	Game over
+k21/0	Starting the game
+k22/0	Removing the game
+k24/0	Beginning the game
+k25/0	Game start screen
+k26/0	Exiting the game
+k27/0	Commands
+k28/0	Commands
+k32/0	Squares
+k34/0	Start menu
+k38/0	Double-click
+k43/0	Display driver
+k49/0	Drivers
+k50/0	Drag
+k51/0	Drag
+k52/0	Trouble
+k54/0	Drop
+k55/0	Drop
+k56/0	Rats
+k62/0	Life of a general
+k65/0	Help pages
+k66/0	Mouse
+k67/0	Mouse
+k73/0	Menus
+k85/0	Creating units
+k90/0	Address
+k93/0	Order (Auto)
+k94/0	Goal (Auto)
+k95/0	Foreigner
+k96/0	Foreigners (rank)
+k101/0	City of Medicine
+k104/0	Lists of data
+k107/0	Affected culture
+k108/0	Plague
+k110/0	Reinforcements
+k112/0	Open sea
+k113/0	Throne
+k115/0	Clan
+k116/0	Sound devices
+k117/0	Rulers of your own
+k118/0	On fire
+k127/0	Resolution
+k131/0	Diplomacy
+k133/0	Building roads
+k135/0	Confuse
+k137/0	City of Learning
+k138/0	Cold wave
+k140/0	Drought
+k144/0	Base value
+k146/0	Mobile (skill)
+k148/0	Size
+k149/0	Starting
+k151/0	Cavalry
+k155/0	Archers
+k158/0	Refusing
+k160/0	Poor harvest
+k161/0	Education
+k163/0	Coast
+k164/0	Gold
+k166/0	Free space
+k167/0	Merit
+k168/0	Howl of the Wolves
+k169/0	Military City
+k171/0	Repeat check box
+k174/0	City of Arts
+k175/0	Years wed
+k176/0	Build (skill)
+k179/0	City of Builders
+k181/0	Location
+k182/0	Lakes
+k186/0	Affection
+k187/0	City of Crafts
+k188/0	Craft workshop
+k190/0	Number of attacks
+k194/0	Port
+k204/0	Power Top 5
+k205/0	Granary City
+k208/0	Desert
+k209/0	Sandstorm
+k210/0	Going on with a game
+k214/0	Mountains
+k215/0	Forest
+k217/0	Moves left
+k218/0	Attacks left
+k220/0	Morale
+k221/0	Beginning
+k223/0	Support
+k224/0	Choose Support
+k226/0	Costs
+k230/0	Level of facilities
+k233/0	Chronicle of a game
+k234/0	Marsh
+k239/0	Steps
+k242/0	Demand
+k244/0	Income
+k250/0	Birth
+k252/0	Origin
+k253/0	Cultural sphere
+k254/0	Flight of generals
+k256/0	First settings
+k257/0	Nation of a unit
+k258/0	City of a unit
+k259/0	Victory
+k260/0	Victory conditions
+k261/0	Trade (skill)
+k265/0	Education by a general
+k266/0	New generals
+k267/0	General information
+k269/0	General's Combat
+k270/0	General's Wits
+k272/0	Accepting
+k274/0	Gain
+k275/0	Raised culture
+k276/0	Siege (skill)
+k278/0	Place
+k281/0	State
+k283/0	Food
+k284/0	Food
+k292/0	Kin
+k294/0	City of Water
+k295/0	Navy
+k296/0	Numbers
+k301/0	Politics
+k304/0	Sawmill
+k305/0	Wolf from the West
+k307/0	Settings of a new ruler
+k325/0	Presents
+k327/0	Provinces
+k331/0	Vigor bar
+k335/0	Typhoon
+k336/0	University
+k339/0	Wits
+k340/0	Terrain
+k342/0	Earthquake
+k344/0	Stopping
+k353/0	Additions
+k357/0	Farm
+k358/0	Appearance of generals
+k360/0	Cities with titles
+k373/0	Countryman
+k374/0	Countrymen (rank)
+k375/0	Alliance
+k382/0	Entering
+k384/0	Farm (skill)
+k387/0	Defeat
+k388/0	Conditions of defeat
+k394/0	Art studio
+k395/0	Clinic
+k398/0	Husband
+k399/0	Father
+k400/0	Wounded
+k401/0	City of Arms
+k402/0	Armory
+k410/0	Unit No.
+k419/0	Men
+k423/0	Soldiers
+k424/0	Number of soldiers
+k427/0	Plains
+k428/0	Held
+k429/0	Prisoners
+k431/0	Infantry
+k434/0	Wandering generals who offer to serve
+k435/0	Wandering generals who raise an army
+k437/0	Good harvest
+k438/0	Rampage
+k439/0	Defense
+k443/0	Ranch
+k444/0	City of Herds
+k445/0	Main army
+k448/0	Jungle
+k449/0	Sons-in-law
+k452/0	Orders
+k459/0	Questions
+k462/0	Friendship
+k466/0	Historical events
+k468/0	Drill field
+k469/0	Volley
+k471/0	Bay
+c3/0	Getting Started
+c4/0	How to Use the Manual and Help
+c8/0	Before You Play
+c24/0	How to Operate the Game
+c30/0	How to Play
+c31/0	About the Game
+c39/0	Strategy
+c57/0	War
+c70/0	File Commands
+c76/0	End Turn Command
+c78/0	Go To Commands
+c83/0	Map View Commands
+c94/0	Lists Commands
+c107/0	Vassals Commands
+c111/0	Move Map Command
+c113/0	Wait Command
+c115/0	Auto Command
+c117/0	Info Commands
+c121/0	Toolbar Command
+c123/0	Settings Commands
+c133/0	Help Commands
+c168/0	Army Unit Commands
+c172/0	Transport Unit Commands
+c175/0	Spy Unit Commands
+c184/0	Envoy Unit Commands
+c192/0	Labor Unit Commands
+c198/0	Caravan Unit Commands
+c202/0	Settler Unit Commands
+c229/0	About Data

@@ -1,0 +1,1791 @@
+@2000
+{026b0206} now has the finest {0210} culture in the world.
+
+@2001
+{026b0206} is now called the "City of Granaries", a city where people live without fear of food shortages.
+
+@2002
+{026b0206} is now called the "City of Herdsmen", a city where people live without fear of food shortages.
+
+@2003
+{026b0206} is now called the "City of Arms," able to raise the mightiest army in the world.
+
+@2004
+{026b0206} is now called the "City of Soldiers," gathering generals renowned for their valor.
+
+@2005
+{026b0206} is now called the "City of Water", a city that can send its ships out to the open sea with confidence.
+
+@2006
+{026b0206} is now called the "City of Builders," where people live without fear of disaster.
+
+@2007
+{026b0206} is now called the "City of Learning," drawing talented people from far and wide.
+
+@2008
+{026b0206} is now called the "City of Art," where people live free from money worries.
+
+@2009
+{026b0206} is now called the "City of Medicine," where people live without fear of illness.
+
+@2010
+{026b0206} is now called the "City of Crafts", a city that gains great wealth through trade.
+
+@2011
+{021e0202}, {021e0201} has come of age.
+
+@2012
+I will work hard to live up to your expectations, Father.
+
+@2012.1
+I will train hard to become a fine general soon.
+
+@2012.2
+I want to join a battle soon!
+
+@2012.3
+At last, the time has come when I can be of use to you, Father.
+
+@2012.4
+I will work hard so as not to fall behind you, Father.
+
+@2012.5
+I have long awaited this day.
+
+@2013
+{021e0201}, {0210} has come of age.
+
+@2014
+I am ready to marry whenever the time comes.
+
+@2014.1
+I long to be married soon.
+
+@2014.2
+I would like to stay by your side forever, Father.
+
+@2014.3
+Father, look! See how much I have grown!
+
+@2015
+{021e0203}, {021e0201}, child of {021e0202}, has come of age and joined our retainers.
+
+@2016
+{021e0202}, {021e0201} has newly joined your service in {026b0206}.
+
+@2017
+{C4}, I am honored to meet you. From now on, please count me, too, as one of {02850202}.
+
+@2017.1
+I am {021e0201}. I intend to serve {02850202} until my life ends.
+
+@2017.2
+My name is {021e0201}. I wish to serve {021e0202}, the Blue Wolf.
+
+@2017.3
+I am {021e0201} of {02860201}. I will surely be of use to you.
+
+@2017.4
+My name is {021e0201}. I have come because I wish to be of use to {02850202}.
+
+@2017.5
+I am {021e0201} of {02860201}. I swear lifelong loyalty to {021e0202}.
+
+@2017.6
+I am {021e0201}, and I come from {028c0201}. I will surely be of use to you, {C6}.
+
+@2018
+{C6}, this is my son, {021e0203}. When he comes of age, please take him as your retainer.
+
+@2019
+A sandstorm has struck {0210}. Great damage is expected in the regions along its path.
+
+@2020
+A typhoon has struck the {0210} area. Great damage is expected in the regions along its path.
+
+@2021
+A drought has struck {0210}.
+
+@2022
+In {0210}, the fields have dried up and many are dying of hunger.
+
+@2023
+The drought in {0210} has damaged our own territory as well.
+
+@2024
+What?! A drought in our territory? Report the damage to me at once!
+
+@2025
+{026b0206} was not harmed at all by the drought in {0210}.
+
+@2026
+Truly the City of Farmers, {026b0206}! Not a single person has starved to death.
+
+@2027
+Truly the City of Herdsmen, {026b0206}! Not a single person has starved to death.
+
+@2028
+A swarm of rats has appeared in {0210}. Great damage is expected in the regions along its path.
+
+@2029
+A swarm of locusts has appeared in {0210}. Great damage is expected in the regions along its path.
+
+@2030
+A cold wave has arrived in {0210}.
+
+@2031
+In {0210}, the fields are frozen and many are freezing to death.
+
+@2032
+The cold wave in {0210} has damaged our own territory as well.
+
+@2033
+What?! A cold wave in our territory?! Report the damage at once!
+
+@2034
+{026b0206} suffered no damage at all.
+
+@2035
+Truly the City of Builders, {026b0206}! Not a single person has frozen to death.
+
+@2036
+Truly the City of Farmers, {026b0206}! Even a cold wave does not affect the harvest.
+
+@2037
+Truly the City of Herdsmen, {026b0206}! Even a cold wave does not affect the harvest.
+
+@2038
+This year brings rich harvests all over the world, better than in most years.
+
+@2039
+This year, harvests are poor in many places.
+
+@2040
+The cities of {021e0201} are bustling with a good harvest.
+
+@2041
+In the cities of {021e0201}, the poor harvest has the people in uproar.
+
+@2042
+{021e0201} of {02860201} seems to be teaching your son {021e0202} what government is.
+
+@2043
+{021e0202}, never forget that our country stands on the support of its many people and retainers.
+
+@2043.1
+The proud do not last long, as they say. Remember that conceit is the root of all evil.
+
+@2043.2
+Rome was not built in a day, as the saying goes. There is no royal road to conquest.
+
+@2043.3
+A ruler must be a good friend to his people.
+
+@2043.4
+War is the last resort. Before it, one must use diplomacy and strategy to the full.
+
+@2043.5
+Never forget that our country stands on the support of its many people and retainers.
+
+@2043.6
+{021e0202}, you are of royal blood by birth. Be ready to live up to it, and study hard.
+
+@2043.7
+You may bend people's hearts by force, but you will not win true loyalty. People follow a ruler of virtue.
+
+@2044
+Governing is dull. War is the greatest pleasure of all, after all.
+
+@2044.1
+Er... They say governing is like a festival, and a festival has always meant singing merrily and...
+
+@2044.2
+Governing is dull. War is surely the greatest pleasure of all.
+
+@2045
+A ruler leaves trifles like government to his retainers and simply sits firm. That is enough.
+
+@2045.1
+You must not spoil the people... Spoil them and they only grow insolent, and you gain nothing.
+
+@2045.2
+A ruler should leave trifles like government to his retainers and simply sit firm.
+
+@2045.3
+To win supremacy by virtue is an illusion. To strike fear into people's hearts by force is the shortest way.
+
+@2045.4
+There is no place for mercy in government. Remember that in this age of war you can trust no one but yourself.
+
+@2046
+I knew it, {C4}. I, {021e0201}, thought so, too.
+
+@2046.1
+I knew it. I thought so, too.
+
+@2046.2
+That is true. There is much to learn from what you say, {C4}.
+
+@2046.3
+Hmm, I see.
+
+@2046.4
+That is so true. What {021e0202} says is very instructive.
+
+@2046.5
+It is hard for me now, but I am sure I will understand when I grow up.
+
+@2046.6
+{021e0202} is right. I will remember those words.
+
+@2047
+Take this {C1} as your example, and study harder still.
+
+@2047.1
+Study harder, much harder.
+
+@2047.2
+If you do not study harder, you will not become a fine general.
+
+@2047.3
+I hope I was of at least some use.
+
+@2048
+I wonder whether he really understands...
+
+@2048.1
+Oh dear, he believed every word I said...
+
+@2048.2
+If you do not forget the words of this {C1}, you will become a fine general.
+
+@2048.3
+With such quick learning, {021e0202} will make a fine ruler.
+
+@2048.4
+If you do not forget my words, you will become a fine general.
+
+@2048.5
+Government is difficult, but {021e0202} will surely understand.
+
+@2048.6
+Such understanding at so young an age... Remarkable. I am deeply impressed.
+
+@2049
+Taught by {021e0201}, {021e0202} has honed his political ability.
+
+@2049.1
+{021e0201}'s teaching was of no use to {021e0202}.
+
+@2050
+{021e0202}, I know that {021e0203} usually instructs you, but today I will teach you myself what government is.
+
+@2050.1
+{021e0202}, I know that {021e0203} usually instructs you, but today I will teach you what government is.
+
+@2051
+It seems {021e0201} of {02860201} is giving his son {021e0202} martial training.
+
+@2052
+Come now, do not hold back. Come at your brother!
+
+@2052.1
+Come now, do not hold back.
+
+@2052.2
+You must never neglect your daily training. You are a warrior's child, and weakness is not allowed!
+
+@2052.3
+A knight fights fair and square. Come now, attack me.
+
+@2052.4
+Come now, do not hold back.
+
+@2052.5
+Even a ruler must be able to protect himself... Now, {021e0202}, come at me!
+
+@2052.6
+Yes, hold the sword like that. Good, now thrust just so.
+
+@2052.7
+Yes, a good stance. Now, {021e0202}, take courage and come at me.
+
+@2053
+Then here I come, {C4}! Hyaah!!
+
+@2053.1
+Then I come, {021e0202}! Hyaah!
+
+@2053.2
+{021e0202}, is this the right stance? I see. Then here I go! Hyah!
+
+@2053.3
+H-here I come, {021e0202}! Do not dodge! Yaaah!
+
+@2054
+No, no! Your hips are not in it. You cannot defeat an enemy like that.
+
+@2054.1
+No, no, put your hips into it! You cannot defeat an enemy like that.
+
+@2054.2
+Ha ha ha, spirit alone will not beat an enemy! Watch the enemy's movements more closely!
+
+@2054.3
+You still need more training. I will not hold back! There, an opening! Hyaah!
+
+@2055
+Ow, ow, ow... I yield! To be beaten by my little brother... how pitiful.
+
+@2055.1
+Ow, ow, ow... I yield! One cannot beat age after all.
+
+@2055.2
+Ow, ow, ow... I yield! A sword one is unused to is best left alone.
+
+@2055.3
+Oh, I am beaten! Ha ha ha, {021e0202}, keep up your training like this.
+
+@2055.4
+Oh, I am beaten! Ha ha ha, {021e0202}, you will surely become a good general.
+
+@2055.5
+With such a timid stance... Ah, there, you fell! Hmm... Does {021e0202} have no talent?
+
+@2055.6
+With such a timid stance... Ah, there, you fell! Hmm... Does the young lord have no talent?
+
+@2055.7
+Ah, good form. With this, no enemy will frighten you.
+
+@2055.8
+Ah, good form. With this, no enemy will frighten you.
+
+@2055.9
+Splendid! As expected of the young lord. Your swordsmanship is first-rate, too.
+
+@2055.10
+Yes, that spirit matters! Scatter your enemies with sheer will.
+
+@2056
+Taught by {021e0201}, {021e0202} has honed combat ability.
+
+@2056.1
+{021e0201}'s teaching was of no use to {021e0202}.
+
+@2057
+{021e0202}, I know that {021e0203} usually instructs you, but today I will train you in arms myself.
+
+@2057.1
+{021e0202}, I know that {021e0203} usually instructs you, but today I will train you in arms.
+
+@2058
+Celts
+
+@2058.1
+Germans
+
+@2058.2
+Arabs
+
+@2058.3
+warriors
+
+@2058.4
+warriors
+
+@2058.5
+Mongols
+
+@2058.6
+men
+
+@2059
+Buddha
+
+@2059.1
+God
+
+@2060
+Buddha
+
+@2060.1
+Heaven
+
+@2060.2
+God
+
+@2061
+The young King of {02850201}, {021e0201}, has fallen ill and died with his ambitions unfulfilled.
+
+@2061.1
+King {021e0201} of {02850201} has lived out his years and passed away.
+
+@2061.2
+King {021e0201} of {02850201} has fallen ill and died despite all care.
+
+@2061.3
+{021e0201}, ruler of {02850201}, has met with an accident and died with his ambitions unfulfilled.
+
+@2061.4
+{021e0201}, ruler of {02850201}, has fallen ill and died with his ambitions unfulfilled.
+
+@2062
+{021e0201} has fallen ill and died young.
+
+@2062.1
+{021e0201} has lived out his years and passed away.
+
+@2062.2
+{021e0201}, Lord of {02860201}, has fallen ill and died.
+
+@2062.3
+{021e0201} has fallen ill and died.
+
+@2063
+Your son {021e0201} has fallen ill and died young.
+
+@2063.1
+Your son {021e0201} has lived out his years and passed away.
+
+@2063.2
+Your son {021e0201}, Lord of {02860201}, has fallen ill and died.
+
+@2063.3
+Your son {021e0201} has fallen ill and died.
+
+@2064
+Alas, {C4}... Would you go and leave this {C1} behind...?
+
+@2064.1
+Alas, {C2060}... Why take {C4} from me?
+
+@2065
+Your consort {0288021a} has died.
+
+@2066
+Alas, {0288021a}... Why did you die and leave me behind?
+
+@2066.1
+Alas, {C2060}... Would you so mercilessly take from me the one I love most?
+
+@2067
+{0288021a}, who had married {021e0201}, has died.
+
+@2068
+Alas, {0288021a}... {021e0202}, my daughter is dead... Will you not mourn her with me?
+
+@2069
+{0288021a}, consort of {021e0201}, has died.
+
+@2070
+Your daughter {0210} has died.
+
+@2071
+Alas, {0210}... If I had known it would come to this, I should have married you off sooner...
+
+@2071.1
+Alas, {C2060}... Would you so heartlessly take my beloved daughter?
+
+@2072
+{021e0201}! Look, look! I am with child! See, the baby is moving in my belly!
+
+@2072.1
+{021e0201}, I seem to be with child. Please, live long, for the sake of the baby in my womb, too.
+
+@2072.2
+{021e0201}, it seems I am with child. Please pray to {C2059} for a safe birth.
+
+@2072.3
+{021e0201}, {0288021a} is with child. {0288021a} wishes to bear a strong son.
+
+@2072.4
+...{021e0201}... A small life seems to be growing inside me now...
+
+@2072.5
+{021e0201}, be glad! I am expecting! The physician said so himself.
+
+@2072.6
+{021e0201}, be glad.\p{C2059} has blessed us with a child.
+
+@2073
+Look, {021e0201}! See! It's a boy! A healthy baby boy has been born!
+
+@2073.1
+My, my, what a lovely boy. You alone are his father... Watch over him for many years to come.
+
+@2073.2
+Ah, {C2059}, thank you. A healthy boy has been born safely. Your prayers were heard, {021e0201}.
+
+@2073.3
+{021e0201}, {0288021a} has safely borne a healthy boy. He will surely become a fine warrior.
+
+@2073.4
+...{021e0201}... {0288021a} has borne a son... I am overjoyed!
+
+@2073.5
+{021e0201}, be glad. A healthy boy has been born. He is the fruit of our love.
+
+@2073.6
+{021e0201}, be glad.\p{C2059} has blessed us with a healthy baby boy.
+
+@2074
+Look, {021e0201}! It's a girl, a baby girl! A lovely girl, just like me!
+
+@2074.1
+Look, what a lovely baby girl has been born.\pPlease stay well for her sake.
+
+@2074.2
+Ah, {C2059}, thank you. A healthy girl has been born safely. Your prayers were heard, {021e0201}.
+
+@2074.3
+{021e0201}, {0288021a} has safely borne a lovely girl. She will surely become a good wife and wise mother.
+
+@2074.4
+...{021e0201}... {0288021a} has borne a girl... Ah, my heart is full of joy!
+
+@2074.5
+{021e0201}, be glad. A lovely baby girl has been born. She is the fruit of our love.
+
+@2074.6
+{021e0201}, be glad.\p{C2059} has blessed us with a lovely baby girl.
+
+@2075
+Please name the child.
+
+@2076
+Soldiers deserted for lack of provisions... Running away because of an empty belly! What a pathetic lot.
+
+@2076.1
+The soldiers deserted... With the provisions gone, I can hardly blame them... But we must do something...
+
+@2077
+Damn! The provisions ran out and all the soldiers fled... I must go back to {02860201} for now...
+
+@2077.1
+With no provisions, all my men have run off... Once I am back in {02860201}, I will beat some spirit into them!
+
+@2077.2
+My hungry soldiers have fled... I should have plundered what I needed to feed them.
+
+@2077.3
+The food ran out and the troops fled. Deserting is against chivalry, but no one can fight hungry.
+
+@2077.4
+The provisions ran out, the soldiers fled, and now I am all alone... How can I face everyone...
+
+@2077.5
+Provisions or no provisions, how dare they leave me behind alone! They will pay for this when I return to {02860201}...
+
+@2078
+{021e0201} has set out as a wanderer.
+
+@2079
+The confusion has finally subsided. If we stayed confused any longer, we would play right into the enemy's hands.
+
+@2079.1
+If the enemy had attacked us like that, we would not have stood a chance. But the men have somehow calmed down.
+
+@2079.2
+The confusion has somehow calmed. We nearly became easy prey for the enemy.
+
+@2080
+In {02860201}, the City of Learning, {021e0201}'s {0210} ability has blossomed and risen to {0215}.
+
+@2081
+In {02860201}, the City of Learning, {021e0201}'s {0210} talent blossomed into the skill "{0210}".
+
+@2082
+In {02860201}, the City of Soldiers, {021e0201}'s combat ability has blossomed and risen to {0215}.
+
+@2083
+In {02860201}, the City of Soldiers, {021e0201}'s combat ability blossomed, gaining the skill "{0210}".
+
+@2084
+In {02860201}, the City of Soldiers, {021e0201}'s aptitude for infantry has blossomed and risen to {0210}.
+
+@2085
+In {02860201}, the City of Water, {021e0201}'s naval aptitude has blossomed and risen to {0210}.
+
+@2086
+In {02860201}, the City of Arms, {021e0201}'s aptitude for archers has blossomed and risen to {0210}.
+
+@2087
+In {02860201}, the City of Herdsmen, {021e0201}'s aptitude for cavalry has blossomed and risen to {0210}.
+
+@2088
+{C173} You let your guard down, {C9}.\pWith {02860201} in my hands, {C4} will be pleased too.
+
+@2088.1
+I can't stand {C9} any longer!\pI'm taking {02860201} and joining {021e0202}!
+
+@2088.2
+I owe {021e0203} for giving me {02860201}, but that debt is paid in full. From now on, our new lord is {021e0202}!
+
+@2088.3
+Guided by the power of eternal Heaven, I offer up {02860201} and swear loyalty to {021e0202}!
+
+@2088.4
+I can no longer leave {02860201} to {C13}, who has no Arab pride. {021e0202} is the one worthy to be my lord!
+
+@2088.5
+People of {02860201}! I am leaving {021e0203}. God has led us to {021e0202}!
+
+@2088.6
+I have waited for this moment! From now on, the lord of us and of {02860201} is {021e0202}!
+
+@2088.7
+The time has come to leave {02850203}! From now on, the lord of {02860201} is {021e0202}!
+
+@2088.8
+The time has come to settle an old grudge! We and {02860201} will join {021e0202}!
+
+@2089
+{C6}, a revolt! {021e0203} of {02860203} has gone over to {021e0204}!
+
+@2089.1
+{C6}! A courier from {02860203}! {021e0203} has rebelled and defected to {02850204}!
+
+@2089.2
+Terrible news! {021e0203} of {02860203} has gone over to {02850204}!
+
+@2090
+What! {C4}... There must be some mistake... I cannot believe it...
+
+@2090.1
+Curse you, {C8}! A mere vassal, forgetting what you owe me and going over to {021e0203}... Be prepared when we meet on the battlefield!
+
+@2090.2
+Curse you, {C8}! You forgot your oath as a retainer and betrayed me! I will feed you to the wolves!
+
+@2090.3
+In the end, he is just a foreigner...\pThen I will crush {021e0202} and teach him the terror of my army.
+
+@2090.4
+Fool... Selling your soul to the devil!\pO God, save the people of {02860202}.
+
+@2090.5
+Fool... Selling your soul to the devil!\pO God, save the people of {02860202}.
+
+@2090.6
+What?! {021e0202} of {02860202} has gone over to {021e0203}?! Grr... Curse you, {021e0202}... You will pay for this...
+
+@2090.7
+Curse you, {C8}! Curse you, {021e0203}! You dare make a fool of me!
+
+@2090.8
+{021e0202}, you fool! Falling right into {021e0203}'s shallow scheme!
+
+@2091
+{C6}, {021e0203} of {02860203} has come over to us!
+
+@2091.1
+{C6}, good news! {021e0203} of {02860203} has rebelled and come over to us from {02850204}!
+
+@2091.2
+{C6}, a letter has come from {021e0203}: "I leave {02850204} and side with {02850202}."
+
+@2092
+What, {C4} joins us with all of {02860202}! {C173} As expected of {C4}!
+
+@2092.1
+Oh, I am grateful for this. To gain {02860202} without shedding blood... Let us give thanks to {C2060}.
+
+@2092.2
+I can picture {021e0203} in a panic.
+
+@2092.3
+Thanks to {021e0202}, {02860202} is ours without the loss of a single soldier!
+
+@2092.4
+Betrayed by {021e0202}... The fate of {02850203} is sealed.
+
+@2093
+{C6}, {021e0203} has rebelled... {02860203} has passed from {02850205} to {02850204}.
+
+@2093.1
+{C6}, according to a courier, {021e0203} of {02860203} has rebelled, and {02860203} now belongs to {02850204}.
+
+@2093.2
+{C6}, in {02860203} of {02850205}... {021e0203} has rebelled, and {02860203} has fallen into the hands of {02850204}.
+
+@2094
+{C173} So {C5} took the bait that {021e0203} laid.
+
+@2094.1
+So {021e0203}'s scheme succeeded completely. That {C8} is not bad at all.
+
+@2094.2
+So {021e0203} gained {02860202} without shedding a drop of blood.
+
+@2095
+{021e0201} of {02860201} has defected from {02850202} to {02850203}.
+
+@2096
+I kept quiet until now, but I never liked you, {C4}. Now I will show you what I can do!
+
+@2096.1
+I kept quiet until now, but I never liked {C4}. Now I will show that fellow what I can do!
+
+@2096.2
+I kept quiet until now, but I never liked {C4}. Now I will show that fellow what I can do!
+
+@2096.3
+I feel guilty betraying {C4}, but my mind is made up. With {02860201} as a foothold, I will win the world!
+
+@2096.4
+I cannot bear to spend what is left of my life as a mere captain. Old as I am, I will show them that {021e0201} still lives!
+
+@2096.5
+I followed him, believing he had promise, but he let me down. To save the people of {02860201}, I will rise up myself!
+
+@2096.6
+My talents were wasted... They were too much for {021e0202} after all. I will help myself to {02860201}.
+
+@2096.7
+I am sick and tired of {021e0202}! {02860201} is mine now! I can just see that {C8} gnashing his teeth! {C173}
+
+@2096.8
+The blood of {C2058} that flows in me cries out!\pNow is the time to rise and proclaim our dominion over the world!\pHere in {02860201}, I declare independence!
+
+@2096.9
+Will a general of a land guarded by gods and Buddha obey another nation forever? I'll found my own country!
+
+@2096.10
+No one can tame the descendants of the proud wolf!\p{02860201} is mine!
+
+@2096.11
+Now is the time to win back our Arab pride. Do not let {021e0202} steal your souls! My only wish is independence!
+
+@2096.12
+{C173} The time has come at last! To let the world know the name of {021e0201}, I declare independence in this land!
+
+@2096.13
+This {021e0201} will stand beneath no one...\pI will live as I please in {02860201}.
+
+@2096.14
+I will take {02860201} as the first step in {021e0201}'s conquest of the world.
+
+@2097
+{C6}! {021e0203} of {02860203} has risen against us! {02860203} has been taken!
+
+@2097.1
+{C6}! A revolt in {02860203}! They hail {021e0203} as their ruler and have broken away from our country!
+
+@2097.2
+{C6}! {021e0203} has rebelled! He has shut himself up in {02860203} and broken away from our country!
+
+@2098
+{C4}, what about this {C1} do you find so displeasing... Do you hate your {C1} that much...
+
+@2098.1
+{021e0202} has betrayed me?! He thought me young and took me lightly! I will repay this humiliation someday!
+
+@2098.2
+What, {021e0202} rebels?! Because he took me for a mere child? {021e0202}, you will not get away with this!
+
+@2098.3
+Curse you, {021e0202}! Raising a blade against this {C1}! I will wipe out your whole clan!
+
+@2098.4
+I see... So {021e0202} has rebelled...
+
+@2098.5
+What?! {021e0202} has rebelled... Was all that loyal service a lie? Curse him!
+
+@2098.6
+Curse you, {021e0202}... So you were waiting for this chance in {02860202}... I will not forget this debt...
+
+@2099
+{C6}! The {021e0203} of {02860203} has rebelled! I hear he has broken away from {02850204}!
+
+@2099.1
+{C6}! A courier reports that {021e0203}, a retainer of {02850204}, has rebelled in {02860203}!
+
+@2099.2
+{C6}, news of a revolt in {02850204}! {021e0203} is said to have declared independence in {02860203}.
+
+@2100
+So the {021e0202} of {02860202} has broken away...
+
+@2100.1
+Betrayed by his own kin... {021e0203} is truly unlucky. Mastery of the world is far beyond him.
+
+@2100.2
+Betrayed by his own kin before even facing a foreign foe... {021e0203} is still green.
+
+@2100.3
+{C173} So that youngster could not handle {021e0202}. And to lose {02860202} as well...
+
+@2100.4
+Oh? {021e0202} of {02860202} has... It must have been a good lesson for a young ruler like {021e0203}.
+
+@2100.5
+The {021e0202} of {02860202} has raised his banner... Giving a fief to such a man shows he cannot rule.
+
+@2100.6
+Oh? The {021e0202} of {02860202} has... {021e0203} must be seething. {C173}...
+
+@2100.7
+So both {02860202} and {021e0202} were too heavy a burden for {021e0203}.
+
+@2100.8
+So {021e0202} has taught {021e0203} how hard it is to stand above others... But {02860202} was a high price to pay.
+
+@2100.9
+That {021e0202} has finally bared the fangs he kept hidden.
+
+@2101
+The {021e0201} of {02860201} has declared independence and become king.
+
+@2102
+Where Mt. Fuji is in view
+
+@2102.1
+Where the Yangtze flows
+
+@2102.2
+Where the steppe wind blows
+
+@2102.3
+Where the harp is heard
+
+@2102.4
+Where holy Mecca is in view
+
+@2102.5
+Where forest and water abound
+
+@2102.6
+Where God's blessing rests
+
+@2103
+Buddha's guidance
+
+@2103.1
+the Mandate of Heaven
+
+@2103.2
+the fate of the Blue Wolf
+
+@2103.3
+God's guidance
+
+@2104
+I hardly dare to face you after all this time, but the same blood flows in us... Please let me join {02850202}!
+
+@2104.1
+Foreign waters do not agree with me. {C2102}, this land is best. Please let me join {02850202}.
+
+@2104.2
+I honor you as Great Khan and swear lifelong loyalty. Please take me into your service.
+
+@2104.3
+I swear before God to be loyal for life. Please take me into {02850202}!
+
+@2104.4
+I swear before God to be loyal for life. Please take me into {02850202}!
+
+@2104.5
+I can no longer bear the sloppiness of {02850203}. Let me serve Lord {021e0202}.
+
+@2104.6
+I have left {02850203}. Please let me join {02850202}, even in the humblest seat.
+
+@2104.7
+I heard of your fame, {021e0202}, and left {02850203}. Please let me become your retainer.
+
+@2105
+{C4}, how good that you are back... Come, no need to be shy. Make yourself at home.
+
+@2105.1
+Oh, so you are {021e0202}? Do your best for {02850201}.
+
+@2105.2
+Welcome. You will feel for yourself how {02850201} differs from {02850203}.
+
+@2105.3
+Welcome. By {C2103}, you are from today a general of {02850201}.
+
+@2105.4
+I always wished for a retainer like you, {C5}. Please help me.
+
+@2105.5
+I have long heard of you. Welcome to {02850201}. I expect great things.
+
+@2106
+{C6}, word has come from a secret messenger. It seems {021e0203} has fled our country and gone over to {02850204}.
+
+@2106.1
+{C6}, it seems someone has gone over from our country to {02850204}. It appears to be {021e0203}...
+
+@2106.2
+{C6}, it seems someone has gone over from our country to {02850204}. Rumor says it is {021e0203}...
+
+@2107
+{C4}, do you say that {021e0203} is better than me...?
+
+@2107.1
+{021e0202} has gone to {021e0203}... Curse them, both {021e0203} and {021e0202} make a fool of me...
+
+@2107.2
+{021e0202} has betrayed me?! And for {021e0203}, of all people! No one mocks me like this. I will not forget it!
+
+@2108
+{021e0201} has betrayed {02850202} and defected to {02850203}.
+
+@2109
+{C4} does not seem to need this {C1}... Then I have only to leave...
+
+@2109.1
+I will take no more orders from you, {C8}! From now on I do as I please.
+
+@2109.2
+Serving others is not in my nature. Wandering free, as I please, suits me better.
+
+@2109.3
+{021e0202} is not for me... I will wander until the day I meet my true lord.
+
+@2110
+What, a note from {C4}...? {C4}, do you mean to abandon this {C1} and leave our country...?
+
+@2110.1
+What, {021e0202} has left the country?! Has he forgotten what he owes me? Hmm, a foreigner after all...
+
+@2110.2
+What, {021e0202} has left the country... What a fool, to turn his back on {021e0201}.
+
+@2110.3
+So {021e0202} is gone, throwing away the rank and honor he won in our country... How foolish...
+
+@2110.4
+What?! {021e0202} has run off?\pHe thinks wandering is better than being a general of {02850201}?
+
+@2111
+{021e0201} has left {02850202} and become a wanderer.
+
+@2112
+{C6}! {021e0203}, away on campaign, has gone over to {02850204}!
+
+@2112.1
+{C6}, {021e0203}, away on campaign, has rebelled and gone over to {02850204}!
+
+@2112.2
+{C4}! {021e0203} has rebelled and gone over to {02850204}, together with all his troops!
+
+@2113
+{C4} has defected?! What a disgrace to {02850201}, going over to the likes of {02850203}!
+
+@2113.1
+Curse you, {C8}... A mere vassal, stealing my troops and going over to {021e0203}! You ungrateful wretch!
+
+@2113.2
+Damn you, {C8}... I will not forgive this betrayal! I will tear you limb from limb!
+
+@2113.3
+He stole the soldiers God gave me and defected to {021e0203}... Heaven's wrath will surely fall on him!
+
+@2113.4
+What, {021e0202} defected to {02850203} with his troops?! ...Is this {021e0203}'s scheme?
+
+@2113.5
+{021e0202} has gone over to {02850203}... Curse that {C8}! I was a fool to trust him with troops...
+
+@2113.6
+{021e0202} has gone over to {021e0203}, together with his troops?! Curse you, {C8}!
+
+@2114
+{C6}, {021e0203} of {02850204} has rebelled! He has joined our side with all his troops!
+
+@2114.1
+Good news, {C6}! The army led by {021e0203} of {02850204} has come over to our side!
+
+@2114.2
+{C6}, part of the army of {02850204} seems to have joined our side. I believe it is the force led by {021e0203}.
+
+@2115
+I, {021e0201}, have my reasons. I side with {02850202}!
+
+@2115.1
+{021e0202} is the Blue Wolf reborn! I believe him worthy of lifelong service, and I join him with all my men!
+
+@2115.2
+I owe no more loyalty to {C13}, who has no Arab pride. The master I should truly serve is Lord {021e0202}!
+
+@2115.3
+I am going to {02850202}! Wise soldiers, trust me and follow!
+
+@2115.4
+This many troops will make a fine gift for {021e0202}! Men! {021e0201} is now a general of {02850202}!
+
+@2115.5
+The time has come to give {021e0203} a surprise! From now on, the lord of {021e0201} is {021e0202}!
+
+@2116
+A wise choice. Now, use those troops and show me what you can do.
+
+@2116.1
+Oh, {021e0202} brings his troops over to our country... I have heard how he fights. What welcome reinforcements!
+
+@2116.2
+{C176} The army of {021e0202} comes over to us... I can just picture {021e0203}'s panic. {C173}
+
+@2116.3
+Defecting with his troops... That {021e0202} is more cunning than he looks.
+
+@2116.4
+{021e0202} has come over to us! And with an army! Well done, {021e0202}!
+
+@2117
+The {021e0201} of {02850202} has defected to {02850203}.
+
+@2118
+a samurai of Japan
+
+@2118.1
+a hero of the East
+
+@2118.2
+a Mongol warrior
+
+@2118.3
+an Indian warrior
+
+@2118.4
+an Arab warrior
+
+@2118.5
+a veteran warrior
+
+@2119
+{C4}, it has been a long time. It is {021e0201}. Will you make use of your {C1}?
+
+@2119.1
+...I am called {021e0201}... ...Please make use of me...
+
+@2119.2
+I am {021e0201}, {C2118} and proud of it. I offer my strength to {021e0202}!
+
+@2119.3
+My name is {021e0201}. {02850202} is the country I should serve. Please let me stand by your side.
+
+@2119.4
+{021e0202}, you who have gained the power of eternal Heaven are the true heir of the Blue Wolf! Please make use of {021e0201}.
+
+@2119.5
+My name is {021e0201}. If I may serve you, {021e0202}, I will swear lifelong loyalty and spare no effort!
+
+@2119.6
+My name is {021e0201}. I heard of {02850202} and have come from afar.
+
+@2119.7
+I believe only {02850202} can make use of the strength of {021e0201}. I have come to ask to serve you.
+
+@2119.8
+Please make use of {021e0201}. I will surely be of service to you, {021e0202}.
+
+@2119.9
+My name is {021e0201}. I have come because I dearly wish to serve you, {021e0202}.
+
+@2120
+Lord {021e0201}, will you hire this man?
+
+@2121
+{021e0202}, our country no longer needs people like you. Please leave at once.
+
+@2121.1
+It is shameless for a man like you to wish to serve my realm. Be gone at once.
+
+@2122
+I humble myself and you get arrogant!
+
+@2122.1
+What a cold thing to say...
+
+@2122.2
+What?! How rude!
+
+@2122.3
+Tch, this is pointless...
+
+@2122.4
+It cannot be helped...
+
+@2123
+I see... So I am not needed...
+
+@2123.1
+I see... In that case there is no use staying here. I will go home at once.
+
+@2123.2
+{C2122} You will regret not taking me in someday.
+
+@2124
+{C4}, how good that you are back. Those of the same blood need no words. Work for {02850201}!
+
+@2124.1
+Do you know the words "to stake one's life on one place"? It is one of our country's virtues. I expect you to give your all.
+
+@2124.2
+{021e0202}, was it? Show what you can do in my country... May God's grace be with you.
+
+@2124.3
+I could not wish for more. {021e0202}, you said? I expect great things of you.
+
+@2124.4
+{021e0202}, from today you are a general of {02850201}. Serve me well.
+
+@2124.5
+My wish is to conquer the world. With someone like you, I feel stronger. Let us ride the battlefields together!
+
+@2125
+{C176} As expected of {C4}. Though we were parted for a time, we are still {C183}, of the same blood.
+
+@2125.1
+Thank you... very much...
+
+@2125.2
+Your words honor me. I, {021e0201}, will do my very best for you, {C6}.
+
+@2125.3
+As a general of {02850202}, I, {021e0201}, will surely be of use to you, {C4}.
+
+@2125.4
+As expected of {C4}. A man of great caliber, just as I, {021e0201}, had heard.
+
+@2126
+I hear someone saw {C9} in the city. Shall I try to persuade him to join me?
+
+@2126.1
+There seems to be a promising person named {021e0203} near here. Shall I invite him to become a retainer?
+
+@2126.2
+{C6}, I hear someone saw {021e0203} of your clan in the city. Shall I go and persuade him to become your retainer?
+
+@2126.3
+{021e0203} of our clan seems to be wandering the land. Shall we invite him to become a retainer?
+
+@2126.4
+There seems to be a promising person named {021e0203} near here. Shall we invite him to become a retainer?
+
+@2126.5
+{C6}, I would like to persuade someone named {021e0203} to become a general of our country.
+
+@2126.6
+I have found someone named {021e0203}. I would like to win him for our country before another takes him.
+
+@2127
+I have no use for such a man in my clan. Leave him be.
+
+@2127.1
+{021e0203}... I have never heard of him. {02850201} has no need of someone of such unknown origin.
+
+@2127.2
+{C173} Do not talk nonsense. My realm is not so short of talent that it must beg for such men.
+
+@2127.3
+By your account, {C5}, he is no great person. Then there is no need to invite him.
+
+@2128
+Go at once and persuade him to come to me.
+
+@2128.1
+If he is of your clan, {C5}, he can be trusted. Bring him here at once.
+
+@2128.2
+How vast the world is... That such a person should have remained hidden... Very well, bring him here at once!
+
+@2128.3
+If you say so, {C5}, he must be quite a person. Go and persuade him to become a general.
+
+@2128.4
+{021e0203}... I have heard that name... We cannot leave him be! Bring him here at once!
+
+@2129
+{C4}, do not idle in a place like this. Come and raise the name of {02850201} together with this {C1}!
+
+@2129.1
+I come from a small island country, but I hold a great dream: to conquer the world. Will you share it?
+
+@2129.2
+Living free as the wind is fine, but a man has things he must do. Come, let us chase our dream together.
+
+@2129.3
+To leave such talent unused is like insulting God... Please show your gifts in our country!
+
+@2129.4
+You there! You seem to be tired of the wandering life. Would you care to work for our country?
+
+@2129.5
+{C4}, our {02850201} will give you a foothold to spread your name in the world. Will you not serve me?
+
+@2129.6
+I have heard of your fame, {C4}. Please lend our country your strength.
+
+@2131
+If you ask me, {C4}, I cannot refuse. I will place myself in the care of {02850202}.
+
+@2131.1
+I am glad you called on me. I will surely live up to your expectations!
+
+@2131.2
+So courteous an invitation, to someone like me... I will gladly serve {02850202}.
+
+@2131.3
+I accept. I will become the greatest general in {02850202}.
+
+@2131.4
+You honor me... I was just about to come to you myself.
+
+@2132
+I am grateful that you accept. Please come to us at once and show us your skills.
+
+@2132.1
+As expected of {C7}. {02850201} has gained a strong pillar.
+
+@2132.2
+From now on, serve as a general of {02850201} and give it your all.
+
+@2133
+My name is {021e0201}! From now on, {026b0206} is ruled by me!
+
+@2133.1
+I am tired of this wandering life. The land of {026b0206} now belongs to {021e0201}!
+
+@2133.2
+How convenient, a city with no lord. From this {026b0206}, {021e0201} will aim to conquer the world.
+
+@2134
+{C6}! {026b0206} has been taken by a masterless warrior named {021e0203}!
+
+@2135
+What?! {026b0206} has been taken?! Who is this {021e0202}?! Insolent...
+
+@2136
+{C4}, I hear {026b0206} was seized by a masterless warrior named {021e0203}.
+
+@2137
+Oh, so {026b0206} has been taken. {021e0203} must have been careless. But who on earth is this {021e0202}...
+
+@2138
+{021e0201} has taken {026b0206} and become king.
+
+@2139
+An earthquake has struck the {0210} area, damaging the land around it.
+
+@2140
+An earthquake has struck the {0210} area, causing great damage to the land around it.
+
+@2141
+A great earthquake has struck the {0210} area, causing great damage to the land around it.
+
+@2142
+The earthquake in the {0210} area has caused damage in our own territory as well.
+
+@2143
+What?! An earthquake in our territory? Report the damage to me at once!
+
+@2144
+{026b0206} suffered no damage.
+
+@2145
+Truly the City of Builders, {026b0206}! A tremor like this cannot shake it!
+
+@2146
+The plague that raged in {0210} has passed.
+
+@2147
+The plague that killed so many in {0210} seems to have ended at last.
+
+@2148
+Good. Now the people of {0210} can live in peace.
+
+@2149
+A plague has broken out in {0210}.
+
+@2150
+Many have died in {0210}.
+
+@2151
+The plague in {0210} has caused damage in our own territory as well.
+
+@2152
+What?! A plague in our territory?\p Report the damage to me at once!
+
+@2153
+{026b0206} suffered no damage.
+
+@2154
+Truly the City of Medicine, {026b0206}! Plague is no longer a threat.
+
+@2155
+{021e0201}, your alliance with {021e0202} of {02850202} has ended.
+
+@2156
+{021e0201}, your alliance with {021e0202} of {02850202} will end in one year.
+
+@2157
+{026b0206} is surrounded by the enemy and has no income.
+
+@2158
+{026b0206} cannot pay salaries for lack of provisions. Soldiers are deserting.
+
+@2159
+{026b0206} cannot pay salaries for lack of money. The generals are grumbling.
+
+@2160
+invented
+
+@2160.1
+obtained
+
+@2160.2
+devised
+
+@2160.3
+born
+
+@2160.4
+discovered
+
+@2161
+In {02920206}, {0210}{C190} was {C2160}.
+
+@2162
+Whoa, a sudden storm!
+
+@2162.1
+What, a sudden storm! The mast has snapped! The ship is sinking, everyone abandon ship!
+
+@2162.2
+A storm! Furl the sails! Lash down the cargo! The ship will not hold like this!
+
+@2162.3
+Damn, a storm! Ah, the ship is going down... Everything is lost to the sea.
+
+@2163
+{021e0201}'s {0210} seems to have been lost at sea while sailing with {0211}.
+
+@2164
+A caravan of {0211} seems to have been lost in a storm while sailing in the {0210} area.
+
+@2165
+Argh, a sudden storm, with {026b0206} right before our eyes!
+
+@2165.1
+What, a sudden storm, with {026b0206} right before our eyes! Ah, the mast has snapped! We are sinking! All hands, abandon ship!
+
+@2165.2
+Damn, a storm! Aah, the ship is sinking, and {026b0206} is right before our eyes!
+
+@2166
+The {0210} led by {021e0201} of {02850201} seems to have been lost while sailing in the {0211} area.
+
+@2167
+We cannot build facilities outside our territory.
+
+@2167.1
+Facilities cannot be built outside your territory.
+
+@2168
+The expansion of {026b0206} is complete.
+
+@2168.1
+The expansion of {026b0206} is complete.
+
+@2169
+{0210} is complete.
+
+@2169.1
+{0210} is complete.
+
+@2170
+All the roads are complete.
+
+@2170.1
+All the roads are complete.
+
+@2171
+The road has been removed.
+
+@2171.1
+The road has been removed.
+
+@2172
+There is a city there, so we cannot enter our destination. Let us stop the move and wait here for now.
+
+@2172.1
+There is a city at the destination, so we cannot enter it. Move canceled; waiting here.
+
+@2173
+There is a foreign city there, so we cannot enter our destination. Let us stop the move and wait here for now.
+
+@2173.1
+There is a foreign city at the destination, so we cannot enter it. Move canceled; waiting here.
+
+@2174
+We have reached our destination. Let us wait here for now.
+
+@2174.1
+Arrived at the destination. Waiting here.
+
+@2175
+We cannot track the target any further. Let us stop the move and wait here for now.
+
+@2175.1
+The target can no longer be tracked. Move canceled; waiting here.
+
+@2176
+{026b0206} is already ruled by another country. Let us stop the move and wait here for now.
+
+@2176.1
+{026b0206} is already under another country's rule. Move canceled; waiting here.
+
+@2177
+Let us enter {026b0206}.
+
+@2177.1
+Entering {026b0206}.
+
+@2178
+We have reached {026b0206}. Let us wait here for now.
+
+@2178.1
+Arrived at {026b0206}. Waiting here.
+
+@2179
+We have lost sight of the target. Let us abort the mission and return to {02860201}.
+
+@2179.1
+The target has been lost. Mission aborted; returning to {02860201}.
+
+@2180
+We have captured our target, {026b0206}. Let us enter {026b0206} at once.
+
+@2180.1
+The target, {026b0206}, is already our own city. Entering {026b0206}.
+
+@2181
+Our target, {026b0206}, has been captured by an ally. Let us return to {02860201}.
+
+@2181.1
+The target, {026b0206}, already belongs to an ally. Attack canceled; returning to {02860201}.
+
+@2182
+There is a city there, so we cannot enter our destination. Let us stop the plunder and wait here for now.
+
+@2182.1
+There is a city at the destination, so we cannot enter it. Plunder canceled; waiting here.
+
+@2183
+There is a foreign city there, so we cannot enter our destination. Let us stop the plunder and wait here for now.
+
+@2183.1
+There is a foreign city at the destination, so we cannot enter it. Plunder canceled; waiting here.
+
+@2184
+The facility there does not belong to an enemy. Let us stop the plunder and wait here for now.
+
+@2184.1
+The facility at the destination does not belong to an enemy. Plunder canceled; waiting here.
+
+@2185
+There is no facility at our destination. Let us stop the plunder and wait here for now.
+
+@2185.1
+There is no facility at the destination. Plunder canceled; waiting here.
+
+@2186
+We cannot find the target army. Canceling the resupply and waiting here for now.
+
+@2186.1
+The target army cannot be found. Resupply canceled; waiting here.
+
+@2187
+Resupply of the target army is complete. Let us return to {02860201}.
+
+@2187.1
+Resupply of the target army is complete. Returning to {02860201}.
+
+@2188
+{026b0206} is already ruled by another nation...\p Canceling the resupply and returning to {02860201}.
+
+@2188.1
+{026b0206} is under another nation's rule...\p Resupply canceled; returning to {02860201}.
+
+@2189
+Resupply of {026b0206} is complete...\p Let us return to {02860201}.
+
+@2189.1
+Resupply of {026b0206} is complete. Returning to {02860201}.
+
+@2190
+There is no general to persuade into defecting...\p Aborting the mission and returning to {02860201}.
+
+@2190.1
+There is no general to persuade into defecting...\p Mission aborted; returning to {02860201}.
+
+@2191
+There is no general to incite to rebellion...\p Aborting the mission and returning to {02860201}.
+
+@2191.1
+There is no general to incite to rebellion...\p Mission aborted; returning to {02860201}.
+
+@2192
+There is no general to target with rumors...\p Aborting the mission and returning to {02860201}.
+
+@2192.1
+There is no general to target with rumors. Mission aborted; returning to {02860201}.
+
+@2193
+Spreading more slander about {021e0202} is pointless now...\p Ending the rumors and returning to {02860201}.
+
+@2193.1
+There seems to be no point in slandering {021e0202} any further. Rumors ended; returning to {02860201}.
+
+@2194
+There is no ruler to target with a conflict. Let us abort the mission and return to {02860201}.
+
+@2194.1
+There is no king to target for conflict...\p Mission aborted; returning to {02860201}.
+
+@2195
+There is no nation to provoke into conflict...\p Aborting the mission and returning to {02860201}.
+
+@2195.1
+There is no nation to provoke into conflict...\p Mission aborted; returning to {02860201}.
+
+@2196
+There is no general to assassinate...\p Aborting the mission and returning to {02860201}.
+
+@2196.1
+There is no general to assassinate...\p Mission aborted; returning to {02860201}.
+
+@2197
+There is a city there, so we cannot enter our destination. Let us stop the destruction and wait here for now.
+
+@2197.1
+There is a city at the destination, so we cannot enter it. Destruction canceled; waiting here.
+
+@2198
+There is an enemy city at our destination. Let us change the mission to the destruction of {026b0206}.
+
+@2198.1
+There is an enemy city at the destination. Mission changed to the destruction of {026b0206}.
+
+@2199
+We are out of money...\p Canceling the destruction and returning to {02860201}.
+
+@2199.1
+Out of money...\p Destruction canceled; returning to {02860201}.
+
+@2200
+There is no facility at the destination. Canceling the destruction and waiting here for now.
+
+@2200.1
+There is no facility at the destination. Destruction canceled; waiting here.
+
+@2201
+The facility there does not belong to an enemy. Let us stop the destruction and wait here for now.
+
+@2201.1
+The facility at the destination does not belong to an enemy. Destruction canceled; waiting here.
+
+@2202
+No more of {026b0206} can be destroyed...\p Aborting the mission and returning to {02860201}.
+
+@2202.1
+{026b0206} cannot be destroyed any further...\p Mission aborted; returning to {02860201}.
+
+@2203
+{026b0206} is not an enemy city...\p Canceling the destruction and returning to {02860201}.
+
+@2203.1
+{026b0206} is not an enemy city. Mission aborted; returning to {02860201}.
+
+@2204
+There is no need to destroy more of {026b0206}...\p Aborting the mission and returning to {02860201}.
+
+@2204.1
+There seems to be no need to destroy more of {026b0206}...\p Mission aborted; returning to {02860201}.
+
+@2205
+There is no army to throw into confusion. Let us abort the mission and return to {02860201}.
+
+@2205.1
+There is no army to throw into confusion. Mission aborted; returning to {02860201}.
+
+@2206
+There is no king to ally with...\p Aborting the mission and returning to {02860201}.
+
+@2206.1
+There is no ruler to form an alliance with. Mission aborted; returning to {02860201}.
+
+@2207
+We cannot deepen relations with {02850202} any further...\p Aborting the mission and returning to {02860201}.
+
+@2207.1
+Relations with {02850202} cannot be deepened further...\p Mission aborted; returning to {02860201}.
+
+@2208
+There is no king to marry into...\p Aborting the mission and returning to {02860201}.
+
+@2208.1
+There is no king to marry into...\p Mission aborted; returning to {02860201}.
+
+@2209
+There is no princess available to marry...\p Aborting the mission and returning to {02860201}.
+
+@2209.1
+There is no princess who could marry. Mission aborted; returning to {02860201}.
+
+@2210
+There is no king whose alliance can be broken...\p Aborting the mission and returning to {02860201}.
+
+@2210.1
+There is no ruler to break an alliance with. Mission aborted; returning to {02860201}.
+
+@2211
+The alliance with {02850202} has already been broken. Let us abort the mission and return to {02860201}.
+
+@2211.1
+The alliance with {02850202} has already been broken. Mission aborted; returning to {02860201}.
+
+@2212
+There is no king to threaten...\p Aborting the mission and returning to {02860201}.
+
+@2212.1
+There is no king to threaten...\p Mission aborted; returning to {02860201}.
+
+@2213
+There is no king to send a gift to...\p Aborting the mission and returning to {02860201}.
+
+@2213.1
+There is no king to send a gift to...\p Mission aborted; returning to {02860201}.
+
+@2214
+We have nothing to give {021e0202}...\p Aborting the mission and returning to {02860201}.
+
+@2214.1
+There is nothing to give to {021e0202}. Mission aborted; returning to {02860201}.
+
+@2215
+There is no king to ask for a joint campaign...\p Aborting the mission and returning to {02860201}.
+
+@2215.1
+There is no ruler to ask for a joint campaign. Mission aborted; returning to {02860201}.
+
+@2216
+The alliance with {02850202} has expired. Let us drop the request for a joint campaign and return to {02860201}.
+
+@2216.1
+The alliance with {02850202} has expired. Request for a joint campaign canceled; returning to {02860201}.
+
+@2217
+A joint campaign is already under way, so we cannot ask {02850202} for one. Let us abort the mission and return to {02860201}.
+
+@2217.1
+A joint campaign is already under way, so {02850202} cannot be asked for reinforcements. Mission aborted; returning to {02860201}.
+
+@2218
+There is a city there, so we cannot enter our destination. Let us stop building the facility and wait here for now.
+
+@2218.1
+There is already a city at the destination. Construction canceled; waiting here.
+
+@2219
+There is a foreign city there, so we cannot enter our destination. Let us abort the mission and wait here for now.
+
+@2219.1
+There is already a foreign city at the destination. Mission aborted; waiting here.
+
+@2220
+The destination lies outside our territory...\p Aborting the mission and waiting here for now.
+
+@2220.1
+The destination is outside our territory. Mission aborted; waiting here.
+
+@2221
+There is a special product there, so we cannot build a facility. Let us abort the mission and wait here for now.
+
+@2221.1
+A special product was found at the destination. Mission aborted; waiting here.
+
+@2222
+{026b0206} is already ruled by another country. Let us stop the expansion and wait here for now.
+
+@2222.1
+{026b0206} is a foreign city. Expansion canceled; waiting here.
+
+@2223
+There is no city to expand. Let us abort the mission and wait here for now.
+
+@2223.1
+There is no city to expand. Mission aborted; waiting here.
+
+@2224
+There is no place to build a road. Let us abort the mission and wait here for now.
+
+@2224.1
+There is no place to build a road. Mission aborted; waiting here.
+
+@2225
+The destination is too close to another city...\p Canceling the settlement and waiting here for now.
+
+@2225.1
+There is a city near the destination, so we cannot settle there. Mission aborted; waiting here.
+
+@2226
+Our destination is too close to a foreign city. Let us stop the settlement and wait here for now.
+
+@2226.1
+There is a foreign city near the destination, so we cannot settle there. Mission aborted; waiting here.
+
+@2227
+There is a city at the destination, so we cannot enter it. Move canceled; waiting here.
+
+@2228
+There is a foreign city at the destination, so we cannot enter it. Move canceled; waiting here.
+
+@2229
+We have reached the destination. Move ended; waiting here.
+
+@2230
+The target can no longer be tracked. Move canceled; waiting here.
+
+@2231
+{026b0206} is a foreign city. Move canceled; waiting here.
+
+@2232
+We have reached {026b0206}. Move ended; waiting here.
+
+@2233
+{026b0206} is ruled by another country. Let us stop the trade and wait here for now.
+
+@2233.1
+{026b0206} is a foreign city. Trade canceled; waiting here.
+
+@2234
+{026b0206} is a foreign city. Trade canceled; waiting here.
+
+@2235
+The road between {026b0206} and {02860201} has been cut...\p Canceling trade and waiting here for now.
+
+@2235.1
+The road between {026b0206} and {02860201} has been cut...\p Trade canceled; waiting here.
+
+@2236
+The road between {026b0206} and {026b0207} has been cut...\p Trade canceled; waiting here.
+
+@2237
+{02850202} is the target of our joint campaign, so we cannot ally with them. Let us abort the mission and return to {02860201}.
+
+@2237.1
+{02850202} is the target of our joint campaign, so no alliance can be formed. Mission aborted; returning to {02860201}.
+
+@2238
+{02850202} is the target of our joint campaign, so we cannot marry into it. Let us abort the mission and return to {02860201}.
+
+@2238.1
+{02850202} is the target of our joint campaign, so no marriage is possible. Mission aborted; returning to {02860201}.
+

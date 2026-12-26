@@ -1,0 +1,1668 @@
+@4000
+Kulan, a maiden of the Merkit tribe, was to be wed to Genghis Khan, who had united the Mongols.
+
+@4001
+But on the appointed day, Kulan did not appear. Several days passed, and then one day...
+
+@4002
+{C6}, the soldiers have found that girl. Will you see her?
+
+@4003
+Good. I will see her at once.
+
+@4004
+And so Kulan and a man named Naya'a were brought before Genghis Khan.
+
+@4005
+Woman, you broke your promise and fled from me... I trust you are prepared.
+
+@4006
+I was not fleeing. The road was so dangerous that I hid.
+
+@4007
+Hmph, I do not believe it. You there, Naya'a, was it? Why were you with this woman?
+
+@4008
+Sire! I was protecting Lady Kulan so that no harm would befall her.
+
+@4009
+A transparent excuse. You meant to seize her for yourself and make her your wife, no doubt.
+
+@4010
+I had heard of the Mongol chieftain, but he does not seem much of a man.
+
+@4011
+What did you say?!
+
+@4012
+I heard that Genghis Khan treats loyal men generously. Yet Naya'a risked his life to protect me, and you answer him with such discourtesy...
+
+@4013
+Woman, how will you prove that your claim is true?
+
+@4014
+Heaven will believe that my words are true. Whether you believe them or not is no concern of mine.
+
+@4015
+Will you believe Kulan's words?
+
+@4016
+Heh, what a spirited woman. She may well be fit to be my consort.
+
+@4017
+So Kulan was welcomed as Genghis Khan's consort. She won his favor and is said to have followed him on every campaign.
+
+@4018
+Kulan has become your consort.
+
+@4019
+Naya'a has joined your service.
+
+@4020
+Hmph, nonsense. I will spare your life. Be gone at once.
+
+@4021
+So Kulan and Naya'a returned to their home village, and were never seen again.
+
+@4022
+{C6}, in her place... The Tatar tribe has two sisters famed for their beauty. Would you take them as consorts?
+
+@4023
+Sisters?
+
+@4024
+Yes. I hear they are not only beautiful but also very wise. I think you should meet them.
+
+@4025
+Oh? Then I shall meet them.
+
+@4026
+So the Tatar sisters came to Genghis Khan.
+
+@4027
+It is an honor to meet you. I am the elder sister, Yesui.
+
+@4028
+I am glad to meet you. I am the younger sister, Yesugen.
+
+@4029
+Mm, I like you both. From today you are my consorts.
+
+@4030
+The sisters Yesui and Yesugen have become your consorts.
+
+@4031
+To decide his successor, Genghis Khan gathered his sons and chief retainers and held an assembly (a kurultai).
+
+@4032
+Thank you all for coming. Today I wish to decide who will inherit my title of Khan.
+
+@4033
+I would like to hear your opinions.
+
+@4034
+Jochi, what do you think?
+
+@4035
+Before Jochi could answer, his younger brother Chagatai spoke up.
+
+@4036
+You say Jochi should speak first... Do you mean to let a man of Merkit blood succeed you?
+
+@4037
+Jochi was born after Genghis Khan's wife Borte was carried off by the Merkits.
+
+@4038
+For that reason, many, like Chagatai, doubted that Jochi was Genghis Khan's true son.
+
+@4039
+Still you say such things?! Those words of yours wound even our mother Borte! Do you not understand?!
+
+@4040
+This was Jochi's old wound. Furious, he was about to strike Chagatai.
+
+@4041
+Stop, both of you!
+
+@4042
+......
+
+@4043
+Chagatai, never speak of that again.
+
+@4044
+......
+
+@4045
+Yes, Father. From now on I swear to join forces with Jochi.
+
+@4046
+Let us return to the matter at hand.
+
+@4047
+Sire, Ogedei is gentle and well respected. Why not let him inherit?
+
+@4048
+Jochi, what do you think?
+
+@4049
+I have no objection. I will help Ogedei as much as I can.
+
+@4050
+Ogedei, are you content with this?
+
+@4051
+If it is my father's command, I have nothing to say. I will strive not to betray your expectations.
+
+@4052
+Thus Ogedei was named successor, and the kurultai came to an end.
+
+@4053
+Ogedei's loyalty has risen.
+
+@4054
+Father chose me as his successor, so what is the meaning of this?!
+
+@4055
+I cannot bear such treatment. I will not stay in a country like this!
+
+@4056
+Ogedei has run away.
+
+@4057
+Genghis Khan ordered his generals in every land to return for a time.
+
+@4058
+Only Jochi did not return despite repeated summons. He sent word just once that illness kept him from coming.
+
+@4059
+That Jochi, ignoring my orders... Illness, he says? Something does not add up.
+
+@4060
+{C6}, a merchant who has met {C13} has come.
+
+@4061
+What?! Show him in at once.
+
+@4062
+Genghis Khan decided to question the merchant. Then...
+
+@4063
+You travel through many lands, so you must know how Jochi fares.
+
+@4064
+Sire! Lord Jochi was out hunting, and appeared quite healthy. He was also training soldiers.
+
+@4065
+What?!
+
+@4066
+If this is true, Jochi's defiance of the Khan's orders cannot be forgiven.
+
+@4067
+Father, Jochi must be plotting rebellion. If you permit it, I will go and crush him myself.
+
+@4068
+Will you believe the merchant's story?
+
+@4069
+Very well. Chagatai, I command you! Subdue the rebel Jochi, and root out his family to the last.
+
+@4070
+So the expedition led by Chagatai set out. Before long, news arrived.
+
+@4071
+Lord Jochi lay ill for some time, but his condition suddenly turned the other day, and at last he has passed.
+
+@4072
+...!
+
+@4073
+Genghis Khan was stunned by the grim news. Jochi's illness had been real, and he regretted his own folly in believing the merchant's false report.
+
+@4074
+Tears welled from Genghis Khan's eyes. In Jochi, tormented by doubts about his birth, he had seen himself.
+
+@4075
+For Genghis Khan himself was born of a mother who had been carried off, and he had sought to prove through conquest that he was a true descendant of the Mongols.
+
+@4076
+The next day, Jochi's death was announced. Genghis Khan's grief was so great that it is even said to have shortened his life.
+
+@4077
+Jochi of the Mongols has died.
+
+@4078
+No, not Jochi. It cannot be so. If he is ill, I will send him a medicine that works well against sickness.
+
+@4079
+Some time later, Jochi came to Genghis Khan.
+
+@4080
+Thanks to the medicine you gave me, Father, my illness has improved. I am sorry I defied your repeated orders to return.
+
+@4081
+Enough. But you still look pale. Do not push yourself, and take care of your health.
+
+@4082
+Father... Thank you for your concern.
+
+@4083
+Jochi's loyalty has risen. Jochi's lifespan has increased.
+
+@4084
+No, not Jochi. It cannot be so...
+
+@4085
+But contrary to Genghis Khan's hopes, Jochi's heart was filled with dark ambition.
+
+@4086
+No one loves me anyway, not even my father and brothers... There is no point in staying in this country any longer.
+
+@4087
+Jochi of {026b0206} has rebelled.
+
+@4088
+{C6}, please look at this wine vat. Even iron rots when soaked in wine.
+
+@4089
+Needless to say, the same is true of a man's organs. Please, refrain from drinking.
+
+@4090
+Will you heed Yelu Chucai's admonition?
+
+@4091
+Mm, you are right. A ruler who cannot govern his own body cannot govern a country. I will cut back on wine.
+
+@4092
+{021e0201}'s lifespan has increased.
+
+@4093
+They say wine is the best of all medicines. Do not be so strict with me.
+
+@4094
+{C6}...
+
+@4095
+Oh? Someone is sleeping over there.
+
+@4096
+Hm? Is that not Chucai?
+
+@4097
+Hey, Chucai, wake up! You will catch a cold sleeping in a place like this.
+
+@4098
+Mumble... Do not disturb a man sleeping so comfortably.
+
+@4099
+Chucai, wake up! It is me!
+
+@4100
+Hm? Th-this is... {C6}!
+
+@4101
+Really, you tell others to avoid drink, and here you are, dead drunk...
+
+@4102
+Forgive me... You would not heed my words, {C6}, so I took to drowning my sorrows.
+
+@4103
+...Hmm. Drinking too much is indeed bad. As you say, I will cut back on wine.
+
+@4104
+Thank you for heeding my admonition.
+
+@4105
+{021e0201}'s lifespan has increased. Yelu Chucai's loyalty has risen.
+
+@4106
+When his country was destroyed by the Yuan, Lu Xiufu, a loyal minister of the Southern Song, fled with the prince, who was only nine years old. He joined the remaining forces and tried to make a comeback.
+
+@4107
+But the Yuan army did not slacken its pursuit, and they were cornered at Yashan, a small island in the southern sea.
+
+@4108
+We have fought this far to restore the Song dynasty, but this must be the end.
+
+@4109
+Your Majesty, you are the rightful heir of the Song. You must make a decision worthy of that blood.
+
+@4110
+I know. Xiufu, you never abandoned me, and you served me well to the end. Thank you.
+
+@4111
+The prince spoke with a quiet smile. Seeing him so brave, it was Lu Xiufu who had to hold back his tears.
+
+@4112
+Your Majesty
+
+@4113
+Lu Xiufu took the prince on his back and tied him fast with a sash.
+
+@4114
+Mongol army! Someday, countrymen who carry on our will shall destroy you!
+
+@4115
+And so Lu Xiufu threw himself into the sea with the prince on his back. Many loyal retainers followed, and as many as 100,000 are said to have died.
+
+@4116
+This was the Battle of Yashan, called the Dan-no-ura of the Southern Song.
+
+@4117
+Lu Xiufu of the Southern Song has died.
+
+@4118
+In {027c}, Minamoto no Yoritomo was appointed Seii Taishogun by the imperial court.
+
+@4119
+The Kamakura shogunate has been established.
+
+@4120
+Richard I was long absent from the English court on his crusade. Then one day Philip II, King of France, secretly visited Richard's brother John.
+
+@4121
+Well, well. Your Majesty Philip, welcome.
+
+@4122
+Prince John, it seems your brother, His Majesty Richard, has set out on his campaign as planned.
+
+@4123
+Yes...
+
+@4124
+So... have you made up your mind?
+
+@4125
+No, but for me to take the throne from my brother...
+
+@4126
+What are you saying now?! His Majesty Richard is far too fond of war. By comparison, Prince John has truly great talents fit for a king.
+
+@4127
+Make your decision, for the sake of the people!
+
+@4128
+Mm. For the people's sake, I must resolve myself.
+
+@4129
+But what of my brother...?
+
+@4130
+Leave it to me. I know a certain gentleman who holds Richard in favor. Under his protection, Richard can live out his days in peace.
+
+@4131
+The hand of intrigue was reaching for Richard I. What will become of him?
+
+@4132
+Philip II of France, who plotted to ensnare King Richard I of England, had in their last secret meeting incited Richard I's brother John to seize the English throne.
+
+@4133
+Next, Philip II had Duke Leopold of Austria capture Richard I, trapping him so he could never return home.
+
+@4134
+Leopold had once suffered the humiliation of having his banner trampled by Richard I, and hated him bitterly for it. Philip II made use of this, but...
+
+@4135
+What do you intend to do with me?
+
+@4136
+I bear you a grudge, you see. I am still deciding whether to boil you or roast you. Heh heh heh...
+
+@4137
+You would fight me? Unwise. Come, I will pay you. A hundred thousand, even a hundred and fifty thousand!
+
+@4138
+R-really?
+
+@4139
+I promise it on my honor.
+
+@4140
+Some time later, the English court was holding a feast to celebrate John's coronation.
+
+@4141
+All the food I can eat, anything I want within reach. Ah, I could never give up being king.
+
+@4142
+(At this rate, I fear for where this country is headed...)
+
+@4143
+But whatever has become of Lord Richard?
+
+@4144
+Who knows. Vanishing during a campaign... He will probably never return here.
+
+@4145
+Lady Berengaria, widowed at so young an age, poor woman. How about it? I will take you as my concubine.
+
+@4146
+Lord John! Even a jest has its limits.
+
+@4147
+Wahaha! Oh, never mind.
+
+@4148
+From now on, I shall steer this country. All of you, rest easy, as if aboard a great ship.
+
+@4149
+Hold on there!
+
+@4150
+Lord Richard!
+
+@4151
+Your Majesty Richard!
+
+@4152
+B-brother! Why are you here?
+
+@4153
+John, I have heard everything. So this was your scheme, was it?
+
+@4154
+I-I was only put up to it by Philip...
+
+@4155
+John... I will forgive you this once. If you behave yourself.
+
+@4156
+But Philip... Him I will never forgive. I will repay this grudge a hundredfold!
+
+@4157
+Richard I was driven from the throne for a time by the schemes of Philip II, but he paid a ransom of a quarter of the national revenue and regained it.
+
+@4158
+From then on, Richard I and Philip II regarded each other as mortal enemies and fought bitterly.
+
+@4159
+Hmm. Is the damage from rats really so bad lately?
+
+@4160
+{C6}, we are suffering considerable damage within our own borders as well.
+
+@4161
+I see... Is there no way to drive the rats out of our land?
+
+@4162
+{C6}, I have heard of a man in a town called Hamelin who rid it of rats.
+
+@4163
+What! Good, let that man deal with our rats. Summon him at once.
+
+@4164
+And so a traveling man came to deal with the rats.
+
+@4165
+Ah, so you are the one who will rid us of the rats?
+
+@4166
+Yes. I am a piper from Hamelin.
+
+@4167
+But how do you intend to get rid of them?
+
+@4168
+Leave it to me. But do not forget the fee: 10000 gold.
+
+@4169
+So saying, the man took out a pipe and began to play.
+
+@4170
+Pee-ro-ro-ro...
+
+@4171
+Oh, what is this! The rats are being drawn by the sound of the pipe and gathering in droves!
+
+@4172
+The man led all the rats of the town to the river outside the city. When he crossed the bridge, the rats leaped into the river one after another.
+
+@4173
+There, every last rat is gone. The gold coins you promised, if you please.
+
+@4174
+Pay 10000 gold?
+
+@4175
+Thank you. In return, I shall stay in this country for a while. As long as I am here, you will suffer no damage, even if rats come.
+
+@4176
+Hmm... But all he did was play a little on a pipe.
+
+@4177
+Surely you do not mean to refuse payment now?
+
+@4178
+Who would pay 10000 gold for a thing like that?
+
+@4179
+......
+
+@4180
+The man seemed displeased, but silently left the town.
+
+@4181
+After a while, the man appeared again. And he began to play his pipe as he had when dealing with the rats.
+
+@4182
+Pee-ro-ri-ro...
+
+@4183
+Oh! This time the children are following the piper!
+
+@4184
+All the town's children who followed the man vanished on a hill outside the town. They never came back.
+
+@4185
+Your Majesty! Terrible news! Your son, {0210}, has been taken away by the piper!
+
+@4186
+Your Majesty! Terrible news! Your daughter, {0210}, has been taken away by the piper!
+
+@4187
+W-what?! My dear {0210} has been carried off?! If I had known, I would have paid the gold as promised!
+
+@4188
+I shall set out on my travels again. Do take good care against the rats.
+
+@4189
+The piper has left your territory.
+
+@4190
+The Swiss canton of Uri was a direct possession of the Holy Roman Empire. The bailiff of the land, Gessler, behaved so tyrannically that it was hard to bear witness.
+
+@4191
+One day, Bailiff Gessler hung his hat on a pole and forced the villagers to salute it.
+
+@4192
+Kneel and salute my hat. Those who disobey will forfeit their lives.
+
+@4193
+All the villagers saluted the hat. Only one man, Tell, ignored it.
+
+@4194
+You there, why do you not salute?
+
+@4195
+I cannot do such a thing.
+
+@4196
+Those who defy the order are to be punished, it is commanded.
+
+@4197
+Gessler stood Tell's son beneath an apple tree and placed an apple on his head.
+
+@4198
+Shoot that apple off with your bow.
+
+@4199
+Tell begged for mercy, but Gessler would not listen. As many villagers gathered around, Tell made up his mind and nocked a single arrow.
+
+@4200
+The arrow struck the apple squarely.
+
+@4201
+Oh, magnificent! The tale of this master archer will be told for generations!
+
+@4202
+Amid the villagers' cheers, Tell and his son tried to leave. But...
+
+@4203
+Wait. You have another arrow. What did you mean to do with it?
+
+@4204
+Had I failed, I meant to shoot you with this arrow.
+
+@4205
+What! Seize this man and throw him in the dungeon!
+
+@4206
+And so Tell was captured. But the bailiff's utter lawlessness made the villagers resolve to rebel.
+
+@4207
+Let us beat the bailiff and rescue Tell!
+
+@4208
+On the way to prison, Tell saw an opening and managed to escape.
+
+@4209
+Tell! You are safe! I brought your bow.
+
+@4210
+Tell took the bow and lay in wait for Bailiff Gessler. Before long, Gessler appeared on the forest road.
+
+@4211
+Receive the reward for your many misdeeds.
+
+@4212
+Guh!
+
+@4213
+Thus, through Tell's courageous act, the Swiss region of Uri was freed from the tyranny of the Holy Roman Empire.
+
+@4214
+They say a vast amount of gold lies buried on this island nation. Conquer it in one stroke!
+
+@4215
+The army of {02850201} eagerly tried to land in Japan. But...
+
+@4216
+Oh! Is this a divine wind?
+
+@4217
+This is the price for invading the Divine Land! Take that, army of {02850201}!
+
+@4218
+Having conquered the neighboring countries, the emboldened Mongol army sent an envoy to make Goryeo a vassal.
+
+@4219
+But on the way back from Goryeo, the envoy was murdered by someone after crossing the Yalu River near the border.
+
+@4220
+Cutting down an envoy! How insolent!
+
+@4221
+We did not kill the envoy.
+
+@4222
+The envoy was killed outside our border, in any case. It is no concern of ours.
+
+@4223
+To feign ignorance now... I am all the more unable to forgive!
+
+@4224
+Crush Goryeo!
+
+@4225
+Thus the Mongol army began its invasion of Goryeo, and the two countries plunged into war.
+
+@4226
+Mongols! Get out of our country!
+
+@4226.1
+We will make you feel the valor of the Sambyeolcho army!
+
+@4226.2
+We of the Sambyeolcho will never submit to the Mongols!
+
+@4227
+The Sambyeolcho army, led by Kim Tong-jeong, has risen in revolt.
+
+@4228
+It seems the city of Kaesong has suffered damage.
+
+@4229
+Great Khan, let us name this child Tolui. I am sure he will grow up strong.
+
+@4230
+Tolui has been born.
+
+@4231
+I have studied Greek philosophy,
+
+@4232
+and the scholarship of Aristotle is especially fascinating.
+
+@4233
+Thanks to it, the book that crowns my research is nearly complete.
+
+@4234
+Thomas Aquinas has completed the Summa Theologica.
+
+@4235
+I have wandered the East and seen all manner of things...
+
+@4236
+At last I have gathered these records into a single book.
+
+@4237
+To the people of Europe, the East is still full of mystery. This book is sure to be prized.
+
+@4238
+Marco Polo has completed The Travels of Marco Polo.
+
+@4239
+One day, an Italian scholar named Dante visited {0258020b} to offer his service.
+
+@4240
+For a long time I have longed for my homeland, Italy, to be unified.
+
+@4241
+And at last, Lord {021e0201} has achieved it.
+
+@4242
+There is no one but you whom I would serve. Please take me into your service.
+
+@4243
+An offer I could hardly hope for. Our country gladly welcomes you.
+
+@4244
+As expected of Lord {021e0201}, you have an eye for people. I shall work for this country.
+
+@4245
+By the way, please look at this. I wish to present you with my work.
+
+@4246
+You obtained the cultural item The Divine Comedy.
+
+@4247
+Thank you, but our country has no shortage of talent. Please withdraw.
+
+@4248
+I see... It seems I misjudged. How regrettable.
+
+@4249
+One day, in {0258020b}, the Lama monk Phagspa asked to see the ruler, {021e0201}.
+
+@4250
+Lord {021e0201}, I am most grateful that you forgive my sudden visit.
+
+@4251
+Not at all. But what business brings you today?
+
+@4252
+Yes, my lord. You once said you wished to create a script that would aid the cultural growth of {0258020b}.
+
+@4253
+Presumptuous as it is, I have devised a script myself.
+
+@4254
+Oh! This is wonderful. Worthy of a sage of the Lama faith.
+
+@4255
+From now on, this script shall be named the Phags-pa Script and officially adopted.
+
+@4256
+You obtained the cultural item Phags-pa Script.
+
+@4257
+In 1185, the Taira clan was destroyed at the Battle of Dan-no-ura. The only enemy left to Minamoto no Yoritomo was the Fujiwara of Oshu.
+
+@4258
+The Fujiwara of Oshu, based at Hiraizumi, built a temple culture of their own, including the Golden Hall of Chuson-ji, and reached the height of splendor.
+
+@4259
+But Yasuhira, fourth of the line and heir to the great Hidehira, lacked his father's ability, and the unity of the clan had begun to crumble.
+
+@4260
+Tokimasa, I think now is the time to strike Hiraizumi. Tell me what you think.
+
+@4261
+Yasuhira is no match for us. It would be best to destroy him quickly.
+
+@4262
+But moving an army without leave of the Imperial Court would be unwise.
+
+@4263
+No. Crush the Fujiwara utterly, and make the Court see that Lord Yoritomo is the true ruler.
+
+@4264
+Hm, you are right, Tokimasa. Once Hiraizumi is taken, even the Court will have to accept my authority. The title of Seii Taishogun may not be a dream after all.
+
+@4265
+Minamoto no Yoritomo began preparing to attack the Oshu Fujiwara. The battle that would complete his long-held dream of a warrior government drew nearer by the moment.
+
+@4266
+Minamoto no Yoritomo destroyed the Fujiwara of Oshu and made his rule over the land secure. The Court recognized his authority and at last named him Seii Taishogun.
+
+@4267
+{C6}, our heartfelt congratulations.
+
+@4268
+Hm. This is thanks to your loyal service.
+
+@4269
+You honor us, {C6}. Your joy is the joy of us, your retainers.
+
+@4270
+Since my father was killed by the Taira and I was exiled to Izu, the road has been full of hardship...
+
+@4271
+That I have come this far is a wonder.
+
+@4272
+Masako, I have put you through a great deal as well.
+
+@4273
+Looking back, so much has happened.
+
+@4274
+Do you remember coming to find me in the middle of a storm?
+
+@4275
+When Masako's father, Hojo Tokimasa, learned that his daughter was in love with Yoritomo, a masterless warrior, he locked her up to part the two. He feared the eyes of the Taira.
+
+@4276
+But one stormy night Masako fled her father and ran through the pouring rain to Yoritomo. Now even Tokimasa had to accept their love. By her own passion Masako had won it.
+
+@4277
+I shall never forget you as you were that night.
+
+@4278
+Then... surely you will never cast your eyes on another woman.
+
+@4279
+Er, yes.
+
+@4280
+Come now, {C6}, tonight you have become master of the realm. Let us celebrate to our heart's content and enjoy ourselves!
+
+@4281
+Thus Minamoto no Yoritomo opened his shogunate at Kamakura, and the first warrior government in Japan was born.
+
+@4282
+Yoritomo's politics, combat and wits have increased.
+
+@4283
+In the late 12th century, the tribes of the Mongolian plateau were locked in endless strife, and Temujin's tribe was caught in the middle of it.
+
+@4284
+Temujin allied himself with Toghril Khan, chief of the Kerait, and with Jamukha of the Jadaran, and steadily rose to prominence.
+
+@4285
+In 1189, Temujin was at last raised to the rank of Khan by his followers and took the name Genghis Khan.
+
+@4286
+Temujin... no, Lord Genghis Khan. Congratulations on your enthronement.
+
+@4287
+Congratulations.
+
+@4288
+Yes. At long last I may call myself Khan.\pBut this enthronement is sure to anger Jamukha and Toghril Khan.
+
+@4289
+......
+
+@4290
+When the Merkit carried you off, Borte, they helped me win you back.
+
+@4291
+But since then Jamukha has turned against me.\pI am still on good terms with Toghril Khan,\pbut his son Ilqa Senggum seems to think ill of me.
+
+@4292
+A day may come when we must settle matters with them.
+
+@4293
+Indeed. In any case, to become a true Khan I must unite the Mongols.
+
+@4294
+You will surely achieve it, Lord Genghis Khan. We all believe so.
+
+@4295
+Genghis Khan's power in Mongolia was still weak. His fight to become the true ruler of the Mongols had only just begun.
+
+@4296
+Genghis Khan had at last united Mongolia.
+
+@4297
+A grand banquet in celebration was held in the great pavilion.
+
+@4298
+It was thanks to my generals that I could unite this turbulent Mongolian plateau. I thank you all once more.
+
+@4299
+With that, Genghis Khan began to address his generals one by one.
+
+@4300
+Boorchu, when I was young and thieves took my horses, you helped me get them back.
+
+@4301
+You have served me well ever since. I shall never forget what I owe you.
+
+@4302
+For me, those words are the greatest reward of all.
+
+@4303
+Muqali, you are not only brave, you have a fine mind for strategy. When we march on foreign lands, I want you to be the core of my army and show your talent.
+
+@4304
+...As you command.
+
+@4305
+Jelme, my oldest friend. I do not know how I can repay all I owe you.
+
+@4306
+Lord Genghis Khan, merely sitting at this table is enough for me.
+
+@4307
+Your loyalty pleases me more than anything. Even if you commit a crime, Jelme, I will not punish you until you have done so nine times.
+
+@4308
+Jebe, I am truly glad that I never had to make you my enemy. Go on using your gift for war to the fullest.
+
+@4309
+With my bow, I shall serve the Great Khan.
+
+@4310
+Subutai, no one in my army surpasses you in courage. I expect great deeds from you in the future.
+
+@4311
+For the glory of the Great Khan, I will crush any foe, however strong.
+
+@4312
+Boroqul, you have a strange gift for persuading men without angering them. We will send many envoys to the great powers hereafter, and I want you to shine then.
+
+@4313
+I will do my best to meet your expectations.
+
+@4314
+Kublai, I want you to keep serving in the army and help me.
+
+@4315
+So long as I can keep going to war, I ask for nothing more.
+
+@4316
+Chilaun, you saved my life. Go on using your talents for Mongolia.
+
+@4317
+I, Chilaun, swear unchanging loyalty to the Great Khan.
+
+@4318
+I am happy to have such loyal and able generals under me.
+
+@4319
+I will lead my army beyond this Mongolian plateau and advance still further. But for now, celebrate this joyous day to the full with fine food and drink.
+
+@4320
+The generals Genghis Khan thanked were the "Four Hounds and Four Steeds," wise and valiant commanders known as the faithful four dogs and four horses of Genghis Khan.
+
+@4321
+Genghis Khan had united the Mongols and gained such outstanding generals as his retainers. His ambition to rule the world grew stronger still.
+
+@4322
+The loyalty of the Mongol generals has increased.
+
+@4323
+Since the 11th century, England had held Normandy and other lands in northern France. France tried to win them back, and the two countries had fought for many years.
+
+@4324
+Philip II, seventh king of the French Capetian dynasty, was a ruler so able that he was called "Augustus", and a man of ambition. He was planning a campaign to settle the fight with England.
+
+@4325
+Your Majesty, what are our chances in an expedition against England?
+
+@4326
+Hm. Fighting them head-on would be hard, I suppose.
+
+@4327
+After all, our enemy is the Lionheart himself.
+
+@4328
+Richard I, then King of England, was a warrior of a kind rarely seen in history, nicknamed "the Lionheart."
+
+@4329
+True, Richard is a military genius, but he has no talent for politics. We have the greater national strength. If we come at him with overwhelming force, we can win.
+
+@4330
+I see.
+
+@4331
+There is also a rumor that Richard's brother John is secretly plotting a rebellion.
+
+@4332
+So there is a weakness we can exploit.
+
+@4333
+Yes. One way or another, I will settle things with England.
+
+@4334
+Philip II took London, the seat of his old enemy England. He had effectively ended the strife between the two kingdoms that had lasted since the 11th century.
+
+@4335
+{C6}, congratulations on taking London. Your handling of England, a great European power, was masterful.
+
+@4336
+Yes. Now with no enemy at our back, we can advance onto the continent.
+
+@4337
+What! You are already thinking of the next campaign?
+
+@4338
+Of course. I have no intention of being satisfied with ruling England.
+
+@4339
+Then what is your next goal, {C6}?
+
+@4340
+The next goal is the unification of Europe. The people of Europe, too, can only be happy when ruled by a capable king.
+
+@4341
+Barely had London fallen when Philip II began to harbor his next ambition.
+
+@4342
+Philip II's combat has increased.
+
+@4343
+At the end of the 4th century, the Roman emperor Theodosius split the Roman Empire into east and west. The Byzantine Empire grew from its eastern half and is another name for the Eastern Roman Empire.
+
+@4344
+In the 6th century, when Justinian conquered nearly the whole Mediterranean, the Byzantine Empire reached its golden age.
+
+@4345
+Afterward, its capital Constantinople remained a great center of Europe throughout the Middle Ages, and its prosperity seemed destined to last forever.
+
+@4346
+But in the 11th century, the advance of Western Europe and Islam gained strength, and disputes over the succession to the throne broke out again and again at home.
+
+@4347
+In particular, when the Republic of Venice rapidly gained power and entered the eastern trade, one of the empire's sources of revenue, it became a great threat to the empire.
+
+@4348
+Ah, you have both come. Good.
+
+@4349
+What is it, Father?
+
+@4350
+Has something urgent happened?
+
+@4351
+No, it is not that... But lately there has been much unrest, both at home and abroad.
+
+@4352
+What do you mean?
+
+@4353
+My brother is trying to take the throne from me, and the generals are waiting for a chance to rebel.
+
+@4354
+You two are the only ones I can trust. Do you have any good ideas?
+
+@4355
+We should simply execute all the troublemakers.
+
+@4356
+How brutal! They are valuable men.
+
+@4357
+But there are rumors that Venice means to attack us. If a rebellion broke out now...
+
+@4358
+Then the urgent task is to raise the loyalty of the discontented generals.
+
+@4359
+You are right. First we unite the generals, then we fight the decisive battle with Venice.
+
+@4360
+Our Byzantine Empire is the only rightful heir of the Roman Empire. We cannot let the history of Rome end here.
+
+@4361
+You are both still young, but the fate of the empire rests on your shoulders. I am counting on you.
+
+@4362
+Yes!
+
+@4363
+The Byzantine Empire set about bringing its generals back under control and, under the slogan of defeating Venice, tried to rebuild its national strength.
+
+@4364
+In {027c}, the Byzantine Empire captured Venice. The news astonished the neighboring countries, for the empire, thought to be in endless decline, had regained its strength.
+
+@4365
+In the Byzantine Empire, a banquet was held to celebrate the capture of Venice.
+
+@4366
+Father, we have taken Venice at last.
+
+@4367
+Yes. Now our country has a foothold for advancing into the world.
+
+@4368
+Amid trouble at home and abroad, all the effort I made together with Theodorus was worth it.
+
+@4369
+You two have truly borne great hardships for me. I have no words to thank you.
+
+@4370
+You honor us too much.
+
+@4371
+If it restores the glory of the Empire, we will serve you loyally from this day on as well.
+
+@4372
+As the splendid banquet ended and the generals departed, Emperor Isaac II and General Theodorus remained behind.
+
+@4373
+To achieve the great enterprise of expanding into the world, my son Alexios may not be strong enough.
+
+@4374
+But you, Theodorus, can bear the Empire's growth. Do not abandon my son, and go on lending him your aid.
+
+@4375
+Your Majesty, that you should say such words to me... I, Theodorus, will do all I can for the Byzantine Empire.
+
+@4376
+The Byzantine Empire regained its glory and, under the renowned Theodorus, took its first step to greatness.
+
+@4377
+Theodorus's loyalty has increased.
+
+@4378
+Theodorus's politics, combat and wits have increased.
+
+@4379
+In the late 13th century, Hojo Tokimune had become the eighth regent of the Kamakura Shogunate and ruled Japan.
+
+@4380
+But disasters struck Japan one after another, and bandits and plague spread, threatening the shogunate's rule.
+
+@4381
+Yasumori, judging by the times, the shogunate's strength seems to be fading. We must devise some plan.
+
+@4382
+So it seems... In the provinces many rebel against the shogunate, and the people seek salvation in Zen and the nenbutsu. The hearts of men are surely turning away from the shogunate.
+
+@4383
+Hmm... How are we to restore the shogunate's rule?
+
+@4384
+First we must win back the trust of the housemen.
+
+@4385
+The housemen's trust... But how?
+
+@4386
+Rewarding them would be best.
+
+@4387
+But we have no more land left to give the housemen as rewards.
+
+@4388
+There is more than enough land on the continent.
+
+@4389
+What! On the continent?
+
+@4390
+To restore the shogunate, I believe we should advance onto the continent and win new land.
+
+@4391
+But will it go so well?
+
+@4392
+Several powers are at odds with one another and the continent is in turmoil. There is an opening for us.
+
+@4393
+Hmm.
+
+@4394
+Hojo Tokimune began to plan an advance onto the continent to rebuild the Kamakura Shogunate.
+
+@4395
+Under the regent Hojo Tokimune, the shogunate army that advanced onto the continent finally captured {026b0206}.
+
+@4396
+{C6}, congratulations on this victory.
+
+@4397
+Yes. I never thought the day we could advance onto the continent would come so soon.
+
+@4398
+The housemen are delighted at this great achievement.
+
+@4399
+It is thanks to the housemen's efforts alone. I am grateful to them.
+
+@4400
+The housemen seek new fields of glory and seem to be waiting eagerly for the next battle.
+
+@4401
+This continent is vast and boundless. I do not know how far we can go, but let us push on with our present momentum.
+
+@4402
+Beginning with {0210}, the Kamakura Shogunate had taken its first step onto the continent. It had regained the trust of its vassals and was preparing for the next advance.
+
+@4403
+The loyalty of the Kamakura Shogunate's shogun has increased.
+
+@4404
+In the late 13th century, repeated Yuan invasions had brought the Southern Song to the brink of ruin. But Emperor Duzong was told nothing of the state of the country and spent his days in feasting and pleasure.
+
+@4405
+Oh, the wine has run out! Wine! Bring more wine!
+
+@4406
+Your Majesty, drinking so much wine is poison to your body.
+
+@4407
+Nonsense, I am not drunk yet. By the way, is the Chancellor here?
+
+@4408
+Yes, I am here.
+
+@4409
+I heard a rumor that the Mongols are eyeing our country. Is it true?
+
+@4410
+What? Nothing of the sort! Our defenses are perfect.
+
+@4411
+...!
+
+@4412
+Of course. The great Song Empire could never be threatened by the likes of the Mongols. You there, fortune-teller, tell me what the future holds for my empire.
+
+@4413
+Yes, at once.
+
+@4414
+......
+
+@4415
+Well?
+
+@4416
+Rest assured. Unless a monster with a hundred eyes appears, this country is safe.
+
+@4417
+Oh, is that so? Then the world is at peace and there is nothing to worry about. Hahaha... Ah, the wine has come.
+
+@4418
+The Chancellor, Jia Sidao, is hiding the Yuan army's invasion from His Majesty.
+
+@4419
+Even if he does, it is bound to come out sooner or later.
+
+@4420
+Officials think only of saving their own skins.
+
+@4421
+If Xiangyang falls, our country will be laid bare. We must do something before then.
+
+@4422
+Merely defending will get us nowhere. Can we not turn to the attack?
+
+@4423
+The enemy commander is Bayan... a famous general not to be taken lightly.
+
+@4424
+Bayan?
+
+@4425
+Yes, General Bayan. In the Mongol tongue, it seems, the name means "a hundred eyes." He is a fierce general, Kublai Khan's trump card.
+
+@4426
+A h-hundred eyes!?
+
+@4427
+What is wrong? You have gone pale.
+
+@4428
+We must face this with resolve to die, or Song may truly be destroyed.
+
+@4429
+Some sacrifice cannot be helped. To beat Bayan we need that kind of resolve.
+
+@4430
+We must strike with enough momentum to take the enemy's stronghold, Dadu, in one stroke.
+
+@4431
+Southern Song turned to the attack, driving back the Yuan invasion, and finally captured the Yuan capital, Dadu.
+
+@4432
+Ah, Wen Tianxiang, thanks to you and the others we have defeated the Yuan army. I thank you.
+
+@4433
+Thank you, Your Majesty. Please go on caring for the people of Song.
+
+@4434
+Yes, my eyes are opened. Banquets alone cannot defend a nation. From now on I shall devote myself to government.
+
+@4435
+Wen Tianxiang, I appoint you the new Chancellor of Southern Song. Go on lending me your strength.
+
+@4436
+Y-your words are a blessing. I, Wen Tianxiang, will gladly give my life for the Great Song Empire.
+
+@4437
+Lu Xiufu, in matters of government, you shall assist Wen Tianxiang.
+
+@4438
+Yes!
+
+@4439
+Zhang Shijie, in matters of the army, you shall take charge of the work.
+
+@4440
+I will defend Song against any enemy, you shall see.
+
+@4441
+About 150 years before, Song had lost North China to the Jin invasion. Now it had at last won back the lost land. With a new government built around Wen Tianxiang, it was growing into a strong country.
+
+@4442
+Duzong's politics has increased. Wen Tianxiang's politics, combat and wits have increased.
+
+@4443
+Lu Xiufu's politics has increased.
+
+@4444
+Zhang Shijie's combat has increased.
+
+@4445
+Kublai became the fifth Khan of the Mongol Empire and renamed the state "Yuan" in the Chinese style.
+
+@4446
+Kublai Khan pursued expansion abroad with vigor, his chief goal being to destroy Southern Song and unite China.
+
+@4447
+One day Kublai Khan summoned Bayan, a general of both wisdom and valor.
+
+@4448
+Bayan, how do you judge the strength of Southern Song? To my eyes it is no longer to be feared.
+
+@4449
+With respect, I think Southern Song's strength is not to be taken lightly.
+
+@4450
+I hear the Song emperor only feasts, and Chancellor Jia Sidao fills his own pockets. Why fear such a country?
+
+@4451
+The emperor and the Chancellor are indeed a sorry sight. But the others, Wen Tianxiang, Zhang Shijie and the rest, I saw as splendid loyal retainers, though they are our enemies. While they live, we cannot rashly make a move.
+
+@4452
+I see. Then we must not let down our guard...
+
+@4453
+Uniting China is the cherished wish of my brother Mongke Khan, and of our ancestor Genghis Khan before him. However difficult, it is a goal that must be achieved.
+
+@4454
+Pray give me that task. I will surely meet your expectations.
+
+@4455
+Good, Bayan. I am counting on you.
+
+@4456
+Two great powers, Yuan and Southern Song, were about to clash on the vast stage of China.
+
+@4457
+Kublai Khan, who kept campaigning for his long-held wish of uniting China, finally achieved it in {027c}.
+
+@4458
+Great Khan, congratulations on uniting China.
+
+@4459
+Yes, our long-cherished wish has at last been fulfilled. I am deeply grateful to you all.
+
+@4460
+Great Khan, your achievement is no less than that of your ancestor Genghis Khan.
+
+@4461
+No, no. Compared with my grandfather, my deeds are small, very small.
+
+@4462
+In any case, winning the rich lands of southern China is a great blessing for our nation.
+
+@4463
+Yes. With this national strength, ruling all of Eurasia is no mere dream. Then I might stand shoulder to shoulder with my mighty grandfather.
+
+@4464
+By Kublai Khan's unification of China, the Yuan had come to combine the mighty army of the Mongols with the rich lands of China. Its power knew no limits and was about to spread over all of Eurasia.
+
+@4465
+Kublai Khan's politics, combat and wits have increased.
+
+@4466
+Bayan's combat has increased.
+
+@4467
+Since the 11th century, England had held Normandy and other lands in northern France. France tried to win them back, and the two countries had fought for many years.
+
+@4468
+King John of England lost to King Philip II of France and lost much of his territory on the European mainland.
+
+@4469
+Henry III succeeded John as King of England and awaited a chance to strike back at France.
+
+@4470
+I wish to win a victory over France while I am still alive...
+
+@4471
+Father, King Philip III of France is no foe to fear. If you lend me an army, I will even capture Paris.
+
+@4472
+Henry III's eldest son Edward had put down the rebellion of domestic lords such as Simon de Montfort and joined the Crusade, making his martial fame ring while still young.
+
+@4473
+Yes, you seem to have a gift from heaven. I entrust the whole army to you. Beat down hateful France!
+
+@4474
+Yes, thank you. I will surely restore glory to the English royal house.
+
+@4475
+Henry III, King of England, marched into France with the help of his eldest son Edward. He captured Paris and won back the lands lost in the days of King John.
+
+@4476
+Oh, our English army is sweeping Paris... The late King John must surely be pleased.
+
+@4477
+Paris is one of the richest cities in Europe. Our nation's strength will grow even greater.
+
+@4478
+Yes. Now England is the strongest nation in Europe.
+
+@4479
+England had grown from a small island nation into a strong power with vast lands. A further advance onto the continent, led by Prince Edward, was about to begin.
+
+@4480
+Edward I's combat has increased.
+
+@4481
+{021e0201}, a Muslim merchant has come to see you.
+
+@4482
+Lord {021e0201}, I am glad to see you in such good health.
+
+@4483
+{021e0201}, a bard has come to see you.
+
+@4484
+I am a bard who wanders from land to land. {021e0201}, it is an honor to meet you.
+
+@4484.1
+I am a bard who travels from land to land. {021e0201}, I hope I find you well.
+
+@4485
+Hmm. And what brings you here today?
+
+@4486
+The bell of Gion Shoja tolls... the sound of all things passing...
+
+@4486.1
+The proud do not endure... they are but a dream on a spring night...
+
+@4487
+Wh-what?! Who are you?
+
+@4488
+Oh, just a biwa priest passing by.
+
+@4488.1
+I am a biwa priest who wanders from land to land. I earn my bread chanting the Tale of the Heike.
+
+@4489
+Hmm, a suspicious fellow. What do you want?
+
+@4490
+I see you are short of men. I have come to recommend a general to you.
+
+@4491
+You seem to be short of men. Allow me to introduce you to a general.
+
+@4492
+But it cannot be done for nothing. I would be grateful for a gift of {0215} gold.
+
+@4493
+{026b0206} holds {02720206} gold. Pay {0215} gold to be introduced to a general?
+
+@4494
+Oh, gladly. I would like that.
+
+@4495
+Then let me introduce a general from {028c0201}, called {021e0201}.
+
+@4496
+Good. You have my thanks.
+
+@4497
+I hope I was of service.
+
+@4498
+{021e0201} has joined your ranks.
+
+@4499
+Kind of you, but no thank you.
+
+@4500
+I see...
+
+@4501
+The Muslim merchant went away.
+
+@4502
+The bard went away.
+
+@4503
+The biwa priest went away.
+
+@4504
+I have brought a lady with me today.
+
+@4505
+Ho ho ho. Today I have brought a lady with a certain story.
+
+@4506
+What? Tell me more.
+
+@4507
+This lady was the daughter of a noble house, but her family fell into ruin and she was left in want... I thought to ask that she be kept at your side, Lord {021e0201}, and so I brought her.
+
+@4507.1
+This lady is the daughter of a noble house, and her birth and talents are beyond reproach. How about it? Will you take her as your consort?
+
+@4508
+{021e0201}, many ladies outside the castle are stirred by your great deeds. This lady is one of them.
+
+@4508.1
+This lady is the daughter of a certain nobleman. In birth and in rank, I believe she is fit to be your consort, Lord {021e0201}.
+
+@4509
+This lady was the daughter of a noble house, but she lost her parents... I thought that if she were kept at your side, Lord {021e0201}, her future would be secure.
+
+@4509.1
+In truth, this girl served a person of very high rank, but she says she fled because she wished to serve you, {021e0201}. Will you not accept her?
+
+@4510
+Take her as your consort?
+
+@4511
+Oh, that is good to hear. Then let her greet you, Lord {021e0201}.
+
+@4512
+I am {0288021a}. I am unworthy, but I beg your kindness.
+
+@4512.1
+I am {0288021a}. To become your consort, Lord {021e0201}, is my fate and duty. I will fulfill it well.
+
+@4512.2
+This too must be the will of Allah. I beg your kindness.
+
+@4512.3
+I am {0288021a}.\p To become consort of {021e0201}, famed as a wise ruler... what happiness I never hoped for.
+
+@4512.4
+I am {0288021a}.\p To become the consort of one as wise as you, Lord {021e0201}... I am so happy.
+
+@4512.5
+Oh, to become the consort of such a strong man... {0288021a} is happy.
+
+@4512.6
+I am {0288021a}. To become your consort, Lord {021e0201}, is like a dream.
+
+@4512.7
+I am {0288021a}. I beg your kindness.
+
+@4513
+{0288021a} has become your consort.
+
+@4514
+{026b0206} seems to have a surplus of {0210}. If you are willing, I would like to buy some.
+
+@4515
+{026b0206} seems to have a surplus of {0210}. Shall I buy some?
+
+@4516
+Sell {0215} of {0210}?
+
+@4517
+Sold {0210} from {026b0206} for {0215} in gold.
+
+@4518
+Hmm. It was surplus, but we were rather shortchanged.
+
+@4519
+Oh, it was only surplus, yet he paid a very good price for it.
+
+@4520
+{021e0201}, I have heard rumors that the cities you rule still hide an undiscovered special product. If you like, shall I go and look for it?
+
+@4521
+I sense that a local specialty still lies buried in this land. Shall this priest find it?
+
+@4522
+Have them search for a specialty?
+
+@4523
+{0210}, a local specialty, was discovered in {026b0206}.
+
+@4524
+In truth, I see the shadow of death on the face of your retainer {021e0201}.
+
+@4525
+~
+
+@4526
+It would be no surprise if death came at any moment now.
+
+@4527
+How terrible... Hmm, is there no way to save {C5}?
+
+@4528
+I thought you would ask, and have brought this secret medicine.
+
+@4529
+What?! A secret medicine?
+
+@4530
+If {021e0201} drinks this, his life should be spared for some time.
+
+@4531
+Oh! You must let me have it!
+
+@4532
+But of course.
+
+@4533
+What?! {0215} gold?!! That is far too expensive!
+
+@4534
+What are you saying? It is to save someone as able as {021e0201}.
+
+@4535
+{0215} gold is surely not a sum you could not pay, with a little effort.
+
+@4536
+Grr, this fellow is taking advantage of me...
+
+@4537
+{026b0206} has {02720206} gold. Pay {0215} gold and buy the secret medicine?
+
+@4538
+Then please give this medicine to {021e0201}. It is sure to work.
+
+@4539
+{021e0201}'s lifespan has increased.
+
+@4540
+What? You would abandon {021e0201}? I understand. I will say no more.
+

@@ -1,0 +1,739 @@
+# CKW95.EXE menus, dialogs, string tables (tools/rsrc.py); "-" = keep (M685.99-177 = debug menu)
+M128.0	&File
+M128.1	&New
+M128.2	&Load
+M128.3	&Save
+M128.5	E&xit
+M128.6	E&nd Turn
+M128.7	&Go To
+M128.8	Ru&ler
+M128.9	&Capital
+M128.10	&Unmoved
+M128.11	&Map View
+M128.12	&Small Map
+M128.13	&Medium Map
+M128.14	&Own Territory
+M128.15	&All Territories
+M128.16	&Roads
+M128.17	&Units
+M128.18	L&ists
+M128.19	&Nations
+M128.20	&Cities
+M128.21	&Generals
+M128.22	Conso&rts
+M128.23	&Units
+M128.24	Cultural &Items
+M128.25	S&pecialties
+M128.26	Culture Top &10
+M128.28	C&hronicle
+M128.29	Pla&y Rating
+M128.30	&Power Top 5
+M128.31	&Vassals
+M128.32	&Generals
+M128.34	M&ove Map
+M128.35	&1st
+M128.36	&Set
+M128.37	&Move
+M128.38	&2nd
+M128.41	&3rd
+M128.44	&4th
+M128.47	&Toolbar
+M128.49	&Go To
+M128.50	Map &View
+M128.53	&Move Map
+M128.54	&Power-Up
+M128.55	S&ettings
+M128.56	Leave to Comp&uter
+M128.58	Show Scroll &Bars
+M128.60	&Close All Windows
+M128.62	&Music
+M128.63	&Auto
+M128.65	&Japan
+M128.66	&China
+M128.67	&Mongol
+M128.68	&India
+M128.69	I&slam
+M128.70	&Eastern Europe
+M128.71	&Western Europe
+M128.73	O&ff
+M128.74	&Sound Effects
+M128.75	&On
+M128.77	&Animation
+M128.80	Message Spee&d
+M128.81	&Fast
+M128.82	&Normal
+M128.83	&Slow
+M128.84	News of Other Nat&ions
+M128.85	&Detailed
+M128.86	&Brief
+M128.87	&Our Battles
+M128.88	&Watch
+M128.89	Ask &Each Time
+M128.90	Do &Not Watch
+M128.91	&Help
+M128.92	&Contents
+M128.93	&Search for Topic
+M128.94	&How to Use Help
+M128.96	Show &Tutorial
+M128.98	&About
+M315.2	&Wait
+M315.3	&Computer Control
+M315.5	&Soldier Numbers
+M315.6	Move R&ange
+M315.7	Attack &Range
+M315.8	&Info
+M315.9	&Unit List
+M315.10	&Battle Status
+M315.19	Auto
+M315.21	Japan
+M315.22	China
+M315.23	Mongol
+M315.24	India
+M315.25	Islam
+M315.26	Eastern Europe
+M315.27	Western Europe
+M315.29	Off
+M315.31	On
+M315.37	Fast
+M315.38	Normal
+M315.39	Slow
+M315.42	&Search for Topic
+M315.43	&How to Use Help
+M315.45	&About
+M765.82	&About
+D100.t	About Genghis Khan IV with Power-Up Kit
+D100.0	Close
+D100.3	Genghis Khan IV: Blue Wolf and White Doe
+D100.4	Copyright (C) KOEI Co., Ltd. 1998
+D100.5	Version 1.0
+D100.6	Power-Up Kit
+D130.t	Choose Players
+D130.0	Load
+D130.1	Start
+D130.2	Cancel
+D130.12	Choose the scenario and the rulers to play
+D130.10@	354,183,120,8
+D130.11@	354,191,121,64
+D637.3@	57,21,124,77
+D145.0	OK
+D153.0	Auto
+D153.1	Lord
+D153.2	Sell
+D153.3	Buy
+D153.4	Banish
+D153.5	Hire
+D153.6	Marry
+D153.7	Feast
+D153.8	Raze
+D153.9	Cede
+D153.11	General
+D153.12	Units
+D153.13	Road
+D153.14	Wall
+D153.15	<
+D153.16	Close
+D153.17	>
+D153.19	Draft
+D159.0	Ties
+D159.1	Cities
+D159.2	Gen.
+D159.3	Units
+D159.4	Children
+D160.2	Name
+D160.4	Origin
+D160.5	Culture
+D160.6	Father
+D160.7	Husb.
+D160.8	Wed for
+D160.9	yrs
+D160.17	New Face
+D172.3	Consort
+D172.2	Children
+D190.t	Envoy Unit
+D190.0	Sortie
+D190.1	Disband
+D190.8	Gold
+D191.t	Army Unit
+D191.2	Line Up
+D191.9	Food
+D191.10	Mor.
+D191.11	1st
+D191.12	2nd
+D191.13	3rd
+D191.14	4th
+D191.15	5th
+D191.1	Disb.
+D191.3	Gen.
+D192.t	Caravan Unit
+D193.t	Settler Unit
+D194.t	Mobile Unit
+D194.0	Order
+D194.1	Goal
+D194.2	Undo
+D194.10	Auto
+D196.t	Spy Unit
+D197.t	Transport Unit
+D198.t	Labor Unit
+D199.2	Repeat
+D212.t	Labor Unit
+D239.t	Choose Facility
+D239.@	177,137
+D239.0@	65,117,50,15
+D239.1@	121,117,50,15
+D239.2@	66,16,43,32
+D239.3@	5,5,50,127
+D239.4@	60,5,112,85
+D239.5@	66,53,102,33
+D239.6@	60,96,112,16
+D239.4	About
+D240.t	Lay Road
+D240.0	OK
+D240.1	Cancel
+D240.14	Choose the shape of the road
+D244.t	Labor
+D244.0	Move
+D244.1	Facility
+D244.2	Expand
+D255.t	Envoy
+D255.1	Ally
+D255.2	Marriage
+D255.3	Break
+D255.4	Threaten
+D255.5	Present
+D255.6	Joint
+D257.t	Haul
+D257.1	Supply
+D258.t	Spy
+D258.1	Win Over
+D258.2	Revolt
+D258.3	Rumor
+D258.4	Strife
+D258.5	Kill
+D258.6	Destroy
+D258.7	Confuse
+D259.t	Army
+D259.1	Attack
+D259.2	Plunder
+D260.t	Trade
+D260.1	Trade
+D261.t	Settle
+D261.1	Settle
+D262.t	Move
+D267.t	Create Army Unit
+D267.0	Maximum
+D267.1	Create
+D267.20	Inf.
+D267.21	Arch
+D267.22	Cav.
+D267.23	Navy
+D267.29	Men
+D267.30	Cost
+D267.31	Pol.
+D267.32	Cmb.
+D267.33	Wits
+D267.53	Total
+D267.54	Left
+D267.55	turns
+D267.56	Set the type and\nmen of each unit\nand the food
+D267.74	Type
+D267.79	Set All Types
+D269.t	Create Transport Unit
+D269.21	Set the gold and food for the transport unit
+D270.t	Create Envoy Unit
+D270.13	Set the gold for the envoy unit
+D271.t	Create Spy Unit
+D271.13	Set the gold for the spy unit
+D272.t	Create Settler Unit
+D272.21	Set the gold and food for the settler unit
+D273.t	Create Caravan Unit
+D273.12	Choose the goods for the caravan
+D274.t	Supply
+D274.20	Move gold and food from the transport unit
+D279.t	Medium Map
+D279.2	City
+D279.3	Road
+D279.4	Wall
+D279.5	Sea
+D279.7	Show
+D279.8	Region
+D292.0	Join
+D292.15	Choose the army units that join the battle
+D313.1	Gate
+D313.2	Defense
+D313.3	State
+D313.4	Burning
+D314.t	Turn
+D316.1	Back
+D317.3	Which one is the target?
+D347.t	Build Road
+D347.0	New
+D347.5	Show all roads
+D347.6	Finished ones in dark
+D347.8	Join a road already being built, or start a new one
+D382.t	Harvest
+D382.4	Autumn, the time of harvest.\nGenerals and men are paid.
+D382.5	Good
+D382.6	Poor
+D382.7	Average
+D401.1	E&xit
+D411.t	General
+D411.0	Talk
+D411.1	Leave
+D411.3	Origin    Ireland
+D412.t	Consort
+D412.3	12345678  Ireland
+D412.4	Affection
+D412.5	Listen
+D412.6	Gift
+D413.t	Choose Units
+D413.0	Select All
+D512.0	Auto
+D513.t	Recruit
+D513.2	Details
+D513.9	Age
+D513.0	Recruit
+D514.t	Banish
+D514.0	Banish
+D514.2	Details
+D514.5	Banish this person?
+D515.t	Marriage
+D515.0	Change
+D515.9	Choose the two to be married
+D515.14	Mom
+D516.t	Set Map Move
+D517.t	Prepare Feast
+D517.@	404,215
+D517.0@	334,175,46,15
+D517.1@	334,195,46,15
+D517.2@	386,195,13,15
+D517.3@	75,195,66,15
+D517.4@	177,28,18,67
+D517.5@	177,100,18,67
+D517.6@	45,5,126,90
+D517.7@	45,100,126,90
+D517.8@	202,5,126,90
+D517.9@	202,100,126,90
+D517.10@	334,26,65,37
+D517.11@	3,5,40,9
+D517.12@	3,100,40,10
+D517.13@	334,126,65,26
+D517.14@	341,34,19,12
+D517.15@	341,46,19,13
+D517.16@	334,85,41,10
+D517.17@	361,34,31,12
+D517.18@	361,46,31,13
+D517.19@	379,85,20,10
+D517.4	I\nn\n\n>>
+D517.5	O\nu\nt\n\n<<
+D517.11	Consort
+D517.12	General
+D517.13	Choose the\nguests of\nthe feast
+D517.14	Guest
+D517.15	Cost
+D517.16	City Gold
+D518.t	City on Auto
+D518.3	Off
+D518.4	Attack
+D518.5	Defend
+D518.6	Transport
+D518.7	Domestic
+D518.8	Target
+D518.11	Choose the policy
+D519.t	Prisoners
+D519.0	Free
+D519.1	Behead
+D519.2	Recruit
+D573.14	Type
+D573.31	Type
+D580.3	Build Wall
+D580.0	Facility
+D585.t	Present
+D585.1	None
+D585.2	Cultural Item
+D587.2	Value
+D587.3	Culture
+D646.3	Name
+D646.4	Nat.
+D646.5	Lord
+D646.6	Size
+D646.10	Men
+D646.11	Goods
+D646.12	Gen.
+D646.13	Wounded
+D646.7	Def.
+D647.1	Held
+D647.2	Income
+D647.3	Costs
+D647.7	--
+D649.11	Farm
+D649.12	Herd
+D649.13	Arms
+D649.14	Tact
+D649.15	Sail
+D649.16	Bld.
+D649.17	Lear
+D649.18	Arts
+D649.19	Med.
+D649.20	Crft
+D678.1	Attacks
+D678.2	Moves
+D678.5	Men
+D678.6	Attack
+D679.5	Loy.
+D683.t	Unit List
+D684.t	Battle Status
+D684.6	Soldiers
+D684.9	VS
+D684.10	Food
+D687.t	Create Mobile Unit
+D687.0	Clear the target of\nthe chosen general
+D687.6	Choose the generals and\nthe cities they move to
+D688.t	Facility
+D688.2	Culture
+D688.3	Draftees
+D689.t	Culture Level Top 10
+D690.10	No.
+D690.11	City
+D690.12	Culture Level
+D691.t	Choose Target City
+D694.t	Children
+D747.t	Education
+D748.t	Diplomacy
+D751.t	Show Tutorial
+D751.2	Show this dialog next time, too
+D751.4	Yesui
+D751.0	OK
+D755.7	Rank
+D755.2@	54,5,17,12
+D755.3@	54,17,17,12
+D755.4@	54,29,25,12
+D755.5@	54,41,25,12
+D755.6@	54,53,29,12
+D755.7@	54,65,17,12
+D755.8@	54,77,21,12
+D755.9@	108,77,29,12
+D755.10@	54,89,13,12
+D755.11@	108,89,25,12
+D755.12@	84,5,99,12
+D755.13@	84,29,99,12
+D755.14@	84,17,99,12
+D755.15@	84,41,99,12
+D755.16@	84,53,99,12
+D755.17@	84,65,99,12
+D755.18@	84,77,16,12
+D755.19@	140,77,16,12
+D755.20@	84,89,16,12
+D755.21@	140,89,20,12
+D755.8	Merit
+D755.9	Loyalty
+D755.11	Served
+D758.1@	54,5,28,13
+D758.2@	54,18,28,14
+D758.3@	54,32,29,12
+D758.4@	54,44,18,13
+D758.5@	90,44,29,13
+D758.6@	140,44,13,13
+D758.7@	58,68,25,15
+D758.8@	142,68,17,15
+D758.9@	96,68,33,15
+D758.10@	86,5,110,13
+D758.11@	86,18,110,14
+D758.12@	86,32,110,12
+D758.13@	74,44,12,13
+D758.14@	120,44,16,13
+D758.15@	154,44,28,13
+D758.16@	84,68,10,15
+D758.17@	130,68,10,15
+D758.18@	161,68,34,15
+D758.1	Nation
+D758.2	Ruler
+D347.5@	247,165,74,13
+D347.6@	247,178,97,13
+D764.4@	247,166,74,13
+D764.5@	247,179,98,13
+D758.3	Capital
+D758.6	Men
+D758.7	Friend
+D758.8	Ally
+D758.9	Marriage
+D762.t	Choose Target Nation
+D764.0	Stop building\nthe chosen road
+D825.t	Choose Face
+D825.0	Click a face to choose it
+D825.3	Previous
+D825.4	Next
+D825.5	OK
+D825.6	Cancel
+D826.t	Choose Troop Type
+D826.3	Click a type to choose it
+D826.4	Attack xx  Move xx  Attacks x
+D828.t	Create New Ruler
+D828.7	Type
+D828.13	Generals
+D829.3	Kublai Khan
+D829.12	Auto Stats
+D829.41	Reset Bonus
+D830.3	Delete
+D830.4	Prince
+D830.6	Change Stats
+D831.t	Dialog
+D831.2	Please enter the XXX name
+D832.t	Change Consort
+D832.5	Set the consort's name and face
+D832.7	(up to 16 letters)
+D833.t	Points Earned
+D833.0	OK
+D833.1	Portugal
+D833.3	Score of Alfonso X
+D833.4	Your Points
+D833.5	Culture Points
+D833.6	Growth Points
+D833.7	Bonus Points
+D833.8	Clear Points
+D834.4	Power
+D834.5	Title
+D834.7	Great
+D835.t	Chronicle
+D835.0	Save as Text
+D840.8	Prev
+D840.9	Next
+D849.t	Choose Scenario
+D849.1	1234567891ABC
+D849.1@	10,175,130,10
+D849.2@	10,190,130,10
+D849.3@	155,175,130,10
+D849.4@	155,190,130,10
+D849.8@	5,165,138,40
+D849.9@	150,165,140,40
+D849.8	Original Scenarios
+D849.9	New Scenarios
+D851.3	World
+D851.4	Nation
+D851.5	Wars
+D851.6	Culture
+D851.7	Rulers
+D854.t	Power Top 5
+D30721.t	New
+D30721.0	&New 
+D30721.3	Cancel
+S128	Genghis Khan IV with Power-Up Kit\n\n\n\n\n\n
+S221	Era
+S222	Land
+S223	Price
+S312	\nEnd Turn
+S765	Genghis Khan IV with Power-Up Kit Trial Version\n\n\n\n\n\n
+S32776	\nUnits
+S32804	\nMedium Map
+S32809	\nOwn Territory
+S32810	\nAll Territories
+S32811	\nSmall Map
+S32823	\nUnit List
+S32824	\nComputer Control
+S32864	\nMove Map 1
+S32865	\nMove Map 2
+S32866	\nMove Map 3
+S32867	\nMove Map 4
+S32868	\nNations
+S32869	\nCities
+S32870	\nGenerals
+S32871	\nCultural Items
+S32872	\nSpecialties
+S32873	\nVassal Generals
+S32874	\nVassal Units
+S32882	\nUnmoved Units
+S32883	\nRuler
+S32884	\nCapital
+S32938	\nRally
+S32939	\nConfuse
+S32940	\nWin Over
+S32941	\nRegroup
+S32942	\nRetreat
+S32943	\nAmbush
+S32944	\nGate
+S32946	\nWait
+S32948	\nActing Unit
+S32949	\nSoldier Numbers
+S32950	\nMove Range
+S32951	\nAttack Range
+S32972	\nBattle Status
+S32979	\nRoads
+S33023	\nConsorts
+S33026	\nUnits
+S33035	\nChronicle
+S33037	\nPlay Rating
+S61440	Open
+S61441	Save As
+S61442	All Files (*.*)
+S61443	Untitled
+S61446	an unnamed file
+S61457	&Hide
+S61472	No error message is available.
+S61473	An unsupported operation was attempted.
+S61474	A required resource was unavailable.
+S61475	Out of memory.
+S61476	An unknown error has occurred.
+S61696	Invalid filename.
+S61697	Failed to open document.
+S61698	Failed to save document.
+S61699	Save changes to %1?
+S61700	Failed to create empty document.
+S61701	The file is too large to open.
+S61702	Could not start print job.
+S61703	Failed to launch help.
+S61704	Internal application error.
+S61705	Command failed.
+S61706	Insufficient memory to perform operation.
+S61707	System registry entries have been removed and the INI file (if any) was deleted.
+S61708	Not all of the system registry entries (or INI file) were removed.
+S61709	This program requires the file %s, which was not found on this system.
+S61710	This program is linked to the missing export %s in the file %s. This machine may have an incompatible version of %s.
+S61712	Please enter an integer.
+S61713	Please enter a number.
+S61714	Please enter an integer between %1 and %2.
+S61715	Please enter a number between %1 and %2.
+S61716	Please enter no more than %1 characters.
+S61717	Please select a button.
+S61718	Please enter an integer between 0 and 255.
+S61719	Please enter a positive integer.
+S61720	Please enter a date and/or time.
+S61721	Please enter a currency.
+S61728	Unexpected file format.
+S61729	%1\nCannot find this file.\nPlease verify that the correct path and file name are given.
+S61730	Destination disk drive is full.
+S61731	Unable to read from %1, it is opened by someone else.
+S61732	Unable to write to %1, it is read-only or opened by someone else.
+S61733	An unexpected error occurred while reading %1.
+S61734	An unexpected error occurred while writing %1.
+S61836	Unable to read write-only property.
+S61837	Unable to write read-only property.
+S61840	Unable to load mail system support.
+S61841	Mail system DLL is invalid.
+S61842	Send Mail failed to send message.
+S61856	No error occurred.
+S61857	An unknown error occurred while accessing %1.
+S61858	%1 was not found.
+S61859	%1 contains an invalid path.
+S61860	%1 could not be opened because there are too many open files.
+S61861	Access to %1 was denied.
+S61862	An invalid file handle was associated with %1.
+S61864	%1 could not be created because the directory is full.
+S61865	Seek failed on %1
+S61866	A hardware I/O error was reported while accessing %1.
+S61867	A sharing violation occurred while accessing %1.
+S61868	A locking violation occurred while accessing %1.
+S61869	Disk full while accessing %1.
+S61870	An attempt was made to access %1 past its end.
+S61874	An attempt was made to write to the reading %1.
+S61876	An attempt was made to read from the writing %1.
+S61877	%1 has a bad format.
+S61878	%1 contained an unexpected object.
+S61879	%1 contains an incorrect schema.
+S61888	pixels
+M685.99	-
+M685.100	-
+M685.101	-
+M685.102	-
+M685.103	-
+M685.104	-
+M685.105	-
+M685.106	-
+M685.107	-
+M685.108	-
+M685.109	-
+M685.110	-
+M685.111	-
+M685.112	-
+M685.113	-
+M685.114	-
+M685.115	-
+M685.116	-
+M685.117	-
+M685.118	-
+M685.119	-
+M685.120	-
+M685.121	-
+M685.122	-
+M685.123	-
+M685.124	-
+M685.125	-
+M685.126	-
+M685.127	-
+M685.128	-
+M685.129	-
+M685.130	-
+M685.131	-
+M685.132	-
+M685.133	-
+M685.134	-
+M685.135	-
+M685.136	-
+M685.137	-
+M685.138	-
+M685.139	-
+M685.140	-
+M685.141	-
+M685.142	-
+M685.143	-
+M685.144	-
+M685.145	-
+M685.146	-
+M685.147	-
+M685.148	-
+M685.149	-
+M685.150	-
+M685.151	-
+M685.152	-
+M685.153	-
+M685.154	-
+M685.155	-
+M685.156	-
+M685.157	-
+M685.158	-
+M685.159	-
+M685.160	-
+M685.161	-
+M685.162	-
+M685.163	-
+M685.164	-
+M685.165	-
+M685.166	-
+M685.167	-
+M685.168	-
+M685.169	-
+M685.170	-
+M685.171	-
+M685.172	-
+M685.173	-
+M685.174	-
+M685.175	-
+M685.176	-
+M685.177	-
+D153.10	Nation
+D155.3	<
+D160.2@	50,5,22,14
+D160.3	Nat.
+D160.3@	50,18,22,13
+D160.4@	52,32,46,13
+D160.5@	52,45,46,13
+D160.6@	49,58,25,13
+D160.7@	49,71,25,14
+D160.8@	52,85,40,13
+D274.0	Supply
+D309.0	OK
+D309.9@	2,53,18,25
+D309.10@	2,15,18,25
+D515.2	Marry
+D576.1	Marry
+D576.3	Threat
+D576.4	Gift
+D684.2	Nation
+D755.3	City
+D755.4	Nation
+D758.4	City
+D758.5	General
+D828.3	Nation
+D828.5	Capital
+D828.12	Ruler
+D834.1	Nation
+D834.8@	84,5,111,13
+D834.9@	84,20,111,14

@@ -1,0 +1,15 @@
+EXPORTS
+ DSoundClose = KOEIDSNJ.DSoundClose @1
+ DSoundGetFrequency = KOEIDSNJ.DSoundGetFrequency @2
+ DSoundGetPan = KOEIDSNJ.DSoundGetPan @3
+ DSoundGetVolume = KOEIDSNJ.DSoundGetVolume @4
+ DSoundInitialize = KOEIDSNJ.DSoundInitialize @5
+ DSoundIsPlaying = KOEIDSNJ.DSoundIsPlaying @6
+ DSoundOpen = KOEIDSNJ.DSoundOpen @7
+ DSoundOpenMem = KOEIDSNJ.DSoundOpenMem @8
+ DSoundPlay = KOEIDSNJ.DSoundPlay @9
+ DSoundSetFrequency = KOEIDSNJ.DSoundSetFrequency @10
+ DSoundSetPan = KOEIDSNJ.DSoundSetPan @11
+ DSoundSetVolume = KOEIDSNJ.DSoundSetVolume @12
+ DSoundStop = KOEIDSNJ.DSoundStop @13
+ DSoundTerminate = KOEIDSNJ.DSoundTerminate @14

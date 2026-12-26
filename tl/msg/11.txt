@@ -1,0 +1,663 @@
+@11000
+me
+
+@11000.1
+me
+
+@11000.2
+I
+
+@11000.3
+I
+
+@11000.4
+I
+
+@11000.5
+me
+
+@11000.6
+I
+
+@11000.7
+me
+
+@11000.8
+me
+
+@11001
+In {026b0206}, {0258020b}...
+
+@11002
+Oh, {C6}, so this is where you were.
+
+@11002.1
+Oh, {C6}, so this is where you were.
+
+@11003
+{C5}, what is it? Why the hurry?
+
+@11003.1
+{C5}, what is it? Why the hurry?
+
+@11004
+Terrible news! A d-demon has appeared in our lands!
+
+@11004.1
+Terrible news. A d-demon has appeared in our lands!
+
+@11005
+~
+
+@11006
+A fisherman found it washed up on a beach, together with the wreck of a ship.
+
+@11006.1
+A fisherman found it washed up on a beach, together with the wreck of a ship.
+
+@11007
+A-And what has become of this demon now?
+
+@11007.1
+A-And what has become of this demon now?
+
+@11008
+For the time being I had it carried to the mansion.
+
+@11008.1
+For the time being I had it carried to the mansion.
+
+@11009
+Good, I shall go and see it, too. Please show me the way to the mansion!
+
+@11009.1
+Good, I shall go and see it, too. Show me the way to the mansion!
+
+@11010
+Yes!
+
+@11011
+{C6}, this is the demon.
+
+@11011.1
+{C6}, this is the demon.
+
+@11012
+Hmm, how very strange... Is it really a demon?
+
+@11013
+With looks as weird as these, it can only be a demon.
+
+@11013.1
+With looks as weird as these, it can only be a demon.
+
+@11014
+Hmm......
+
+@11015
+Hm, what is it, {C5}?
+
+@11015.1
+Hm, what is it, {C5}?
+
+@11016
+{C6}, this is not a demon.
+
+@11016.1
+With all respect, {C6}, this is not a demon.
+
+@11017
+What? Then what in the world is it?
+
+@11017.1
+What? Then what in the world is it?
+
+@11018
+I have seen this in old writings. It is...
+
+@11018.1
+I have seen this in old writings. It is...
+
+@11019
+It is...?
+
+@11020
+A tengu...
+
+@11020.1
+What they call a tengu...
+
+@11021
+A tengu...
+
+@11022
+With a nose as long as this, it must be a tengu.
+
+@11022.1
+With a nose as long as this, it must be a tengu.
+
+@11023
+......Uh, uhh...
+
+@11024
+Oh!! It has woken up!
+
+@11025
+Ahh... Uhh...
+
+@11026
+Hmm, it seems to be very weak.
+
+@11027
+{C6}, what shall we do with this demon or tengu? Drive it out of our lands at once?
+
+@11027.1
+{C6}, what shall we do with this demon or tengu? Shall we drive it out of our lands at once?
+
+@11028
+Hmm... What are we to do?
+
+@11029
+Drive the man out of your lands?
+
+@11030
+We cannot keep such a suspicious creature in our lands. Let us drive it out at once.
+
+@11030.1
+We cannot keep such a suspicious creature in our lands. Drive it out at once.
+
+@11031
+Yes!
+
+@11032
+The man has left.
+
+@11033
+No, let us wait and see for a while. It does not seem to mean us any harm.
+
+@11033.1
+No, let us wait and see for a while. It does not seem to mean us any harm.
+
+@11034
+Yes!
+
+@11035
+After a while... Thanks to devoted nursing, the man recovered completely.
+
+@11036
+You seem to be quite well again.
+
+@11037
+Yes, and it is all thanks to you, Lord {021e0201}.
+
+@11038
+Yes, and before we knew it you had even learned to speak.
+
+@11039
+......
+
+@11040
+But it seems that you still cannot remember even your own name.
+
+@11041
+No.
+
+@11042
+Very well, then I shall give you a name. Your name is......
+
+@11043
+{021e0201}?
+
+@11044
+Yes. {021e0202}, you may stay with me for a while.
+
+@11045
+Yes, thank you very much.
+
+@11046
+{021e0201} has joined your ranks.
+
+@11047
+One day in {0258020b}, {021e0201} asked for an audience with the ruler, {021e0202}.
+
+@11048
+{C6}, do you know that in Europe they have something called jousting?
+
+@11048.1
+{C6}, do you know that in Europe they have something called jousting?
+
+@11049
+Jousting?
+
+@11050
+It is a kind of military training. Horsemen fight mock battles to polish their skills for war.
+
+@11050.1
+It is a kind of military training. Horsemen fight mock battles to polish their skills for war.
+
+@11051
+Oh.
+
+@11052
+It is held before a great crowd, and the winner is given honor and prize money.
+
+@11052.1
+It is held before a great crowd, and the winner is given honor and prize money.
+
+@11053
+What do you say to holding such a joust in our nation, too?
+
+@11053.1
+What would you say to holding such a joust in our nation, too?
+
+@11054
+Hmm, but how much would it cost?
+
+@11054.1
+Hmm, but how much would it cost?
+
+@11055
+It would take about 5000 gold. What do you say?
+
+@11055.1
+It would take about 5000 gold. What shall we do?
+
+@11056
+{026b0206} has {02720206} gold.\nPay 5000 gold and hold the joust?
+
+@11057
+We cannot afford to spend gold on such a thing.
+
+@11057.1
+We cannot afford to spend gold on such a thing.
+
+@11058
+I see... What a pity.
+
+@11058.1
+Is that so. What a pity.
+
+@11059
+It sounds interesting. Then I leave the preparations to you.
+
+@11059.1
+It sounds interesting. Then you shall make the preparations.
+
+@11060
+Yes!
+
+@11061
+A few days later......
+
+@11062
+In {026b0206} the joust was held before a great crowd.
+
+@11063
+Take that!!
+
+@11064
+Not yet!!
+
+@11065
+Yes, yes, everyone is having a fine time.
+
+@11066
+It was the right thing to hold a joust in our nation, too.
+
+@11067
+Well, well, what a very poor joust this is.
+
+@11068
+Hm! And who are you?
+
+@11069
+Just a traveler. But with contests of this level, the crowd must be disappointed, too.
+
+@11070
+What! Do you mean to insult the joust that I am holding?
+
+@11071
+Heh... Lord {021e0201}, to please the crowd, why not enter the contest yourself?
+
+@11072
+What!?
+
+@11073
+I shall be your opponent. What do you say?
+
+@11074
+Grr, after words like those I cannot refuse the challenge. Make ready at once!
+
+@11075
+And so {021e0201} and the traveler were to fight each other in the joust.
+
+@11076
+Take that!
+
+@11077
+Hah!!
+
+@11078
+(Hmm, this man is quite good.)
+
+@11078.1
+(Th-This man is strong! I am no match for him!)
+
+@11079
+Oh... You have quite some skill, Lord {021e0201}.
+
+@11079.1
+Hahaha... You cannot beat me with the lance like that.
+
+@11080
+(Pant, pant)......
+
+@11081
+Heh... That much should satisfy the crowd.
+
+@11082
+With the ruler taking part in person, the joust was a great success.
+
+@11083
+But to let a man like me talk you into it, and really accept the challenge...
+
+@11084
+You are an interesting man, Lord {021e0201}.
+
+@11085
+What do you say, Lord {021e0201}? Will you not take me into your service?
+
+@11086
+To ask to join us just like that! What an abrupt man. But he looks skilled.
+
+@11086.1
+To ask to join us just like that! What an abrupt man. But he does look skilled.
+
+@11087
+{C6}, what will you do? Take this man into service?
+
+@11087.1
+{C6}, what will you do? Shall we take this man into service?
+
+@11088
+Take the traveler into your service?
+
+@11089
+I would be glad to have a man of your valor among my retainers. By the way, what is your name?
+
+@11090
+My name is......
+
+@11091
+Oh, so you are called {021e0201}.
+
+@11092
+{021e0201}, use your strength to the full for the sake of my supremacy.
+
+@11093
+Thank you. I shall help you with my valor, Lord {021e0201}.
+
+@11094
+{021e0201} has joined your ranks.
+
+@11095
+Our nation has no need of an insolent fellow like you. Be off with you.
+
+@11096
+It seems that I have taken the jest a little too far. Then I shall take my leave.
+
+@11097
+The man has left.
+
+@11098
+One day a man came to {0258020b} to offer his service, and called on its ruler, {021e0201}.
+
+@11099
+Lord {021e0201}, thank you for granting me an audience today.
+
+@11100
+Hm, I hear that you have come to offer us your service today.
+
+@11101
+Yes.
+
+@11102
+By the way, are you from a noble family?
+
+@11103
+No.
+
+@11104
+Then do you perhaps have the recommendation of someone of influence?
+
+@11105
+No, I have nothing of the kind.
+
+@11106
+Hm, I am sorry, but in our nation we cannot take into service a man like you, of whom nobody knows where he comes from.
+
+@11107
+Be off with you.
+
+@11108
+......
+
+@11109
+How can this be? They do not even test my ability, but turn me away just because of my birth.
+
+@11110
+So this nation, too, is not worthy of my talents.
+
+@11111
+I hear that in {02900206} there is a nation called {0258020b}. What might that one be like?
+
+@11112
+A few days later......
+
+@11113
+{C6}, a man has come to offer us his service. What shall we do?
+
+@11113.1
+{C6}, a man has come to offer us his service. What shall we do?
+
+@11114
+Well, I may as well see him.
+
+@11115
+Lord {021e0201}, I have come today to offer you my service.
+
+@11116
+Yes, but why offer it to a small nation like ours?
+
+@11117
+To raise a young nation into a power that rivals the great ones, that, I believe, is the proper use for my wits.
+
+@11118
+Hmm.
+
+@11119
+He seems to be quite an ambitious man. {C6}, what will you do? Take this man into service?
+
+@11119.1
+He seems to be quite an ambitious man. {C6}, what will you do? Shall we take this man into service?
+
+@11120
+Take this man into your service?
+
+@11121
+Interesting. I have been waiting for a man like you. What is your name?
+
+@11122
+My name is......
+
+@11123
+Oh, so you are called {021e0201}.
+
+@11124
+{021e0201}, use your strength to the full for the sake of my supremacy.
+
+@11125
+Thank you... very much...
+
+@11126
+I, {021e0201}, shall use every stratagem I know to make you king of the world, Lord {021e0202}.
+
+@11127
+{021e0201} has joined your ranks.
+
+@11128
+Thank you, but our country has no shortage of talent. Please withdraw.
+
+@11129
+I see... So this nation, too, was not worthy of me.
+
+@11130
+The man has left.
+
+@11131
+One day in {0258020b}, {021e0201} asked for an audience with the ruler, {021e0202}.
+
+@11132
+{C5}, what brings you here today?
+
+@11132.1
+{C5}, what brings you here today?
+
+@11133
+It is nothing much, but I thought it might be better to let you know of it, {C6}.
+
+@11133.1
+It is nothing much, but I thought it might be better to let you know of it, {C6}.
+
+@11134
+Hm.
+
+@11135
+The truth is, a foreigner has been found collapsed by the road in our lands.
+
+@11135.1
+The truth is, a foreigner has been found collapsed by the road in our lands.
+
+@11136
+What! And how is he?
+
+@11137
+We carried him into the castle, but he is still unconscious.
+
+@11137.1
+We carried him into the castle, but he is still unconscious.
+
+@11138
+A foreigner? How interesting. I shall go and see him, too.
+
+@11139
+Yes, then let me show you the way.
+
+@11139.1
+Yes, then let me show you the way.
+
+@11140
+{C6}, this is the man I spoke of.
+
+@11140.1
+{C6}, this is the man I spoke of.
+
+@11141
+Yes.
+
+@11142
+......
+
+@11143
+Uuh!
+
+@11144
+Oh, he seems to have come to.
+
+@11145
+Uhh, where am I......
+
+@11146
+This is {026b0206}. I hear that you strayed into our lands and collapsed.
+
+@11147
+Uhh, I cannot remember anything......
+
+@11148
+It seems that he has lost his memory.
+
+@11149
+Lord {021e0201}, why not take care of this man for a while, until he is better?
+
+@11150
+Indeed.
+
+@11151
+But, {C6}, we do not know who this man is... He may even be a spy of another nation.
+
+@11151.1
+But, {C6}, we do not know who this man is... He may even be a spy of another nation.
+
+@11152
+Hmm, that is possible, too.
+
+@11153
+Take care of the man for a while?
+
+@11154
+No, we may not know who he is, but it would be against all humanity to abandon an injured man.
+
+@11155
+We shall nurse him until he recovers.
+
+@11156
+Yes!
+
+@11157
+And after a while......
+
+@11158
+Thanks to devoted nursing, the man recovered completely.
+
+@11159
+You seem to be quite well again.
+
+@11160
+Yes, and it is all thanks to you, Lord {021e0201}.
+
+@11161
+Yes. By the way, has your memory not come back yet?
+
+@11162
+No... But I have at least been able to remember my name.
+
+@11163
+Oh, you remember your name? What is it?
+
+@11164
+My name is......
+
+@11165
+I see, so you are called {021e0201}.
+
+@11166
+{021e0202}, it must be fate that we have met like this. Will you not serve me?
+
+@11167
+I had been hoping that you would let me do just that, to repay your kindness.
+
+@11168
+Yes. I look forward to your great deeds.
+
+@11169
+{021e0201} has joined your ranks.
+
+@11170
+I feel sorry for you, but I cannot keep a suspicious man like you in our nation.
+
+@11171
+We will treat your wounds for the time being. Then be off with you.
+
+@11172
+The man has left.
+

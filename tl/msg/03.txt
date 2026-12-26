@@ -1,0 +1,1833 @@
+@3000
+I
+
+@3000.1
+I
+
+@3000.2
+I
+
+@3000.3
+I
+
+@3000.4
+I
+
+@3001
+~
+
+@3001.1
+~
+
+@3001.2
+~
+
+@3001.3
+~
+
+@3002
+we
+
+@3002.1
+we
+
+@3002.2
+we
+
+@3003
+you
+
+@3003.1
+you
+
+@3003.2
+you
+
+@3004
+Men
+
+@3004.1
+Men
+
+@3004.2
+Everyone
+
+@3005
+Unfilial wretch
+
+@3005.1
+Traitor
+
+@3006
+Oh
+
+@3006.1
+Ah
+
+@3007
+~
+
+@3007.1
+~
+
+@3007.2
+~
+
+@3008
+~
+
+@3008.1
+~
+
+@3008.2
+~
+
+@3009
+~
+
+@3009.1
+~
+
+@3011
+~
+
+@3011.1
+~
+
+@3012
+~
+
+@3012.1
+~
+
+@3013
+~
+
+@3013.1
+~
+
+@3014
+~
+
+@3014.1
+~
+
+@3015
+~
+
+@3015.1
+~
+
+@3015.2
+~
+
+@3016
+I
+
+@3016.1
+me
+
+@3016.2
+me
+
+@3016.3
+me
+
+@3017
+{021e0201} has raided the {0210} of {02850202}, led by {021e0202}.
+
+@3018
+{021e0201} has raided a caravan of {0258020b}.
+
+@3019
+The {0210} led by {021e0201} was attacked by the army of {02850202} led by {021e0202}.
+
+@3020
+Our caravan was raided by the army of {02850201}, led by {021e0201}.
+
+@3021
+Damn! They got away!
+
+@3021.1
+Damn! Those cowards run fast.
+
+@3021.2
+Damn! They escaped!
+
+@3022
+That was a narrow escape.
+
+@3022.1
+Close call, that was close...
+
+@3022.2
+No one will get in our way!
+
+@3023
+Raiding caravans... what a despicable fellow.
+
+@3023.1
+They raided a caravan?! Curse {02850202}, how vile!
+
+@3024
+...Attack!
+
+@3024.1
+...Go!
+
+@3024.2
+...Charge!
+
+@3025
+...Fall back!
+
+@3025.1
+...Run!
+
+@3025.2
+...Curse you!
+
+@3026
+{C4}, think no ill of me. To survive, I have no other choice!
+
+@3026.1
+We are of one clan, but this is the way of an age of war... Charge!
+
+@3027
+Get them!
+
+@3028
+Seize every last piece of cargo! Let them learn the terror of the Mongol army!
+
+@3028.1
+{C3004}, attack! Take everything of value!
+
+@3028.2
+{C173} They are carrying plenty of supplies... {C3027}
+
+@3028.3
+In this age of endless strife, we cannot pick our means. {C3004}, go!
+
+@3029
+{C4}! Playing the bandit! Have you no shame?
+
+@3029.1
+Stooping to banditry... {021e0202} is a disgrace!
+
+@3030
+my lord
+
+@3030.1
+Your Majesty
+
+@3031
+Our {02850201}'s
+
+@3031.1
+Entrusted by {C3030},
+
+@3032
+No! Lives must not be wasted. {C3004}, run!
+
+@3032.1
+You dare do this, knowing that I am {021e0201} of {02850201}?! You will regret it later!
+
+@3032.2
+Aaah! Bandits! {C3004}, run!
+
+@3032.3
+{C3031} precious goods... Curse you, {021e0202}...
+
+@3033
+We serve different countries. Kin or not, I will show no mercy.
+
+@3033.1
+Personal feelings have no place in a mission. {C4}, forgive me!
+
+@3034
+Attack! Leave not a single blade of grass where we have passed!
+
+@3034.1
+Building a heathen structure right under our noses is unforgivable! {C3004}, attack!
+
+@3034.2
+I feel uneasy attacking the defenseless, but... Think no ill of me, {021e0202}!
+
+@3034.3
+{C173} That {021e0202} is working without a care... {C3027}
+
+@3034.4
+They are so absorbed in the work that their defenses are bare. {C3004}, attack!
+
+@3035
+{C3005}! To sink so low... It grieves me.
+
+@3035.1
+To attack the defenseless... And am I not of your own clan? How cold-blooded can you be?!
+
+@3036
+Curse you, {021e0202}... interfering with us...
+
+@3036.1
+I will not give up! Once I take on a mission, I see it through.
+
+@3036.2
+Attacking the defenseless like us... {021e0202} is a coward!
+
+@3037
+The caravan was raided by {02850202}?! What were the guards doing?
+
+@3037.1
+The caravan was attacked and the trade goods taken... Curse {02850202}, how cowardly!
+
+@3038
+The {02850201} {0210} led by {021e0201} attacked {026b0206} of {02920206}.
+
+@3039
+{026b0206} was attacked by the {02850201} {0210} led by {021e0201}.
+
+@3040
+You must join the war too, {C7}. Lead your troops into battle.
+
+@3041
+{021e0201} of {02850201} has asked for support. Choose the armies to send into the battle.
+
+@3042
+If the request comes from our ally {02850202}, there is no reason to refuse. I will show you the strength of my soldiers.
+
+@3043
+The request comes from our ally {02850202}, but our country has its own circumstances... Please excuse us this time.
+
+@3044
+Our country is also allied with {02850203}. We cannot accept that request.
+
+@3045
+{021e0202} of {02850202} joins the battle in support of {021e0201}.
+
+@3046
+{026b0206} was an empty city.
+
+@3047
+{026b0206} had no provisions in store.
+
+@3048
+{026b0206} had no soldiers.
+
+@3049
+{026b0206} had no money to raise an army.
+
+@3050
+{02850201}'s total strength is {0215}. Will you hold out in {02860202}?
+
+@3051
+Watch the battle?
+
+@3052
+Here I come, {021e0202}!
+
+@3052.1
+{C3004}, charge!
+
+@3052.2
+{C3004}, attack!
+
+@3053
+So you came, {021e0202}!
+
+@3053.1
+A worthy opponent!
+
+@3054
+I am Richard the Lionheart! Curse your ill fortune!
+
+@3054.1
+Hear me! I am {021e0201} of {02850201}! Come, face me in fair combat!
+
+@3054.2
+None who defy the Great Khan shall live! Die!
+
+@3054.3
+This is truly a holy war! God is with us! Do not fear the army of {02850202}!
+
+@3054.4
+The Franks are nothing to fear. We will crush them easily!
+
+@3054.5
+{C3004}, believe in me! Believe, and you will have God's protection! Do not fear {021e0202}!
+
+@3054.6
+I take the one I see there to be {021e0202}! {021e0201} asks for the honor of a match!
+
+@3054.7
+{C3004}! Cut down as many foes as you can and win your rewards!
+
+@3054.8
+{C3004}! Win glory, and your reward is yours to name! Go and run wild!
+
+@3054.9
+{021e0202}! I, {021e0201}, will crush that army of yours in one blow!
+
+@3054.10
+{C3004}! Smash the army of {021e0202} utterly!
+
+@3055
+You dare challenge Philip Augustus? Regret your folly in the next world!
+
+@3055.1
+I am Robin, the noble outlaw of Sherwood! Come at me, if you trust in your skill!
+
+@3055.2
+I am {021e0201} of {02850201}! Let any who dare step forward!
+
+@3055.3
+Just what I wished for! I, {021e0201}, will face you.
+
+@3055.4
+Just what I wished for! I, {021e0201}, will face you.
+
+@3055.5
+Oh, that is the famed general {021e0202}! {C3004}, defeat him and make your name!
+
+@3055.6
+What are you saying, {021e0202}? I will cut you down!
+
+@3055.7
+Boasting! You will howl for mercy later, {021e0202}!
+
+@3055.8
+{C173} You make me laugh. I will hear no whining. Attack!
+
+@3055.9
+It seems {021e0202} does not know our strength. Let us teach it to him the hard way!
+
+@3056
+Is there no one here to face me?
+
+@3056.1
+Is there not one brave man in this city? How dull!
+
+@3056.2
+What? They gave up the castle without a fight... How dull...
+
+@3057
+The enemy seems to have lost the will to fight for lack of food.
+
+@3057.1
+The enemy seems to have no food and to have lost heart. How dull...
+
+@3057.2
+Hunger seems to have wrecked the castle. There cannot be a single man left who can fight! How dull...
+
+@3058
+In {0211}, the army of {021e0201} attacked the {02850202} {0210} led by {021e0202}.
+
+@3059
+In {0211}, the army of {021e0202} was attacked by the {02850201} {0210} led by {021e0201}.
+
+@3060
+In {0212}, {021e0201} ({02850201} {0210}) and {021e0202} ({02850202} {0211}) seem to be fighting.
+
+@3061
+Out of provisions... I cannot move any more.
+
+@3061.1
+Our food is gone... The men are fleeing... The war is over.
+
+@3061.2
+We cannot fight with starving men. It is bitter, but we retreat.
+
+@3062
+{021e0201} of {02850201} shook off the pursuit of {02850202}.
+
+@3063
+{021e0201} of {02850201} was captured by {02850202}.
+
+@3064
+{021e0201} of {02850201} withdrew from {026b0206}.
+
+@3065
+{021e0201} of the {02850201} army failed to retreat from {026b0206} and was captured by the {02850202} army.
+
+@3066
+With the surrender of {026b0206}, {021e0201} of {02850201} was let go.
+
+@3067
+{021e0201} of {02850201} escaped from {026b0206}.
+
+@3068
+{021e0201} of {02850201} failed to escape from {026b0206} and was captured by the {02850202} army.
+
+@3069
+{021e0201}'s {0210} rose to {0211}.
+
+@3070
+{021e0201} learned "{0210}".
+
+@3071
+The army led by {021e0201} of {02850201} was wiped out.
+
+@3072
+The {02850201} army led by {021e0201} was wiped out.
+
+@3073
+The army led by {021e0201} was wiped out.
+
+@3074
+{021e0201} of {02850201} retreated from the battlefield.
+
+@3075
+The battle ended in a draw.
+
+@3076
+The 1st unit of the {02850201} army led by {021e0201} was wiped out.
+
+@3077
+The 1st unit led by {021e0201} was wiped out.
+
+@3078
+The mansion in {026b0206} was destroyed.
+
+@3078.1
+The palace in {026b0206} was destroyed.
+
+@3079
+{021e0201} of {02850201} was assassinated.
+
+@3080
+{021e0201} was assassinated.
+
+@3081
+{021e0201} of {02850201} was assassinated.
+
+@3082
+Our food will not last long. We must settle this quickly...
+
+@3083
+The men's morale is falling. We must rally them...
+
+@3084
+Our victory is all but certain. Finish it in one blow!
+
+@3084.1
+The enemy is at his last gasp. Press the attack!
+
+@3084.2
+Victory is near, but do not let your guard down!
+
+@3085
+The city is about to fall. Attack all at once!
+
+@3085.1
+The enemy inside is nothing to fear. Attack without hesitation!
+
+@3085.2
+One more push and it falls. Stay alert to the end!
+
+@3086
+The enemy is out of breath. Cut through the swarm!
+
+@3086.1
+Taking our castle is a hundred years too early for them. Counterattack with everything!
+
+@3086.2
+Make them regret attacking us. Begin the counterattack!
+
+@3087
+The enemy is shrinking back. Decide the battle now!
+
+@3087.1
+The advantage is ours. Men, follow me!
+
+@3087.2
+We have the upper hand. Push, push!
+
+@3088
+The battle has only begun. Fight as if you were already dead!
+
+@3088.1
+We are not beaten yet. This is the decisive moment. Hold firm!
+
+@3088.2
+I forbid retreat. Do not give up to the end!
+
+@3089
+Keep attacking until it falls!
+
+@3089.1
+No castle cannot be taken. Attack with the whole army!
+
+@3089.2
+No defense is so strong that we cannot break it. Show them our strength!
+
+@3090
+This castle is impregnable. Fight the enemy without worry!
+
+@3090.1
+The castle is our life. Strengthen the defenses and weather their attack!
+
+@3090.2
+This castle will not fall so easily. Draw the enemy in and strike!
+
+@3091
+Never give up, whatever happens. Find a way out of certain death!
+
+@3091.1
+It is too early to give up. Our chance will surely come!
+
+@3091.2
+A small force against a great army is where strategy shines. {C3004}, attack as if ready to die!
+
+@3092
+There must be no unit that orders do not reach. I must rally them and restore their calm.
+
+@3093
+The {0210} troops are mad with rage.
+
+@3094
+A-an ambush!!
+
+@3094.1
+An ambush?! Well done, {021e0202}!
+
+@3094.2
+Whoa! An ambush in a place like this?
+
+@3094.3
+Damn, an enemy ambush! {C3004}, calm down! Calm down!
+
+@3095
+Now, attack!
+
+@3095.1
+It is too late for you. Crush them all at once!
+
+@3095.2
+The enemy is in disarray. Attack while you can!
+
+@3095.3
+Surprised, {C8}? I am right here.
+
+@3096
+{0210} failed to scale the wall.
+
+@3097
+Hail Hachiman, god of war... Grant me strength!
+
+@3097.1
+Feel the might of the Damascus blade!
+
+@3097.2
+This is the edge of the Damascus blade! Take that!
+
+@3097.3
+The Damascus blade cuts even iron! Raaaah!
+
+@3097.4
+Take that! Die!
+
+@3098
+The enemy is in disarray! Push, push!
+
+@3098.1
+Not yet! One more!
+
+@3098.2
+{021e0202}! You are slow! Take this!
+
+@3098.3
+Do not let up the attack! Again!
+
+@3099
+Prepare yourself, {C7}!
+
+@3099.1
+{C7}! Fight your {C1}!
+
+@3099.2
+{C7}! Taste the sword of your {C1}!
+
+@3100
+I'll take this!
+
+@3100.1
+Mine now!
+
+@3100.2
+I'll take it!
+
+@3100.3
+I accept, thank you.
+
+@3101
+I am Kuro Hangan Yoshitsune, here! Foreign general, I will face you.
+
+@3101.1
+I do not care for war... but it cannot be helped.
+
+@3101.2
+Show no mercy to those who resist. Let not one soldier return alive!
+
+@3101.3
+I will show you the artistry of my command!
+
+@3101.4
+War is my reason for living. Ooh, my blood boils!
+
+@3101.5
+Attack!
+
+@3101.6
+Let us go!
+
+@3101.7
+{C173} Resent your weakness in the next world.
+
+@3101.8
+{C3004}, attack! Show them the strength of our army!
+
+@3101.9
+Now, charge! Let not one of {021e0202}'s soldiers return alive!
+
+@3101.10
+{C173} Regret that you lived in the same age as me!
+
+@3102
+Attack!
+
+@3102.1
+{C173} It will fall in no time. {C3004}, attack!
+
+@3102.2
+{C3004}, attack! Smash the enemy's {0210}!
+
+@3103
+Surround them!
+
+@3103.1
+{C7}, you have no escape now. Prepare yourself.
+
+@3103.2
+{021e0202}, there is no escape now! Attack!
+
+@3103.3
+We will trample them to the last man! Advance!
+
+@3103.4
+{C173} {021e0202} is panicking. Crush them all at once!
+
+@3104
+A clumsy charge will not work!
+
+@3104.1
+Heh, fool... Charging blindly is not all there is to war.
+
+@3104.2
+{C7}, how naive! Do you think such a charge can break us?
+
+@3104.3
+Naive, {C8}. Do you think our formation will break? Hone your skills and return!
+
+@3104.4
+{C8}! A timid charge like that will not work on us!
+
+@3104.5
+I can see right through your charges. Why not use your head a little?
+
+@3105
+Charge!
+
+@3105.1
+{C7}! Stop our furious charge if you can!
+
+@3105.2
+Mars, god of war, protect us... Now, charge!
+
+@3105.3
+{C3004}, charge! Now is the time to show the fruit of your daily training!
+
+@3105.4
+{021e0202}, I will smash you with this one blow! Charge!
+
+@3105.5
+{C173} The enemy is in disarray. {C3004}, follow me!
+
+@3106
+Set them ablaze!
+
+@3106.1
+{C7}! Let hellfire burn your flesh!
+
+@3106.2
+Light the fires! Burn everything to ash!
+
+@3106.3
+I will wrap you in crimson flames. Burn, burn!
+
+@3106.4
+{021e0202}, I will turn your troops to charcoal!
+
+@3106.5
+Shall we make flowers of fire bloom on the battlefield? Prepare yourself!
+
+@3107
+Hot...
+
+@3107.1
+{C3006}! Fires are breaking out everywhere... What are we to do?
+
+@3107.2
+Aaah, hot! Curse you, {021e0202}! Fire attacks are a cheap trick!
+
+@3107.3
+Waaah, the flames have us! {C3004}, put out this fire at once!
+
+@3108
+Fire will never catch here.
+
+@3108.1
+Useless. Our fire precautions are perfect. My troops will not burn!
+
+@3108.2
+{C173} Were you planning a bonfire? Your fire has gone out.
+
+@3109
+Set it ablaze!
+
+@3109.1
+{C173} The castle is about to fall! Set fire to the {0210}!
+
+@3109.2
+{C3004}, set it ablaze! Burn {0210} to the ground!
+
+@3110
+Fire... in {0210}...
+
+@3110.1
+{C3006}! Fire is spreading from {0210}... This is a disaster!
+
+@3110.2
+Damn! {0210} is on fire! Do something quickly!
+
+@3110.3
+Waaah! {0210} is burning! Put out the fire at once!
+
+@3111
+Fire will never catch here.
+
+@3111.1
+Still you do not understand? Burning {0210} is pointless!
+
+@3111.2
+Hey now, {021e0202}. If you want a bonfire, light it somewhere else. {C173}
+
+@3112
+Taste the arrow of Jebe, whom they call "Arrowhead"!
+
+@3112.1
+My aim never misses. Prepare yourself!
+
+@3112.2
+{C7}! Take this as my greeting!
+
+@3112.3
+Hachiman, great bodhisattva... Guide the arrows I loose to strike the great enemy!
+
+@3112.4
+Loose your arrows!
+
+@3112.5
+Archers, ready! Aim at the unit of {021e0202} ahead! Loose!
+
+@3112.6
+{C3004}, fire! Rain arrows down on the soldiers of {021e0202}!
+
+@3112.7
+{021e0202}, I will pierce every one of your soldiers!
+
+@3113
+Loose the fire arrows!
+
+@3113.1
+{C7}! Taste the power of my fire arrows!
+
+@3113.2
+Archers, light your arrows! Ready! Aim at the unit of {021e0202} ahead! Loose!
+
+@3113.3
+{C3004}, fire! Rain flames down on the soldiers of {021e0202}!
+
+@3113.4
+{021e0202}, take these fire arrows and scatter in panic!
+
+@3114
+Loose the fire arrows!
+
+@3114.1
+Archers, light your arrows! Ready! Aim at the {0210} ahead! Loose!
+
+@3114.2
+{C173} The fall of the castle is near! Loose fire arrows at {0210}!
+
+@3114.3
+{C3004}, loose fire arrows! Burn {0210} to the ground!
+
+@3115
+Hurl the rocks!
+
+@3115.1
+{C7}, taste the full power of my catapults!
+
+@3115.2
+Catapults, forward! Aim at the unit of {021e0202} ahead! Fire!
+
+@3115.3
+Catapults, fire! Crush the soldiers of {021e0202} with rocks!
+
+@3115.4
+{021e0202}, I will bury every one of your soldiers under rocks!
+
+@3116
+Hurl the rocks!
+
+@3116.1
+Catapults, forward! Aim at the {0210} ahead! Fire!
+
+@3116.2
+{C173} The castle will fall soon. Hurl rocks at the {0210}!
+
+@3116.3
+{C3004}, hurl the rocks! Smash the {0210}!
+
+@3117
+Cannons, fire!
+
+@3117.1
+{C7}! Learn the power of my cannons!
+
+@3117.2
+Cannons, ready! Aim at the unit of {021e0202} ahead! Fire!
+
+@3117.3
+Cannons, fire! Blow the soldiers of {021e0202} away!
+
+@3117.4
+{021e0202}, however strong your soldiers are, they are no match for these cannons.
+
+@3118
+Cannons, fire!
+
+@3118.1
+Open fire with the cannons! Aim at the {0210} ahead! Fire!
+
+@3118.2
+{C173} The fall of the castle is near! Fire the cannons at {0210}!
+
+@3118.3
+{C3004}, fire the cannons! Blow {0210} to bits!
+
+@3119
+Flamethrowers, begin!
+
+@3119.1
+{C7}, prepare yourself! I will reduce everything to ashes!
+
+@3119.2
+Flamethrowers, ready! Aim at the unit of {021e0202} ahead! Fire!
+
+@3119.3
+Flamethrowers, fire! Roast the soldiers of {021e0202} alive!
+
+@3119.4
+{021e0202}, I will burn your soldiers in crimson flames.
+
+@3120
+Flamethrowers, begin!
+
+@3120.1
+Flamethrowers, ready! Aim at the {0210} ahead! Fire!
+
+@3120.2
+{C173} The castle will fall soon. Turn the flames on the {0210}!
+
+@3120.3
+{C3004}, loose the flames! Burn the {0210} to the ground!
+
+@3121
+Attack!
+
+@3121.1
+{C7}, forgive me! Die for my sake!
+
+@3121.2
+Attack! Your only target is the life of {021e0202}!
+
+@3121.3
+{021e0202}, I will take your life.
+
+@3121.4
+However tight your guard, it is powerless against us. Prepare yourself!
+
+@3122
+Ugh...
+
+@3122.1
+Hm, who are you?! Did {C7} send you? Damn you, cowards... Aaargh!
+
+@3122.2
+Ah! You, what are you doing?! Gwaaah! Assassins of {021e0202}... Ugh...
+
+@3122.3
+Ugh... stabbed from behind. Assassins, then! Curse you, {021e0202}... a foul trick!
+
+@3122.4
+Ugh! What is this pain? A... a poisoned arrow! Curse you, {021e0202}... Urgh...
+
+@3122.5
+Hm! Strange ones... Are these the rumored Assassins? S-so strong... waaah!
+
+@3123
+I will not be assassinated.
+
+@3123.1
+Assassins? What cowardice! Go back and tell {C7} to fight fair and square!
+
+@3123.2
+I am not fool enough to be killed by assassins from {021e0202}.
+
+@3123.3
+I will show you, {C8}, that dirty assassination tricks do not work on me.
+
+@3123.4
+Intruders! {C3004}, kill every last one of them!
+
+@3124
+Launch a {0210}? Are you sure?
+
+@3125
+There is no target for a {0210}.
+
+@3126
+~
+
+@3126.1
+~
+
+@3126.2
+~
+
+@3127
+Whoever wants to die, step forward.
+
+@3127.1
+There is no future for you in serving {C7}. I am his kin, so believe me!
+
+@3127.2
+Your commander means to abandon you. Do you intend to die like dogs?
+
+@3127.3
+When the soldiers of my army are angry, even I cannot hold them back. Who knows what they will do?
+
+@3127.4
+Defy us, and your whole clan will be slaughtered. Think well of your families.
+
+@3127.5
+Heaven's punishment will fall on those who raise blades against us.
+
+@3128
+What?! Confusion?
+
+@3128.1
+H-hey! {C3004}! How can you fall into confusion at a time like this?! You are playing right into the hands of {C7}!
+
+@3128.2
+C-calm down, {C3004}! Do not panic!
+
+@3128.3
+Do not panic! Why are you losing your heads? Do something!
+
+@3128.4
+Damn! The troops are in confusion and cannot move!
+
+@3128.5
+Confusion, at a time like this! If we do not calm them quickly, we are in trouble!
+
+@3128.6
+Confusion, what a blunder! Somebody do something quickly!
+
+@3129
+{0210} led by {021e0201} is in confusion.
+
+@3130
+The confusion of {0210} led by {021e0201} is spreading to other units.
+
+@3131
+Did somebody say something?
+
+@3131.1
+What a petty trick... Using stratagems is ten years too early for you!
+
+@3131.2
+I see through all of {C4}'s methods. I will not fall for them!
+
+@3131.3
+{C173} I am sorry, but there is not one soldier in my army who would be fooled by the babble of that {C8}.
+
+@3131.4
+Trying to trick my soldiers with mere words, you coward! I will pull out your tongue!
+
+@3131.5
+{021e0202} is all talk. Just wait, I will see to it that you never open your mouth again!
+
+@3131.6
+Hm? That {C8} seems to be shouting something, but it is only noise.
+
+@3131.7
+The weaker the dog, the louder the bark. {C3004}, ignore him, just ignore him.
+
+@3132
+We ambush here.
+
+@3132.1
+Good, we ambush here. {C3004}, hold your breath.
+
+@3132.2
+{C3004}, hide here. Do not let the enemy notice you.
+
+@3133
+Anyway... come to my country.
+
+@3133.1
+{02850201} is the country worthy of you, {C7}. Please, come to us!
+
+@3133.2
+If you stay in the service of {02850202}, {C7}, what future do you have? Why not make your name in my country?
+
+@3133.3
+{C7}, are you content with your present lot? Come to my country, and you and your family can live a life of plenty.
+
+@3133.4
+Refuse, and only death awaits you. This is no idle threat.
+
+@3134
+Understood. I will side with you.
+
+@3134.1
+I see. It is as you say, {C7}. I side with {02850202}.
+
+@3134.2
+To survive, I have no other choice. I side with you, {C7}.
+
+@3134.3
+Understood! {C3004}, from now on we stand with {02850202}.
+
+@3134.4
+There is no other way. To survive, even betrayal cannot be helped.
+
+@3135
+{021e0201} betrayed and joined the side of {021e0202}.
+
+@3136
+I cannot.
+
+@3136.1
+Even if the offer comes from you, {C7}, I owe a debt to {02850201}. I will accept only the thought.
+
+@3136.2
+{C173} Sorry, but I am not one to be taken in by the honeyed words of some {C8}.
+
+@3136.3
+Do not underestimate me. Rather than bear the shame of a traitor, I choose an honorable death.
+
+@3136.4
+To urge me to betrayal... You hold me in low regard. Leave.
+
+@3136.5
+You are poor at winning people over. No woman will follow you like that, either. {C173}
+
+@3137
+Haaaaaaah!!!
+
+@3137.1
+Raaaaaaah!!!
+
+@3137.2
+Yaaaaaaah!!!
+
+@3137.3
+Oraaaaaah!!!
+
+@3138
+~
+
+@3138.1
+~
+
+@3139
+Hachiman, great bodhisattva... Grant us your strength! {C3137}
+
+@3139.1
+God is watching over you. Let us pray together!
+
+@3139.2
+Thor, god of thunder, is on our side too! Press on!
+
+@3139.3
+{C3004}! Lend your strength once more to {021e0201}!
+
+@3139.4
+This is no time to stand idle. {C3004}, show some spirit! {C3137}
+
+@3139.5
+The lives of all of you are in the hands of {021e0201}! Fight to your heart's content! {C3137}
+
+@3140
+The rallying cry of {021e0201} has stirred all the officers and men.
+
+@3141
+{0210} has returned to normal.
+
+@3142
+Hm, no effect.
+
+@3143
+Look, an enemy ambush at the castle gate!
+
+@3144
+Stand by? Are you sure?
+
+@3145
+Really retreat?
+
+@3146
+Retreat!
+
+@3146.1
+{C7}! I will avenge this humiliation someday!
+
+@3146.2
+I will retreat for now, but do not think that this is the end! I will be back, so do not run away!
+
+@3146.3
+{C3004}, let us regroup! Retreat for now!
+
+@3146.4
+So it ends here... I hate to do it, but we withdraw. {C3004}, fall back!
+
+@3146.5
+So that the deaths of so many were not in vain, I will defeat you next time... Fall back!
+
+@3146.6
+Hmm, the tide is against us. Let us stop here for today. Withdraw!
+
+@3146.7
+I will let you off for today. Remember this next time!
+
+@3147
+Delegate all units? Are you sure?
+
+@3148
+Cancel delegation of all units? Are you sure?
+
+@3149
+What?! They ran wild?
+
+@3149.1
+Wh-what is this! {C3004}, calm down, calm down!
+
+@3149.2
+Hey, hey! Do not panic! Calm down, calm down!
+
+@3149.3
+What is happening? We have lost control...
+
+@3149.4
+Damn, the troops are running wild... Hey! Do not leave me behind!
+
+@3149.5
+They have begun to run wild... Now even I cannot handle them.
+
+@3150
+Guh!
+
+@3150.1
+Gub!
+
+@3150.2
+Gwah!
+
+@3150.3
+Agh!
+
+@3150.4
+Ugh!
+
+@3150.5
+Gya!
+
+@3150.6
+Uuh!
+
+@3150.7
+Aah!
+
+@3150.8
+Guh!
+
+@3150.9
+Agah!
+
+@3151
+How regrettable... {C3150}
+
+@3151.1
+{C7}! Watch well how I die!
+
+@3151.2
+My beloved wife and children, forgive me... {C3150}
+
+@3151.3
+To rot away in a place like this... {C3150}
+
+@3151.4
+I lacked strength after all... {C3150}
+
+@3152
+Aah
+
+@3152.1
+Hmm
+
+@3153
+I am defeated...
+
+@3153.1
+To be defeated by {C7}! I will avenge this disgrace someday!
+
+@3153.2
+I-I am beaten! Retreat for now to regroup!
+
+@3153.3
+{C3152}... a total rout. {C3004}, retreat!
+
+@3153.4
+I cannot die yet. Retreat!
+
+@3154
+To think that the soldiers have lost their will to fight...
+
+@3154.1
+The soldiers of the main force have no fight left in them! {C7}! I will avenge this disgrace someday!
+
+@3154.2
+Hey, do not run! What will become of us if the main force loses heart?! No choice, retreat for now!
+
+@3154.3
+{C3152}... Morale has dropped, and the soldiers are starting to flee! {C3004}! I will not allow desertion in the face of the enemy!
+
+@3154.4
+What, morale does not rise?! Even my rallying cry does not work... No choice, retreat!
+
+@3155
+{0210} of {021e0201} has lost its will to fight.
+
+@3156
+Lord {021e0201}, give orders to {0210}.
+
+@3157
+Which unit will you attack?
+
+@3158
+Which unit will you confuse?
+
+@3159
+Where will you deploy the formed units?
+
+@3160
+Strike me down
+
+@3160.1
+Please strike me down
+
+@3160.2
+Please do strike me down
+
+@3160.3
+Strike me down
+
+@3161
+Guh!
+
+@3161.1
+Gub!
+
+@3161.2
+Gwah!
+
+@3161.3
+Agh!
+
+@3161.4
+Ugh!
+
+@3161.5
+Gya!
+
+@3161.6
+Uuh!
+
+@3161.7
+Aah!
+
+@3161.8
+Guh!
+
+@3161.9
+Agah!
+
+@3162
+Over 50 years
+
+@3162.1
+Over 40 years
+
+@3162.2
+Over 30 years
+
+@3162.3
+Over 20 years
+
+@3162.4
+Over 10 years
+
+@3162.5
+Several years
+
+@3163
+we
+
+@3163.1
+we
+
+@3163.2
+we
+
+@3163.3
+we
+
+@3164
+you
+
+@3164.1
+you
+
+@3164.2
+you
+
+@3165
+Buddha
+
+@3165.1
+Heaven
+
+@3165.2
+God
+
+@3166
+Kill me...
+
+@3166.1
+Kill me...
+
+@3166.2
+Go ahead and kill me...
+
+@3167
+Ironic to meet you on this battlefield, {C7}.
+
+@3167.1
+I am one who stained the honor of {02850202}. {C3160}...
+
+@3167.2
+What is it, {C7}? Even if you show mercy, we can never go back to the old days. {C3160}...
+
+@3167.3
+Would you cut down me, your own blood?! You monster!!!
+
+@3167.4
+W-wait! Are we not of the same clan? Spare my life!
+
+@3168
+The bell of Gion Shoja tolls the impermanence of all things.
+
+@3168.1
+Come, kill me! If I can die for the holy war, what regret could remain?
+
+@3168.2
+Come, kill me! I am called to God's side. I accept death gladly.
+
+@3168.3
+If I must die here, I should at least have said farewell to my wife and children...
+
+@3168.4
+To be captured in a place like this... I am more angry than sorry. Do as you please.
+
+@3168.5
+I have no wish to talk now. {C3160}, and be quick...
+
+@3168.6
+I have nothing to say...
+
+@3168.7
+Hmph, boil me or roast me, do as you like!
+
+@3168.8
+It seems the fortune-tellers were right. My luck in war has run out.
+
+@3168.9
+Rather than live in shame, I wished to fall gloriously on the battlefield.
+
+@3168.10
+Y-you mean to kill me? I will curse you for generations!
+
+@3168.11
+Kill me, kill me! You will not be satisfied until you take my life!
+
+@3168.12
+Sooner or later {C3164} will die too. I am not afraid.
+
+@3169
+Speak
+
+@3169.1
+Speak
+
+@3170
+{C4} is the one person I do not want to serve. Please understand how I feel.
+
+@3170.1
+You are soft, {C7}. It is a wonder you have survived this long with such softness.
+
+@3170.2
+{C4}, are you wavering again? That is your weakness! {C3160}!
+
+@3170.3
+Let me live, and you sow the seeds of future trouble. Harden your heart. {C3160}.
+
+@3170.4
+After all this, {C4}, I cannot face you and the clan.
+
+@3171
+I would rather die than serve that {C8}.
+
+@3171.1
+I have never once stood below another.
+
+@3171.2
+You would make {C0} your retainer...? Look at who you are talking to!
+
+@3171.3
+I, {021e0201}, have no wish to live on under another land's protection.
+
+@3171.4
+{C3160}! At last I have found my place to die.
+
+@3172
+If you are swayed by the love between parent and child, you are no true ruler. Come, strike me down!
+
+@3172.1
+If you are swayed by the love between parent and child, you are no true ruler. Come, strike me down!
+
+@3172.2
+For a warrior, a beautiful end is the highest honor...
+
+@3172.3
+The Records of the Grand Historian say a loyal retainer does not serve two lords. Do you not know?
+
+@3172.4
+Now... all I wish is to be granted death.
+
+@3172.5
+If you let me live, I will try to bring you down again someday. We can never go back to the old days. Kill me...
+
+@3172.6
+If you let me live, I will try to bring you down again someday. We can never go back to the old days. Kill me...
+
+@3172.7
+Our God is the one and only God. To serve a country of heathens is a sin worth ten thousand deaths.
+
+@3172.8
+There is no word for "obedience" in chivalry.
+
+@3172.9
+I have not the slightest intention of serving {C3164}.
+
+@3172.10
+Silence! I will not serve the likes of you.
+
+@3172.11
+What is this now... If I meant to surrender, I would not have fought at all.
+
+@3172.12
+I refuse... Stubbornness is the only virtue I, {021e0201}, have.
+
+@3172.13
+You tell me, {021e0201}, to become a traitor? I will not listen!
+
+@3172.14
+I have only one lord in the whole world.
+
+@3172.15
+I do not want to be a prisoner. {C3160}, quickly.
+
+@3172.16
+I could not face those who died. Strike me down, too.
+
+@3172.17
+You joke well. I would rather die than serve {02850202}.
+
+@3172.18
+That {C8} could never make use of me.
+
+@3173
+Your soft heart shows again. Someday that softness will cost you your life.
+
+@3173.1
+{C7}, I thank you for now, but on the next battlefield, do not hold back in the least!
+
+@3173.2
+Grr, I will never admit defeat! Next time will be the real battle!
+
+@3173.3
+You will surely regret letting {C0} go.
+
+@3173.4
+You will let me go?! That is a relief. I thank you!
+
+@3174
+You will not kill me...
+
+@3174.1
+What?! You are letting me go? What luck!
+
+@3174.2
+I am grateful. I will never forget this kindness!
+
+@3174.3
+So you are {021e0202}... not as great a tyrant as the rumors say.
+
+@3174.4
+What a generous man. I cannot stop my tears of gratitude.
+
+@3174.5
+You are letting me go? I am sorry, but I cannot repay your kindness.
+
+@3174.6
+...Hmph. I will not thank you. I will not!
+
+@3174.7
+When we next meet on the battlefield, you will remember this!
+
+@3174.8
+Next time it will be your turn to lose. Be prepared!
+
+@3174.9
+Why do you not strike me down? I do not understand the reason. Tell me.
+
+@3174.10
+You would have me live on in shame?! Grr, this humiliation is unbearable!
+
+@3175
+{021e0201} was released.
+
+@3176
+Father, forgive me for dying before you! {C3161}
+
+@3176.1
+Father will surely avenge this grievance! {C3161}
+
+@3176.2
+Father! {C3161}
+
+@3176.3
+Tell my father that {021e0201} died a splendid death... {C3161}
+
+@3176.4
+{021e0202}! My father will surely take revenge for me! Be prepared! {C3161}
+
+@3177
+{C7}! I will wait for you in the next world! {C3161}
+
+@3177.1
+With your skill, {C7}, it should be over without pain. {C3161}
+
+@3177.2
+{C7}, say nothing. Your decision to execute me was right. Be proud of it... {C3161}
+
+@3177.3
+{C7}... I leave the rest to you. {C3161}
+
+@3177.4
+I will watch over {C7}'s fate from the next world. {C3161}
+
+@3178
+Farewell... {C3161}
+
+@3178.1
+The proud do not endure; they are but a dream on a spring night. {C3161}
+
+@3178.2
+Since ancient times our people have valued loyalty. I have no regrets... {C3161}
+
+@3178.3
+My work is done... {C3161}
+
+@3178.4
+I offer my body to Etugen, god of the earth, and my soul to Tengri, god of the sky. O land of Mongolia... {C3161}
+
+@3178.5
+Though this body perishes here and now, my soul will go through the cycle of rebirth and live again... {C3161}
+
+@3178.6
+I can tell God that {021e0201} fought to the end without losing the pride of Islam... {C3161}
+
+@3178.7
+Lord, save the foolish ones gathered here. {C3161}
+
+@3178.8
+Lord, lead me to Your side. ... {C3161}
+
+@3178.9
+{C3162} since my first battle... It feels like yesterday. {C3161}
+
+@3178.10
+Forgive me, my wife! Forgive me for dying before you... {C3161}
+
+@3178.11
+Wait, wait! ... {C3161}
+
+@3178.12
+How many times must men repeat the same mistakes before they are satisfied...? {C3161}
+
+@3178.13
+What kind of place is the next world? {C3161}
+
+@3178.14
+Oh, Death stands right there, come to fetch me. I am coming... {C3161}
+
+@3178.15
+Curse you, {021e0202}! I will haunt you! {C3161}
+
+@3178.16
+It was a life steeped in blood, after all. Then this ending will do... {C3161}
+
+@3178.17
+Ah, they are calling. I hear everyone's voices! {C3161}
+
+@3178.18
+Born a warrior, I was prepared for this day to come. But it is too soon... {C3161}
+
+@3178.19
+A death on the battlefield suits me after all. {C173} {C3161}
+
+@3178.20
+Thanks to you, {C7}, I did not miss my place to die. I thank you! {C3161}
+
+@3178.21
+Striking me down does not mean the battle is over yet! {C3161}
+
+@3179
+{021e0201} was cut down by {021e0202}.
+
+@3180
+{021e0202} took {0210}, the former wife of {021e0201}, into the rear palace.
+
+@3180.1
+{021e0202} took {0210}, the former wife of {021e0201}, into the ordu.
+
+@3180.2
+{021e0202} took {0210}, the former wife of {021e0201}, into the harem.
+
+@3180.3
+{021e0202} took {0210}, the former wife of {021e0201}, as a concubine.
+
+@3181
+{C176} {C7}... Will you forgive this foolish {C1} of yours...?
+
+@3181.1
+{C7}, let bygones be bygones. I will be your loyal retainer.
+
+@3181.2
+It seems I have misjudged you, {C7}. Forgive me.
+
+@3181.3
+That {C3163} could meet again like this may also be the guidance of {C3165}...
+
+@3181.4
+...I understand! I will give up my foolish ways, win glory, and repay your kindness.
+
+@3182
+My days are few, but I will take this as my last service and work with all I have.
+
+@3182.1
+Very well. From now on I swear loyalty to Lord {021e0202}.
+
+@3182.2
+I cast off my past and my homeland. For Lord {021e0202} I will toil like a dog or horse.
+
+@3182.3
+I am as good as dead. I will serve you loyally, as if I had been born again.
+
+@3182.4
+Yes, understood. May I send for my family in my homeland?
+
+@3182.5
+Thank you. This, too, is the guidance of {C3165}. I pledge my loyalty.
+
+@3182.6
+If you will have this survivor, I gladly serve.
+
+@3182.7
+Now I too am a traitor... I cannot look back.
+
+@3182.8
+I will follow you, {C7}! For {021e0202} I would go through fire and water!
+
+@3182.9
+To be given even the humblest seat in {02850202}, the greatest country in the world, is an honor.
+
+@3182.10
+Oh, what the hell! If it has come to this, I have no choice but to serve {C7}.
+
+@3183
+{021e0201} was recruited by {02850202}.
+
+@3184
+{021e0201} captured {026b0206}.
+
+@3185
+{021e0201} held {026b0206}.
+
+@3186
+{021e0201} blocked the attack on {026b0206}.
+
+@3187
+{026b0206} has been taken by {021e0201} of {02850201}.
+
+@3188
+The {02850201} army led by {021e0201} captured {026b0206}.
+
+@3189
+{021e0201} of {02850201} held {026b0206}.
+
+@3190
+{0215} of the troops sent as reinforcements have returned.
+
+@3191
+I thank you for the reinforcements. Thanks to you, we were able to take {026b0206}.
+
+@3192
+I always keep my promises. Our alliance will grow ever stronger.
+
+@3193
+Obtained {0210} of {0258020b}.
+

@@ -1,0 +1,2304 @@
+@10000
+me
+
+@10000.1
+me
+
+@10000.2
+I
+
+@10000.3
+I
+
+@10000.4
+I
+
+@10000.5
+me
+
+@10000.6
+I
+
+@10000.7
+me
+
+@10000.8
+me
+
+@10001
+~
+
+@10001.1
+~
+
+@10001.2
+~
+
+@10001.3
+~
+
+@10001.4
+~
+
+@10001.5
+~
+
+@10001.6
+~
+
+@10001.7
+~
+
+@10001.8
+~
+
+@10002
+~
+
+@10002.1
+~
+
+@10002.2
+~
+
+@10002.3
+~
+
+@10002.4
+~
+
+@10002.5
+~
+
+@10002.6
+~
+
+@10002.7
+~
+
+@10002.8
+~
+
+@10003
+{027c}: Ogedei Khan lay on his sickbed.
+
+@10004
+How is the Great Khan?
+
+@10005
+It is bad. This is a curse. It must be because the nation has killed too many people.
+
+@10006
+What! Then what must we do to lift the curse?
+
+@10007
+Someone must take his place. And it can only be one of the Great Khan's own blood.
+
+@10008
+Then I will take his place. Pray to heaven that the curse on my brother may be lifted.
+
+@10009
+And after a while, perhaps because Tolui's prayers were heard, Ogedei Khan began to recover.
+
+@10010
+But in his place Tolui fell gravely ill.
+
+@10011
+Tolui, hold on!
+
+@10012
+B-Brother... Take care of my sons.
+
+@10013
+B-Brother... Take care of the Mongol Empire.
+
+@10014
+Tolui, Tolui...!
+
+@10015
+......
+
+@10016
+How can this be? I still needed your strength for so much.
+
+@10017
+Lord Tolui has gone to the next world in place of the Great Khan.
+
+@10018
+Tolui...... I shall never let your death be in vain.
+
+@10019
+No, indeed... You must not let it be in vain. Heh heh heh......
+
+@10020
+Tolui's death came to be told for generations as a noble tale of self-sacrifice.
+
+@10021
+But there was much about his death that was never explained. Some say that Toregene, the consort of Ogedei Khan, envied Tolui, who was loved more than her lord, and had him murdered.
+
+@10022
+Tolui has died.
+
+@10023
+{027c}: the Mongol Empire succeeded in conquering {026b0206}.
+
+@10024
+A great feast was held to celebrate.
+
+@10025
+Thanks to the deeds of you generals, we have conquered {026b0206}. Let us all celebrate this victory together.
+
+@10026
+The host of the feast was Batu, heir of Jochi, the eldest son of the late Genghis Khan.
+
+@10027
+Wait, Batu! You lead the toast as if you were someone great, but you have no right to do so.
+
+@10028
+......
+
+@10029
+Lord Guyuk seems to have drunk a little too much even before the feast began.
+
+@10030
+Hmph, your father did not carry the blood of Genghis Khan. It simply displeases me to see a man of such birth put on airs.
+
+@10031
+C-Curse you! I will not let you insult my father!!
+
+@10032
+Batu went to strike Guyuk, but Mongke rushed in and stopped him.
+
+@10033
+Lord Batu, you must not!
+
+@10034
+Lord Guyuk, apologize to Lord Batu.
+
+@10035
+Hmph, what is wrong with speaking the truth?
+
+@10036
+This way the unity of the Mongols will be lost.
+
+@10037
+Apologize to a man like that? You must be joking. I am not staying at a feast like this!
+
+@10038
+With that, Guyuk walked out of the feast.
+
+@10039
+In Genghis Khan's day the Mongols had boasted a unity as solid as rock, but the discord among his grandsons had become serious.
+
+@10040
+Guyuk's loyalty has fallen.
+
+@10041
+{027c}: Ogedei, the second Khan of the Mongol Empire, died.
+
+@10042
+A kurultai to decide his successor was called by his widow Toregene.
+
+@10043
+Generals, I thank you for coming such a long way to be here.
+
+@10044
+This kurultai is to choose the successor of my late husband Ogedei. Please attend it with due solemnity.
+
+@10045
+I ask you, generals. Who is worthy of this?
+
+@10046
+I propose his heir, Lord Guyuk.
+
+@10047
+Lord Guyuk is wise and generous. I believe he is worthy to be Great Khan.
+
+@10048
+I am not the man for it. There must be another more worthy.
+
+@10049
+Guyuk firmly declined. But the voices calling for him only grew louder.
+
+@10050
+If you go so far, I have no choice. I humbly accept this great task.
+
+@10051
+Once it was decided that Guyuk would be Great Khan, a grand banquet was held.
+
+@10052
+But not a few were unhappy with this choice.
+
+@10053
+Hmph, what bad acting. Toregene pulled the strings, and it had long been decided that he would take the throne.
+
+@10054
+Besides, did not Ogedei Khan say that the next Khan would come from our house of Tolui?
+
+@10055
+Brother, let us be patient. Lord Batu of the house of Jochi must be against this, too. First of all, we should join hands with Lord Batu.
+
+@10056
+Batu, who was on bad terms with Guyuk, did not even attend the kurultai. Meanwhile, at Batu's residence......
+
+@10057
+Lord Batu, it seems to be settled that Lord Guyuk will be Great Khan.
+
+@10058
+I see...... But his reign will not last long. Let him make merry while he can.
+
+@10059
+Toregene had succeeded in making her son Guyuk Great Khan.
+
+@10060
+But the way it was forced through left the houses of Jochi and Tolui deeply resentful.
+
+@10061
+Batu's loyalty has fallen.
+
+@10062
+Mongke's loyalty has fallen.
+
+@10063
+In the Mongol Empire the discord between Guyuk and Batu had become extremely serious.
+
+@10064
+Batu had refused to attend the kurultai that was held to make Guyuk Khan.
+
+@10065
+Guyuk took this as proof that Batu meant to rebel, and at last decided to send an army against him.
+
+@10066
+Great Khan, please reconsider! If you fight Lord Batu, this Mongol Empire is sure to be torn apart.
+
+@10067
+Argh, silence! Once he is beaten, everything will be settled.
+
+@10068
+Guyuk would not listen to his retainers, and set out on the campaign.
+
+@10069
+Meanwhile, in Batu's camp......
+
+@10070
+Lord Batu, a report from our spies. Lord Guyuk has raised an army and is marching on {026b0206}.
+
+@10071
+So he has come at last. Then proceed as we planned.
+
+@10072
+Yes!
+
+@10073
+Several days later, at the camp of Guyuk's army...
+
+@10074
+At last I can strike down that eyesore of a man. Batu, now you will learn the might of the Great Khan.
+
+@10075
+Lord Guyuk......
+
+@10076
+Hm! You, who are you!
+
+@10077
+......You must die.
+
+@10078
+Y-You are one of Batu's men! Guards! An assassin, an assa......guh!
+
+@10079
+Everyone thought that a clash between the two could not be avoided, but suddenly Guyuk was dead.
+
+@10080
+It is said that the sickly Guyuk fell ill on the campaign and died. But behind his death, all manner of rumors were whispered.
+
+@10081
+With Guyuk dead, a kurultai was held once more to choose the next Khan.
+
+@10082
+No one but Mongke is worthy to be the new Khan.
+
+@10083
+If Lord Batu proposes me, I cannot refuse. I humbly accept this great task.
+
+@10084
+This time the kurultai was held under the lead of Batu. He was now the most powerful man among the Mongols, and no one opposed him.
+
+@10085
+Proposed by Batu, Mongke became the fourth Khan. With this, the strife within the Mongol Empire was drawing to an end.
+
+@10086
+Guyuk has died.
+
+@10087
+Mongke has become the ruler of the Mongol Empire.
+
+@10088
+One day in {0258020b}, the theologian Sorbon asked for an audience with his lord, {021e0201}.
+
+@10089
+{C6}, I am most grateful that you forgive my sudden visit.
+
+@10090
+Not at all. But what business brings you today?
+
+@10091
+Yes. As the saying "philosophy is the handmaid of theology" shows, in Europe theology is the highest of all learning.
+
+@10092
+And so I would like to found a school of theology in Paris, and I have come to ask for your help, {C6}.
+
+@10093
+A school of theology... And how much would it cost?
+
+@10094
+It would take 10000 gold. What do you say?
+
+@10095
+Paris has {02720206} gold.\nPay 10000 gold and found the school of theology?
+
+@10096
+Very well. Let us found a university that will be the highest seat of theology.
+
+@10097
+Yes!
+
+@10098
+And so, under the guidance of Sorbon, a school of theology was to be opened in Paris.
+
+@10099
+{C6}, the school of theology we have been building in Paris is finished at last.
+
+@10100
+Oh, is it? Now the study of theology will flourish in our nation, too.
+
+@10101
+Yes. Students will gather from all over Europe, and Paris will become the center of theology.
+
+@10102
+By the way, what shall we name the university?
+
+@10103
+Let us take my name and call it the University of {021e0201}.
+
+@10104
+I-Is that so. Well, it is only thanks to Your Majesty's help that it could be founded, after all......
+
+@10105
+The Learning culture of Paris has risen.
+
+@10106
+Sorbon's loyalty has fallen.
+
+@10107
+Let us take your name and call it the Sorbonne.
+
+@10108
+To have my name given to the university...... There could be no greater joy.
+
+@10109
+Sorbon's loyalty has risen.
+
+@10110
+There are other things I must do before founding a school of theology. I am sorry, but give it up.
+
+@10111
+I see... what a pity.
+
+@10112
+Lord {021e0201}, a man named Jalal al-Din asks for an audience. What shall we do?
+
+@10113
+Jalal al-Din? Who is he?
+
+@10114
+He himself says that he is of the royal family of Khwarezm.
+
+@10115
+Khwarezm? Is that not the nation that Genghis Khan destroyed?
+
+@10116
+Yes.
+
+@10117
+Interesting. I will see him.
+
+@10118
+Lord {021e0201}, thank you for granting me an audience.
+
+@10119
+Yes. And what brings you here today?
+
+@10120
+I have come today to offer you my service.
+
+@10121
+~
+
+@10122
+My father Muhammad was hunted without mercy by Genghis Khan. In the end he died on a lonely island in the Caspian Sea, wrapped in a single rag.
+
+@10123
+I, too, led troops against Genghis Khan, but the fortunes of war were against me and I was beaten.
+
+@10124
+Yes, I have heard of that as well.
+
+@10125
+From what I have seen, relations between the Mongol Empire and {0258020b} are not good.
+
+@10126
+If it comes to war with the Mongol army, I beg you to let me lead the vanguard.
+
+@10127
+Jalal al-Din, when we go to war with the Mongols, you shall by all means have your revenge.
+
+@10128
+Thank you. I shall do my very best to repay your kindness.
+
+@10129
+Jalal al-Din has joined your ranks.
+
+@10130
+Thank you, but our country has no shortage of talent. Please withdraw.
+
+@10131
+I see... Then my revenge can never be. I shall live out my days in peace.
+
+@10132
+Jalal al-Din has left.
+
+@10133
+{027c}: under attack from Sweden, the principalities of Rus were in dire straits.
+
+@10134
+Hmm, this is bad. The Swedish army holds the trade routes, and we can hardly trade at all. Is there nothing we can do...
+
+@10135
+Unfortunately, our forces are not strong enough to defeat the Swedish army.
+
+@10136
+Hmm, what are we to do...
+
+@10137
+{C6}, leave it to me. I shall crush the Swedish army at once.
+
+@10138
+Oh, Prince Alexander.
+
+@10139
+Prince Alexander, your spirit is all very well, but what can a youngster like you......
+
+@10140
+Hm, what is it? What is all that noise?
+
+@10141
+T-Terrible news! The Swedish army is coming up the Neva!
+
+@10142
+That is bad! If they take the Neva, we lose our way out to the Baltic Sea.
+
+@10143
+{C6}, there is no time to lose. Give me leave to attack.
+
+@10144
+V-Very well. I leave it to you.
+
+@10145
+And so Alexander set out to crush the Swedish army that had appeared on the Neva.
+
+@10146
+Prince Alexander, our army has 700 men. The Swedish army is known to have about 5000.
+
+@10147
+We cannot win if we meet them head on. We shall hide our men in the forest and take them by surprise!
+
+@10148
+Yes!
+
+@10149
+Under Alexander's perfect command, his men fell upon the Swedish army. The sudden attack threw the Swedes into utter confusion.
+
+@10150
+Hm, that must be the enemy's commander. I shall strike him down with my own hand!
+
+@10151
+Argh, you do not give up!
+
+@10152
+Birger, prepare to die!
+
+@10153
+Guh!
+
+@10154
+The Battle of the Neva ended in a great victory for Alexander.
+
+@10155
+This battle earned Alexander the name "Nevsky" (Victor of the Neva), and his fame spread far and wide at once.
+
+@10156
+Alexander's combat has risen.
+
+@10157
+{027c}: Zhu Yuanzhang, the founder of the Ming, died.
+
+@10158
+As Crown Prince Zhu Biao had died young, Zhu Yuanzhang's grandson succeeded to the throne and became the second emperor, the Jianwen Emperor.
+
+@10159
+Your Majesty, my warmest congratulations on your accession.
+
+@10160
+Yes. But I do not yet know much about how government works. I would like you to assist me.
+
+@10161
+Yes, we shall help you with all our might.
+
+@10162
+By the way, Your Majesty, the sons of the late emperor, who hold lands all over the country, seem to envy you your throne.
+
+@10163
+For the peace of the dynasty, too, these opposing forces should be removed early.
+
+@10164
+Zhu Di, Prince of Yan, is an especially dangerous man. If he is left alone, he will rebel sooner or later.
+
+@10165
+Zhu Di, the fourth son of Zhu Yuanzhang, was renowned for his valor, a man of such caliber that he was once seen as his father's successor.
+
+@10166
+You tell me to make an enemy of my uncle? I do not much like the idea......
+
+@10167
+He may be of the imperial family, but he is now an enemy of the court. If you do not remove him now, you will leave the root of future trouble.
+
+@10168
+So that is what politics is...
+
+@10169
+Swayed by his retainers' words, the second emperor, Jianwen, came into conflict with his uncle Zhu Di, Prince of Yan, and was about to bring new upheaval to the Ming.
+
+@10170
+The second emperor of the Ming, Jianwen, set out to wipe out all who opposed the court. One after another, he entrapped the princes of his family and brought them down.
+
+@10171
+Zhu Di, the fourth son of Zhu Yuanzhang, was quick to sense the danger. He gathered his closest aides and discussed what to do.
+
+@10172
+Lord Zhu Di, there is not a moment to lose. You should raise an army, remove Qi Tai and the other treacherous ministers, and set the realm to rights.
+
+@10173
+But the court has an army of 500,000. We have no hope of winning.
+
+@10174
+No, it may be a great army, but no one has it in hand. And the new emperor, I hear, is young and lacks judgment. There are any number of openings for us.
+
+@10175
+Very well, if you say so.
+
+@10176
+I, Yao Guangxiao, will be sure to place a white hat on your head, Lord Zhu Di.
+
+@10177
+What does that mean?
+
+@10178
+Put the character for "white" above the one for "king", and you have the one for "emperor".
+
+@10179
+And so Zhu Di raised an army, and the civil war known as the Jingnan Campaign broke out.
+
+@10180
+Led by the valiant Zhu Di and the resourceful Yao Guangxiao, the rebels pressed hard on the ill-led court army, drew many over to their side, and brought the capital to the brink of falling.
+
+@10181
+That it should come to this, and all because I lack talent. Now there is nothing left but to......
+
+@10182
+Lord Zhu Di, the Jianwen Emperor seems to have set fire to the palace and taken his own life!
+
+@10183
+Hm, is that so? Then search the ruins and make sure of the body.
+
+@10184
+For all their thorough searching, the body of the Jianwen Emperor was never found.
+
+@10185
+Zhu Di went on fearing that the Jianwen Emperor was alive, and often had great searches made. Some say that the true aim of Zheng He's voyages to the southern seas was to find him.
+
+@10186
+Your Majesty, what is to be done with the former retainers of the Jianwen Emperor?
+
+@10187
+Throwing the nation into disorder is a grave crime. I cannot forgive it.
+
+@10188
+Fang Xiaoru is famous as a Confucian scholar, and I think it would be a pity to kill him.
+
+@10189
+True. Then have Fang Xiaoru brought here.
+
+@10190
+And so Fang Xiaoru, one of the closest aides of the Jianwen Emperor, was brought before Zhu Di.
+
+@10191
+Fang Xiaoru, write the edict of accession for me.
+
+@10192
+......
+
+@10193
+Without a word Fang Xiaoru wrote "The bandit of Yan has stolen the throne," and handed it to Zhu Di.
+
+@10194
+Ha! So you choose death rather than serve me!
+
+@10195
+Very well, I shall have your whole family slaughtered along with you!!
+
+@10196
+Your Majesty, you must not! He has only been true to his loyalty, as a Confucian scholar should be.
+
+@10197
+Argh! Do not try to stop me!
+
+@10198
+More than 800 of Fang Xiaoru's family and pupils were executed together with him.
+
+@10199
+The Jingnan Campaign, which had thrown the Ming into great confusion, thus came to an end.
+
+@10200
+The Jianwen Emperor has died.
+
+@10201
+Qi Tai has died.
+
+@10202
+Fang Xiaoru has died.
+
+@10203
+Zhu Di has become emperor of the Ming and is now called the Yongle Emperor.
+
+@10204
+On this day a ball was being held at the court of England, hosted by King Edward III and attended by many nobles.
+
+@10205
+Your Majesty, thank you very much for inviting us to such a magnificent ball.
+
+@10206
+Yes, no one but me could hold a ball as grand as this.
+
+@10207
+Oh, Your Majesty, Lady Joan, the daughter of the Earl of Kent, seems to have arrived.
+
+@10208
+A stir went through the guests as Joan made her entrance. She was a beautiful woman, known as the "Fair Maid of Kent".
+
+@10209
+Oh, Lady Joan, tonight you are lovelier than ever!
+
+@10210
+Thank you. Your Majesty's attire is very fine, too.
+
+@10211
+You look splendid in armor, but such magnificent clothes suit you very well, too.
+
+@10212
+Ha ha ha... It is only natural for a knight to take care not just of his valor, but of his dress as well.
+
+@10213
+Lady Joan, please enjoy tonight's ball to your heart's content.
+
+@10214
+Thank you. I shall see you later, then.
+
+@10215
+With music of every kind and a lavish banquet, the ball was a great success.
+
+@10216
+When the ball was at its height, Joan was dancing, and her garter came loose and slipped from her leg to the floor.
+
+@10217
+Edward III happened to be passing, and saw the garter lying on the floor.
+
+@10218
+Hm? What can this be? It looks like some sort of badge.
+
+@10219
+Edward III picked up the garter and, without much thought, put it on his own knee.
+
+@10220
+Your Majesty, what is that you are wearing on your knee? Is it not a garter?
+
+@10221
+Ah!! That is my...! Why is Your Majesty...?
+
+@10222
+N-No, this is......
+
+@10223
+Ha ha ha...... Father, to put on a thing like that! A garter is hardly fitting dress for the king of a nation, not even here.
+
+@10224
+Ugh, how very careless of me.
+
+@10225
+Edward III had become the laughingstock of the whole hall. But at once the king smiled mischievously and spoke to his son.
+
+@10226
+My prince, before long you will be wearing this garter when you go to the battlefield.
+
+@10227
+What? Father, what do you mean?
+
+@10228
+I mean to found a new order of knights. It shall be called the Order of the Garter, and its emblem will be this garter.
+
+@10229
+And so a new order of knights was founded in England.
+
+@10230
+The new unit type, Knights of the Garter, can now be formed in London.
+
+@10231
+Erzincan, a town in the west of Asia Minor, was ruled by a lord named Taharten.
+
+@10232
+Bayezid, Sultan of the Ottoman Turks, wished to bring this town under his rule, and sent an envoy to Taharten urging him to surrender.
+
+@10233
+Hmm, this is bad. I do not want to surrender, but against the Ottoman Turks we have no hope of winning.
+
+@10234
+Lord Taharten, why not ask for the protection of Lord Timur, who is famed for his skill in war?
+
+@10235
+Timur? The man who rules all of Central Asia?
+
+@10236
+Yes. Send gifts to Lord Timur and ask him to protect us from the Ottoman Turks.
+
+@10237
+I see, that is a good plan. Send an envoy at once.
+
+@10238
+And so Taharten sent an envoy to Timur.
+
+@10239
+Timur accepted Taharten's proposal and sent a letter to Bayezid of the Ottoman Turks.
+
+@10240
+Lord Bayezid, a letter has arrived from someone called Timur.
+
+@10241
+Timur? Now, what country is he lord of? Well, no matter. Just read it.
+
+@10242
+Yes, then...
+
+@10243
+To the great lord Bayezid:
+
+@10244
+The town of Erzincan is under the protection of my empire.
+
+@10245
+Should you send troops against it, I am resolved to avenge it in person. I trust that you will judge wisely.
+
+@10246
+Bayezid, who knew nothing of Timur's fame, was enraged by this letter.
+
+@10247
+He does not know his place! To send a letter like this to me, the Sultan of the Ottoman Empire!
+
+@10248
+Unforgivable! Send him a reply at once! Tell him that I will hunt him to the ends of the earth, catch him and kill him!!
+
+@10249
+Bayezid's reply was delivered to Timur without delay.
+
+@10250
+What it said was more than enough to enrage Timur.
+
+@10251
+Heh heh heh...... This Bayezid seems to be a very ignorant man.
+
+@10252
+Interesting. I shall teach him which of us it is that does not know his place.
+
+@10253
+Timur, the undefeated general, and Bayezid, known as the "Thunderbolt", were about to clash.
+
+@10254
+Henry, we shall name this child Edward. He will surely grow into a fine man.
+
+@10255
+Edward I has been born.
+
+@10256
+In 1227 Genghis Khan, the lord of the Mongol Empire, died.
+
+@10257
+Two years later an assembly (kurultai) was held on the Mongolian steppe to choose his successor.
+
+@10258
+While he lived, Genghis Khan had named his third son, Ogedei, as his successor.
+
+@10259
+But many voices called for his youngest son, Tolui. Tolui was well loved, and it was an old custom of the Mongols that the youngest son inherits.
+
+@10260
+Fearing a struggle over the succession, the senior retainer Yelu Chucai rode in haste to Tolui and urged him to let Ogedei be Khan.
+
+@10261
+Lord Tolui, if we do not respect the will of the late Great Khan, the unity of the Mongols will be lost.
+
+@10262
+......
+
+@10263
+Lord Ogedei also says that the next Khan shall come from the house of Tolui.
+
+@10264
+I understand. I, too, will support my brother's accession.
+
+@10265
+Persuaded by Yelu Chucai, Tolui gave way, and Ogedei safely took the throne as the second Khan.
+
+@10266
+Thanks to you I have become Khan. Now that I am to carry on my father's great work, what should I do first?
+
+@10267
+Before all else comes the conquest of Jin, our mortal enemy.
+
+@10268
+Yes, I hear that Jin is failing fast after the attacks our army has made. Let us destroy it first.
+
+@10269
+Yes, but Jin has fierce generals such as Wanyan Chenheshang. Whatever you do, do not lower your guard.
+
+@10270
+In a single lifetime Genghis Khan had built the Mongols into a great empire.
+
+@10271
+And now his sons were about to begin even greater campaigns.
+
+@10272
+{027c}: the Mongol Empire destroyed Jin.
+
+@10273
+The conquest of Jin was the will of the late Great Khan. Now that it is achieved, I feel as if a weight has been lifted from my shoulders.
+
+@10274
+Great Khan, my warmest congratulations on the conquest of Jin.
+
+@10275
+Brother, please do not speak to me so formally.
+
+@10276
+No, I am the Great Khan's retainer. Even between brothers, the proprieties must be observed.
+
+@10277
+There are many things that I must ask you to teach me, brother. I count on you from now on, too.
+
+@10278
+Yes!
+
+@10279
+Tolui.
+
+@10280
+Yes.
+
+@10281
+We owe this success to your advice. I am grateful to you.
+
+@10282
+I am honored to have been of use. My duty is to make the Great Khan's might known all over the world. For that, command me to do anything at all.
+
+@10283
+Yes, you are most dependable. And your sons are brave warriors, every one of them.
+
+@10284
+My sons have done nothing to deserve the Great Khan's praise.
+
+@10285
+No, no, do not be modest. The eldest, Mongke, is daring, the second, Kublai, is calm, the third, Hulagu, is fierce. Each has fine qualities of his own.
+
+@10286
+Guyuk, you too must grow strong, so as not to be outdone.
+
+@10287
+Yes, father.
+
+@10288
+At any rate, Jin is well and truly destroyed, and I have stout retainers to support me. I could not be happier. Come, drink your fill, all of you. There is plenty more.
+
+@10289
+I would ask the Great Khan to go easy on the drink.
+
+@10290
+Chucai, on such a happy occasion you, too, should let yourself go a little. Here, drink.
+
+@10291
+That was tactless of me. Then I gratefully accept.
+
+@10292
+The Mongol Empire had lost its great leader Genghis Khan, but under his successor it was splendidly united once more, and set out to conquer all of Eurasia.
+
+@10293
+Ogedei Khan's politics has risen.
+
+@10294
+Ogedei Khan's combat has risen.
+
+@10295
+Ogedei Khan's wits have risen.
+
+@10296
+{C6}, my warmest congratulations on the conquest of Jin.
+
+@10297
+We, your retainers, will shrink from no task for the sake of your supremacy, {C6}. Command us as you will from now on, too.
+
+@10298
+Yes. Now that I have lost my brothers, elder and younger, you are the only ones I can rely on. Go on lending me your strength.
+
+@10299
+Jin had once been at the height of its glory, but in the first half of the 13th century, under the onslaught of the Mongol army, its lands grew smaller and smaller.
+
+@10300
+At this rate our nation will be destroyed. What are we to do? I do not want to die yet.
+
+@10301
+Your Majesty, please be calm. Let us join hands with Song in the south and face the Mongol army together.
+
+@10302
+Li Tan, that is useless. Song means to join hands with the Mongols instead, and attack us from both sides.
+
+@10303
+What! Do they not see that once we are destroyed, it will be the turn of Song?
+
+@10304
+Unfortunately, it seems not.
+
+@10305
+Ah! It is hopeless. We are finished.
+
+@10306
+I have news. Wanyan Chenheshang, who was guarding the northern border, has just returned.
+
+@10307
+Oh, general, how is our defense holding?
+
+@10308
+Yes, we have driven back the Mongol cavalry led by Subutai.
+
+@10309
+What! Subutai is the fiercest general of all the Mongols. I would expect no less of Wanyan.
+
+@10310
+Yes, yes. Now you are the only one I can rely on. Save our nation, whatever it takes.
+
+@10311
+Yes, I shall do all I can to live up to your hopes.
+
+@10312
+With General Wanyan Chenheshang as the last bulwark, a desperate resistance against the Mongols was about to begin.
+
+@10313
+{027c}: Jin succeeded in striking back at the Mongol army and seized {026b0206}.
+
+@10314
+Oh! To think that we could take land from the Mongols!
+
+@10315
+I believe it is all thanks to Your Majesty's will to save the nation.
+
+@10316
+No, no, it is thanks to the general's deeds. You are the savior of our nation.
+
+@10317
+Your words honor me more than I deserve.
+
+@10318
+But the war still gives no cause for easy hope. Please go on strengthening our army.
+
+@10319
+True. I hear that Jin, too, had a very strong army when it was first founded.
+
+@10320
+But somewhere along the way we forgot how to fight, and our army has grown weak and soft.
+
+@10321
+We must win back our martial spirit.
+
+@10322
+Yes.
+
+@10323
+Thanks to the great general Wanyan Chenheshang, Jin had escaped destruction. Now it was regaining its strength, and about to walk the road to mastery of the continent once more.
+
+@10324
+Aizong's politics has risen.
+
+@10325
+Aizong's combat has risen.
+
+@10326
+Aizong's wits have risen.
+
+@10327
+Wanyan Chenheshang's politics has risen.
+
+@10328
+Wanyan Chenheshang's combat has risen.
+
+@10329
+Wanyan Chenheshang's wits have risen.
+
+@10330
+In the first half of the 13th century, Pope Gregory IX called on the Holy Roman Emperor Frederick II to go on a crusade.
+
+@10331
+To win the Pope's support for his claim to the imperial throne, Frederick II had once sworn to lead a crusade.
+
+@10332
+But once he was emperor, Frederick II ignored this promise.
+
+@10333
+Argh, when does that man mean to set out?
+
+@10334
+The story that he cannot go because of poor health is a lie. Our spies report that Frederick II is as fit as can be.
+
+@10335
+Curse him, it was only with our support that he became emperor...... And now he forgets what he owes us!
+
+@10336
+Send an envoy at once! If he ignores our call any longer, he will be excommunicated!
+
+@10337
+Yes!
+
+@10338
+Several days later, an envoy from the Pope arrived at the court of the Holy Roman Emperor Frederick II.
+
+@10339
+I hear that the Pope has sent us an envoy.
+
+@10340
+Yes. He says that if you put off the crusade any longer, you will be excommunicated.
+
+@10341
+Hmm, so his patience has run out at last.
+
+@10342
+The Pope is said to be very angry.
+
+@10343
+I have no interest in crusades. I would much rather make friends with Islam and learn from its advanced culture.
+
+@10344
+But it would be a disaster if you were excommunicated.
+
+@10345
+Yes. Have you no good plan?
+
+@10346
+Let us take one small city of Islam, just enough for show, and put the Pope in a better mood.
+
+@10347
+Why not begin with somewhere like Tunis, where our losses are likely to be smallest?
+
+@10348
+Hmm.
+
+@10349
+In answer to the Pope's call, Frederick II was about to set out on a campaign against Islam.
+
+@10350
+{027c}: the Holy Roman Emperor Frederick II captured {026b0206}, a city of Islam.
+
+@10351
+{C6}, the campaign against the powers of Islam has succeeded at last.
+
+@10352
+Yes, now that nagging Pope should be quiet for a while.
+
+@10353
+Yes, for the time being his anger must be appeased.
+
+@10354
+I see. Then shall we go back to the court in Palermo?
+
+@10355
+{C6}, both Europe and Islam are now in great disorder.
+
+@10356
+If the world were ruled by a lord such as you, {C6}, who understands other cultures and is tolerant of other faiths, it would flourish greatly.
+
+@10357
+Will you not go on and extend your power?
+
+@10358
+......
+
+@10359
+If you rule many lands, you will also gain their arts and learning, and you will be able to talk with all kinds of scholars.
+
+@10360
+Hmm, I had never thought of it that way. Perhaps I should give some thought to extending our lands.
+
+@10361
+His scholar's curiosity aroused, Frederick II began to take an interest in extending his lands, and was about to set out on foreign campaigns.
+
+@10362
+Frederick II's politics has risen.
+
+@10363
+Frederick II's combat has risen.
+
+@10364
+In 1226 King Louis VIII of France died of illness, and Prince Louis became king at the age of 12. This was Louis IX, later known as "the Saint".
+
+@10365
+His mother Blanche became regent for the young Louis IX, and the days went by in peace.
+
+@10366
+Lady Blanche, is it not time to arrange a match for His Majesty?
+
+@10367
+A match? You mean that Louis should marry?
+
+@10368
+If he takes a consort and has an heir, I believe the royal house will be secure.
+
+@10369
+Indeed...... Such things may be better done early. Very well, I leave the arrangements to you.
+
+@10370
+Yes, as you wish.
+
+@10371
+However, I have conditions for the woman who is to be his consort.
+
+@10372
+What conditions might they be?
+
+@10373
+First, she must be virtuous. And she must not be too beautiful. That is the kind of woman I want.
+
+@10374
+Blanche wanted to choose a plain woman, so that her son Louis IX would not lose his head over his consort and fall into idle ways.
+
+@10375
+And so the search for a bride for Louis IX began. Before long a candidate was chosen, and the two were formally introduced.
+
+@10376
+Your Majesty, this is the lady who is to be your consort.
+
+@10377
+I am Marguerite. I hope that I find Your Majesty in good health.
+
+@10378
+Oh, how beautiful!
+
+@10379
+Quite contrary to Blanche's conditions, the bride Marguerite was a very beautiful girl.
+
+@10380
+Louis IX took to his bride at first sight, and a grand wedding was held. But his mother Blanche was, of course, unhappy with this marriage.
+
+@10381
+After the two were married, Blanche had them watched, so that they would not meet more than was necessary.
+
+@10382
+And when she learned that they were meeting in secret, she scolded the couple like a raging fire.
+
+@10383
+You two need think of nothing but making an heir! There is no need for you to meet otherwise! And you should not even have the time for it!
+
+@10384
+Blanche's harsh treatment gradually became more than they could bear.
+
+@10385
+I cannot stand living like this any longer. We are husband and wife, and yet we cannot even meet freely.
+
+@10386
+Marguerite, bear it just a little longer. I will be sure to make my mother grant us our freedom.
+
+@10387
+How......?
+
+@10388
+I mean to go to war abroad and extend the lands of France. If I succeed, my mother will accept me as a grown man and stop interfering.
+
+@10389
+To make his mother Blanche accept his love for his wife Marguerite, Louis IX was planning to advance into other lands.
+
+@10390
+{027c}: King Louis IX of France captured {026b0206}.
+
+@10391
+{C6}, it was a splendid success.
+
+@10392
+Yes. Now my mother will accept me as a true king, and my wife and I can......
+
+@10393
+Hm? What is it? What is all that noise?
+
+@10394
+Terrible news. Your mother, Lady Blanche, has passed away!
+
+@10395
+M-Mother has!
+
+@10396
+Mother, I wanted you to see me now that I have become a man.
+
+@10397
+Sob, sob, sob......
+
+@10398
+My wife, do you weep for my mother, too?
+
+@10399
+No. To be honest, I did not like your mother very much. But when I see Your Majesty grieving, I feel so sorry for you that the tears just come...
+
+@10400
+I see...... Now that I have lost my mother, you are the only support my heart has. Stay with me forever.
+
+@10401
+Yes, I shall never leave your side.
+
+@10402
+Louis IX overcame his mother's death, and swore in his heart to become a fine king.
+
+@10403
+Louis IX's politics has risen.
+
+@10404
+Louis IX's combat has risen.
+
+@10405
+Louis IX's wits have risen.
+
+@10406
+In 1370 the general Timur, a noble of Mongol descent, united Central Asia and founded a dynasty.
+
+@10407
+Timur's fame spread through the neighboring lands in no time. One day a general came to see him.
+
+@10408
+Lord Timur, a general of the Golden Horde asks for an audience. What shall we do?
+
+@10409
+The Golden Horde? That is a nation of the Mongols. He is a guest and a kinsman. Show him in at once.
+
+@10410
+I am most grateful to you for granting me an audience. I am of the royal family of the Golden Horde, and my name is Tokhtamysh.
+
+@10411
+Hm, and what brings you here today?
+
+@10412
+The truth is that our Golden Horde is on the brink of ruin.
+
+@10413
+Oh, tell me more.
+
+@10414
+Yes. A treacherous retainer named Mamai wields all the power. He makes and unmakes khans at will, and has thrown the nation into great disorder.
+
+@10415
+I want to bring down Mamai somehow and save my nation. Then I heard of your fame in war, Lord Timur, and I have come to ask you to lend me troops.
+
+@10416
+(Hmm, this is no ordinary man.)
+
+@10417
+Very well, I shall lend you my troops. Go and save the Golden Horde from its peril.
+
+@10418
+Oh! Do you mean it? I shall never forget this great kindness.
+
+@10419
+And so Tokhtamysh borrowed troops from Timur and went back to the Golden Horde.
+
+@10420
+A while later......
+
+@10421
+Your Majesty, it seems that Tokhtamysh has defeated Mamai and united the Golden Horde.
+
+@10422
+Ha ha ha, that man is quite something.
+
+@10423
+With Tokhtamysh in the Golden Horde, we need not worry about our northern border for now.
+
+@10424
+Yes. Then shall we try our luck in the west?
+
+@10425
+Timur set out on a campaign to the west at once. But......
+
+@10426
+Your Majesty! Terrible news. They say that Tokhtamysh's army is marching on our capital, Samarkand.
+
+@10427
+He has tricked me! Curse you, Tokhtamysh! Back to Samarkand at once!
+
+@10428
+Tokhtamysh had tried to take Samarkand while Timur was away, but he failed, as Timur was quick to bring his army back.
+
+@10429
+Curse that Timur, to come back so soon. It cannot be helped. This time we withdraw.
+
+@10430
+But that Tokhtamysh! To repay kindness with treachery is unforgivable.
+
+@10431
+Ha ha ha!
+
+@10432
+Y-Your Majesty?
+
+@10433
+He is just the man I took him for. For the sake of his ambition, he does not shrink even from betraying his benefactor.
+
+@10434
+Interesting. I was just growing bored for want of an enemy worth fighting.
+
+@10435
+Timur and Tokhtamysh, each with the dream of becoming a second Genghis Khan, were about to clash.
+
+@10436
+Tokhtamysh of the Golden Horde challenged Timur, the master of the west, but he was beaten by Timur's fierce counterattack.
+
+@10437
+{C6}, we have defeated that traitor at last.
+
+@10438
+He was quite a formidable man, but there is no one who can stand in the way of my supremacy.
+
+@10439
+It is as you say. No one but you, {C6}, can achieve the great work of restoring the Mongol Empire.
+
+@10440
+Yes. While we have the momentum from beating Tokhtamysh, we shall destroy the neighboring countries, too.
+
+@10441
+Yes.
+
+@10442
+Not even Tokhtamysh, the crafty hero who had risen in the declining Golden Horde, was able to win against Timur.
+
+@10443
+Timur's politics has risen.
+
+@10444
+Timur's combat has risen.
+
+@10445
+Timur's wits have risen.
+
+@10446
+Tokhtamysh of the Golden Horde challenged Timur, the master of the west, and was beaten. So ended his stormy life.
+
+@10447
+{C6}, we have put that traitor to death at last.
+
+@10448
+He was a man too good to kill. But for that very reason, I could not let him live.
+
+@10449
+Without Tokhtamysh, the Golden Horde is nothing to fear. We shall destroy it in one blow.
+
+@10450
+In the middle of the 14th century, the Yuan rule of China was already showing signs of collapse.
+
+@10451
+The Yuan emperor was mad for Tibetan Buddhism (Lamaism) and neglected government, while the strife among his ministers grew ever worse. Then plagues and disasters struck again and again, and the nation sank into the depths of unrest.
+
+@10452
+At last, in 1351, a popular religious society known as the White Lotus rose in revolt against the Yuan. This is what is known as the Red Turban Rebellion.
+
+@10453
+Zhu Yuanzhang, one of the generals of the Red Turbans, made his name amid the chaos, and his power grew rapidly.
+
+@10454
+Zhu Yuanzhang defeated the Yuan army and his rival warlords and united South China. In 1368 he took the imperial throne at Nanjing and founded the Ming.
+
+@10455
+Riding high, Zhu Yuanzhang sent an army to Dadu for the final battle against the Yuan. But the Yuan emperor Toghon Temur fled to the north without a fight, and so escaped destruction.
+
+@10456
+Xu Da, how do matters stand with the Yuan now?
+
+@10457
+Yes, Toghon Temur is still alive and well, and holds on to his power at Karakorum.
+
+@10458
+Oh, so that coward is still alive?
+
+@10459
+Your Majesty, do you know the rumor that is going around about Toghon Temur?
+
+@10460
+What rumor?
+
+@10461
+They say that Toghon Temur is the true son of Emperor Gong, the last emperor of Southern Song.
+
+@10462
+~
+
+@10463
+When his capital Lin'an fell, Emperor Gong surrendered to the Mongols, took his vows and became a monk.
+
+@10464
+But he had fathered a child before he took his vows, and that child, it seems, is Toghon Temur.
+
+@10465
+When Toghon Temur learned the secret of his birth, he bitterly hated the Mongols, and threw the nation into disorder on purpose...... So the rumor goes.
+
+@10466
+I see.
+
+@10467
+Then let us have Toghon Temur do us one more favor.
+
+@10468
+Prepare for a campaign to the north. We shall finish off the Mongols.
+
+@10469
+To complete the unification of China, Zhu Yuanzhang was about to hunt down the Yuan, who had fled to the north.
+
+@10470
+{027c}: Zhu Yuanzhang at last destroyed the Yuan dynasty.
+
+@10471
+At last we have been able to crush what was left of the Mongols.
+
+@10472
+To conquer the Mongols was the dearest wish of us Han Chinese.
+
+@10473
+Ever since Southern Song was destroyed by the Mongols, we have lived through an age of suffering, but now that, too, is over.
+
+@10474
+Yes. I hear that when Southern Song fell, many loyal retainers followed their emperor in death. Now they can rest in peace.
+
+@10475
+Yes. We must stand together as one, so that this land of China will never again be exposed to the threat of other peoples.
+
+@10476
+I hear that in the west a man named Timur is extending his power. Let us train our troops well and prepare against foreign enemies.
+
+@10477
+Timur...... The man who calls himself a descendant of Genghis Khan?
+
+@10478
+Yes. Timur has set his heart on restoring the Mongols, and sooner or later he is sure to turn his spear on us, too.
+
+@10479
+As long as he claims to be an heir of the Mongols, he is our mortal enemy. I shall never let him set foot on the soil of China.
+
+@10480
+Yes!
+
+@10481
+And so Zhu Yuanzhang destroyed the Yuan, ruled all of China and opened a new age. Now, to face the new and strong enemy that had appeared in the west, he was about to strive to build up his nation's strength.
+
+@10482
+I shall see to it that nothing is overlooked.
+
+@10483
+And so Zhu Yuanzhang destroyed the Yuan, ruled all of China and opened a new age. Now, for the further growth of his empire, he was about to strive to build up his nation's strength.
+
+@10484
+Zhu Yuanzhang's politics has risen.
+
+@10485
+Zhu Yuanzhang's combat has risen.
+
+@10486
+Zhu Yuanzhang's wits have risen.
+
+@10487
+Xu Da's combat has risen.
+
+@10488
+The Byzantine Empire, which had flourished as the heir of the Roman Empire, was in steep decline in the 14th century, hard pressed by the rising Ottoman Turks, and was losing the vigor of old.
+
+@10489
+When the Ottoman Turks moved into the Balkans, all that was left to the Byzantine Empire was the land around its capital, Constantinople. The fate of the empire was truly like a candle in the wind.
+
+@10490
+And so the Byzantine emperor John V decided to visit the nations of Western Europe in person and ask for their help.
+
+@10491
+I beg you to send troops to save my country.
+
+@10492
+I understand what you say. We shall consider it.
+
+@10493
+No, unless you send us reinforcements this very moment, my country......
+
+@10494
+There is no need to worry. We have God's protection.
+
+@10495
+......
+
+@10496
+With the end of the age of the crusades, the nations of Western Europe were losing interest in the east. Not one of them was willing to hold out a helping hand to the Byzantine Empire any more.
+
+@10497
+John V left the Pope empty-handed. And when he stopped in Venice on his way, something unforeseen happened.
+
+@10498
+Well, well, if it is not John V. What a good place to meet you.
+
+@10499
+We have lent Your Majesty quite a large sum of money. Would you kindly pay it back right now, down to the last coin?
+
+@10500
+W-Wait. My country has nothing to spare at the moment.
+
+@10501
+That puts us in a difficult position. Then we shall keep Your Majesty with us until you have paid it back.
+
+@10502
+Venice took John V prisoner. In exchange for his release, it demanded that the Byzantine Empire repay the debt together with outrageous interest.
+
+@10503
+What! My father has been seized by Venice? What a cruel thing to do!
+
+@10504
+Your Highness, our country has nothing left to pay the debt with. I am sorry to say it, but why not forget His Majesty and take the throne yourself?
+
+@10505
+You fool! Do you tell me to abandon my father! I will pay back the debt, whatever it takes.
+
+@10506
+Crown Prince Manuel raised the money by selling everything he owned, and made Venice release Emperor John V.
+
+@10507
+Manuel, I am sorry. Not only was I refused help, but I let it come to this.
+
+@10508
+No, please do not let it trouble you. If no help is coming, what matters now is that we must drive back the Ottoman Turks by ourselves.
+
+@10509
+Yes, I was wrong to count on the help of other countries. We must find a way out of this plight by our own strength alone.
+
+@10510
+The Byzantine Empire gathered the last of its strength, and was about to challenge the Ottoman Turks.
+
+@10511
+{027c}: the Byzantine Empire took Bursa, the home base of the Ottoman Turks.
+
+@10512
+Father, at last we have beaten the Ottoman Turks.
+
+@10513
+Yes, now our nation, too, can win back its dignity.
+
+@10514
+But we cannot tell when this city of Constantinople will be threatened by the infidels again. We must not lower our guard.
+
+@10515
+It is not only the infidels. The Christian nations, too, are watching us like hungry tigers.
+
+@10516
+Our nation shone so brightly in medieval Europe, and now not even a shadow of that authority is left.
+
+@10517
+More than 1000 years have gone by since the Roman Empire moved its capital to Constantinople. Times change.
+
+@10518
+Father, there is no need to lose heart. Look, have we not beaten the Ottoman Turks?
+
+@10519
+Y-Yes, that is so. It is just as you say. We shall make a fresh start, and bring back the glory of the empire once more.
+
+@10520
+After fierce fighting with the Ottoman Turks, the Byzantine Empire had escaped destruction. To win back the glory of its golden age, the emperor and his son were about to strive to restore the nation's strength.
+
+@10521
+John V's politics has risen.
+
+@10522
+John V's combat has risen.
+
+@10523
+John V's wits have risen.
+
+@10524
+Manuel II's politics has risen.
+
+@10525
+Manuel II's combat has risen.
+
+@10526
+Manuel II's wits have risen.
+
+@10527
+In 1337, when the Capetian dynasty of France had died out, King Edward III of England claimed the throne and invaded France. It was the outbreak of the Hundred Years' War.
+
+@10528
+Soon after the war began, the deeds of Edward III and his eldest son, Edward the Black Prince, gave England an overwhelming advantage.
+
+@10529
+In 1356, at the Battle of Poitiers, King John II of France was beaten by the English army and taken prisoner, and the morale of the French army fell to the ground.
+
+@10530
+John II was released on condition that he pay a ransom, but he despaired at the outrageous sum demanded, went back to London of his own will and became a prisoner once more.
+
+@10531
+John II died in London, and his eldest son Charles took the throne. Six more years went by.
+
+@10532
+To avenge my father's bitter end, we must beat the English army by all means.
+
+@10533
+War takes a great deal of gold and food. Leave domestic affairs to me, Nicole.
+
+@10534
+Nicole Oresme was the foremost scholar of his day, versed in every field from economics to natural science.
+
+@10535
+Yes, with you here I need not worry about paying for the war. I am relying on you.
+
+@10536
+Yes!
+
+@10537
+Du Guesclin, I leave the command of the war to you.
+
+@10538
+Yes. I was little better than a bandit, and Your Majesty made me commander of the royal army. To repay that kindness, too, I shall be sure to crush the English army.
+
+@10539
+Du Guesclin was a warrior famed for his courage. Charles V had singled him out, knighted him and appointed him Constable, commander of the royal army.
+
+@10540
+Yes, with able retainers such as you, we are sure to win this war.
+
+@10541
+To put an end to its long struggle with England, France was about to begin its counterattack.
+
+@10542
+{027c}: France destroyed England, its enemy of many years.
+
+@10543
+Your Majesty, our dearest wish has been granted at last. Now the late king, too, can rest in peace.
+
+@10544
+This invasion by England was the greatest crisis in the history of France. But thanks to you, we have come through it.
+
+@10545
+The English army is full of fierce generals. I am surprised myself that we were able to beat it.
+
+@10546
+No, general, your strategy was brilliant. This victory was by no means a matter of luck.
+
+@10547
+That is entirely true.
+
+@10548
+I can only bow in awe before Your Majesty's keen eye for people of talent.
+
+@10549
+With such gifts you could bring many brave generals and wise men to your side, and rule even the whole of Europe.
+
+@10550
+King Charles V of France had beaten England and won back the glory of France. Supported as ever by his able and loyal retainers, he was about to seek even greater supremacy in Europe.
+
+@10551
+Charles V's politics has risen.
+
+@10552
+Charles V's combat has risen.
+
+@10553
+Charles V's wits have risen.
+
+@10554
+Nicole Oresme's politics has risen.
+
+@10555
+Du Guesclin's combat has risen.
+
+@10556
+{027c}: at the castle of Ashikaga Yoshimitsu
+
+@10557
+The rule of my shogunate has grown stable, and culture, too, seems to flourish more and more.
+
+@10558
+Yes, and that, too, must be the fruit of your good rule, {C6}.
+
+@10559
+By the way, what would you say to building a new and magnificent temple, to show the authority of the shogunate?
+
+@10560
+What! Build a temple, you say?
+
+@10561
+Yes. There is suitable land near the Kitayama villa in Kyoto.
+
+@10562
+Hmm. But how much would it cost?
+
+@10563
+It would take 10000 gold. What do you say?
+
+@10564
+{026b0206} has {02720206} gold.\nPay 10000 gold and build the temple?
+
+@10565
+Very well. We shall build a temple worthy of my power.
+
+@10566
+Yes. Then we shall set to work at once.
+
+@10567
+Let us not. Somehow I am not in the mood.
+
+@10568
+Yes!
+
+@10569
+{C6}, the temple we have been building in Kyoto is finished at last.
+
+@10570
+Oh, this is splendid. The first floor is in the style of a court palace, and the second in the style of a warrior's house.
+
+@10571
+Yes. To symbolize your new reign, {C6}, it is built as a union of court culture and warrior culture.
+
+@10572
+Yes, I like it. Let us name this temple Kinkakuji, the Temple of the Golden Pavilion.
+
+@10573
+The Building culture of Kyoto has risen.
+
+@10574
+The culture item "Kitayama Culture" was created in the Muromachi Shogunate.
+
+@10575
+The plague seems to be terrible of late...
+
+@10576
+Who can say that I will not catch it, too? Ah, how frightening it is.
+
+@10577
+{C6}, you look gloomy. What is the matter?
+
+@10578
+Oh, Boccaccio. With the plague raging like this, my spirits are so very low...
+
+@10579
+I see. Then, {C6}, I have just the book to take your mind off such gloomy thoughts.
+
+@10580
+Oh, and what book is that?
+
+@10581
+It is my own humble work, the "Decameron".
+
+@10582
+The "Decameron"?
+
+@10583
+"Decameron" means the tale of ten days.
+
+@10584
+To escape the Black Death, some nobles gather at a villa in the country...
+
+@10585
+Every day each of them tells one tale, and so they pass ten days comforting one another.
+
+@10586
+I see. That is just how I feel right now.
+
+@10587
+Read this, and your gloom is sure to be blown away.
+
+@10588
+The culture item "Decameron" was obtained.
+
+@10589
+......y... took... our city...
+
+@10590
+...Zzzzz... Mm...
+
+@10591
+...You took our city from us...
+
+@10592
+What do you mean?
+
+@10593
+...!? Can you mean {026b0206}?
+
+@10594
+Yes... We were driven from our place of rest, and you shall feel our grudge in your own flesh.
+
+@10595
+What nonsense... Guards! Is there no one here!
+
+@10596
+{C6}, what is the matter, so late at night?
+
+@10597
+What were you doing, to let someone like this get into the castle?
+
+@10598
+Er... Was there someone else here?
+
+@10599
+What! Can you not see him!?
+
+@10600
+Hahaha! You may not have done it with your own hands, but never forget the weight of what you did when you laid a city waste.
+
+@10601
+Eek! What was that laugh just now? It chills me to the bone.
+
+@10602
+The owner of the voice was nowhere to be seen. Only that strange laugh echoed through the castle...
+
+@10603
+The next day the rumor of a ghost spread through the castle in no time. The uproar was so great that some soldiers even deserted.
+
+@10604
+The loyalty of your retainers has fallen.
+
+@10605
+The standing army of {02860201} has shrunk.
+
+@10606
+We have not seen Lord {021e0201} lately, have we?
+
+@10606.1
+It has been so long since we were last invited to a feast.
+
+@10607
+True...
+
+@10607.1
+Yes...
+
+@10607.2
+Yes, really...
+
+@10608
+Leave it to me. There is nothing for it but my charms...
+
+@10609
+My, my.
+
+@10609.1
+(Giggle)
+
+@10609.2
+Hah!
+
+@10610
+(Grr!)
+
+@10611
+W-What is that supposed to mean! How rude!
+
+@10611.1
+Hmph! Do you have something to say to me?
+
+@10612
+Frankly, it might be different with me, who have both brains and beauty, but with you, well...
+
+@10612.1
+Oh, is such a great role not too hard for you? I just think that I am better suited to a task like that.
+
+@10613
+Oh? I cannot let that pass. Are you forgetting that I am the king's favorite?
+
+@10613.1
+Stop it, both of you. This is the time for all of us to work together and hold a feast...
+
+@10614
+You stay out of this! Listen to me. More than anyone else, I am the king's...
+
+@10614.1
+Do not make me laugh! Who else is there but me...
+
+@10615
+What is this! I keep quiet, and you get carried away... I am the one who comes first!!
+
+@10615.1
+Eeek, I have had enough! Do as you please, all of you!!
+
+@10616
+And you! I always thought it was sly of you to play the good girl all the time!
+
+@10616.1
+So you show your true face at last. You are never honest, are you!
+
+@10617
+{C6}, terrible news. Your consorts are having a dreadful fight...
+
+@10618
+What!? I see. I shall go at once.
+
+@10619
+I see, there is something in what each of you says. Let us put this behind us and hold a feast.
+
+@10620
+It is too late for that. It will take more than a feast to settle this.
+
+@10620.1
+My feelings are not to be soothed so easily.
+
+@10621
+All right, all right. Then I shall give each of you a present. Ask for anything you like.
+
+@10622
+Very well. If you go that far for us, I shall say no more.
+
+@10623
+......You see? I told you to leave it to me, and it turned out just as I said.
+
+@10624
+Oh my!
+
+@10624.1
+Oh?
+
+@10625
+Well, I suppose it cannot be helped.
+
+@10625.1
+That was what I had in mind from the start, too.
+
+@10626
+Good grief...
+
+@10626.1
+"Strength, thy name is woman," it seems.
+
+@10627
+The gold reserve of {02860201} has shrunk.
+
+@10628
+{021e0201}, king who came from {02870201}...
+
+@10629
+!?
+
+@10630
+Hm...?
+
+@10631
+My name is {0210}. I once ruled this land.
+
+@10632
+And I see in you the one who can calm the upheaval of the continent.
+
+@10633
+Your fortune has drawn even me to you. You are worthy to be entrusted with my great wish.
+
+@10633.1
+It was the will of heaven that you came to this land. I shall grant you my power!
+
+@10634
+What an honor...
+
+@10634.1
+Oh, how fortunate I am...
+
+@10635
+Oh, I am grateful for that.
+
+@10636
+Both peace and war are brought about by the king himself and no one else. Mark that well.
+
+@10636.1
+A true king is one who rules a world in disorder. I look forward to your great deeds.
+
+@10637
+When I awoke, there was no one there. Of course I could not believe it... But I clearly felt that something was different from the day before...
+
+@10638
+Was that a dream that comes true...? No, that does not matter.
+
+@10639
+Now there is no one who is a match for me. Come, let us rule the world!
+
+@10640
+The {0210} culture of {02860201} has risen.
+
+@10641
+In {026b0206}, {0258020b}...
+
+@10642
+{C6}, it seems our food is running rather low.
+
+@10642.1
+{C6}, our food is running rather low.
+
+@10643
+Hmm, at this rate we will let our people starve. What are we to do?
+
+@10643.1
+Yes, it is true that at this rate we will let our people starve. What are we to do?
+
+@10644
+From now on we must till the land well, so that this never happens again.
+
+@10644.1
+From now on we must till the land well, so that this never happens again.
+
+@10645
+But for the time being we have no choice but to get by with the food we have.
+
+@10645.1
+But for the time being we have no choice but to get by with the food we have.
+
+@10646
+Hmm, that is so.
+
+@10646.1
+Hmm, that is so.
+
+@10647
+That night...
+
+@10648
+~
+
+@10649
+Mumble, mumble...
+
+@10650
+{021e0201}, wake up.
+
+@10651
+Hm? Ah...! Who are you? How did you come to be at my bedside...
+
+@10652
+I am the god of plenty, who rules this land... {021e0201}, it seems that you are troubled by a lack of food.
+
+@10653
+Yes, in truth I have been racking my brains over that very thing...
+
+@10654
+{021e0201}, I shall help you with my power, just this once.
+
+@10655
+From now on, strive to build a nation of plenty, and see that your people do not suffer from hunger.
+
+@10656
+Yes, thank you very...... Ah, gone!
+
+@10657
+What on earth was that?
+
+@10658
+The next morning...
+
+@10659
+Hmm, was it a dream, what happened last night......?
+
+@10660
+Oh, {C6}, so this is where you were.
+
+@10660.1
+Oh, {C6}, so this is where you were.
+
+@10661
+Hm, what is it? Why the hurry?
+
+@10661.1
+Hm, what is it? Why the hurry?
+
+@10662
+The truth is, the provisions in the storehouse have grown before we knew it... Could someone have donated them?
+
+@10662.1
+The truth is, the provisions in the storehouse have grown before we knew it... Could someone have donated them?
+
+@10663
+What! Then last night was not a dream!
+
+@10664
+It is a great thing to receive the blessing of a god. Let us never forget to be grateful, and work hard.
+
+@10665
+The food reserve of {026b0206} has grown.
+
+@10667
+Oh, {C6}, so this is where you were.
+
+@10667.1
+Oh, {C6}, so this is where you were.
+
+@10668
+Hm, {C5}, what is it? Why the hurry?
+
+@10668.1
+Hm, {C5}, is it you? What is it? Why the hurry?
+
+@10669
+The truth is, treasure has been found in a cave in our lands.
+
+@10669.1
+The truth is, treasure has been found in a cave in our lands.
+
+@10670
+What, treasure? In which cave? Please show me the way.
+
+@10670.1
+What, treasure? In which cave? I shall go and see it, too. Show me the way.
+
+@10671
+{C6}, this is the treasure.
+
+@10671.1
+{C6}, this is the treasure.
+
+@10672
+Hmm, but why should there be treasure in a place like this...?
+
+@10673
+It seems to be the treasure of an ancient dynasty.
+
+@10673.1
+It seems to be the treasure of an ancient dynasty.
+
+@10674
+Is it worth anything?
+
+@10674.1
+Is it worth anything?
+
+@10675
+Yes, it should bring a large sum if we sell it to a merchant.
+
+@10675.1
+Yes, it should bring a large sum if we sell it to a merchant.
+
+@10676
+I see. This is truly good fortune sent by heaven. Let us gratefully use this treasure for our nation.
+
+@10677
+The gold reserve of {026b0206} has grown.
+
+@10678
+There is no general to whom you can cede the throne.
+
+@10679
+In last night's dream I was told that to change rulers and set a new tide in motion is the way for this nation to prosper even more. And so I mean to give up my seat. No one objects?
+
+@10679.1
+My {02850201} has come this far, but it suits me best to be on the move. I wish to cede the throne, watch over the new ruler, and start afresh as a simple general. Please understand, all of you.
+
+@10679.2
+The time when a man is needed most is also the time to leave. I, too, am a little tired. Perhaps now is the time when a new king is needed.
+
+@10680
+Name your successor.
+
+@10681
+I am {021e0201}, the new {C198} of {02850201}. I will do my utmost to be worthy of my predecessor, {021e0202}.
+
+@10681.1
+From today I, {021e0201}, am the {C198} of {02850201}. I count on all of you.
+
+@10681.2
+I am {021e0201}, the new {C198}.\pWhatever my predecessor was, I will follow the path I believe in. See that you all do the same.
+
+@10682
+To think my husband has become {C198}... It is like a dream.
+
+@10682.1
+{021e0201}, I will follow you for the rest of my life.
+
+@10682.2
+How I have waited for this day... My heart is overflowing with joy.
+
+@10682.3
+Please become a wise ruler, one who is a match for your predecessor.
+
+@10682.4
+Busy days lie ahead.\pPlease, take care of your health above all.
+
+@10682.5
+Even when you are a great man, please do not abandon me.
+
+@10682.6
+Oh, what a splendid {C198} you have become. I am so happy.
+
+@10682.7
+The future of this country rests upon your shoulders.
+
+@10682.8
+Now I must hurry and bear you an heir, mustn't I?
+
+@10683
+Such bearing at your age... You have the makings of a ruler.
+
+@10683.1
+Lord {021e0202}, I, {021e0201}, shall always remain your loyal retainer.
+
+@10683.2
+I am overcome with emotion.
+
+@10683.3
+With bearing in no way inferior to your predecessor's, you will make a fine ruler.
+
+@10683.4
+Things will get busy from here.
+
+@10683.5
+What a magnificent sight... I am overjoyed.
+
+@10683.6
+No one but you can carry on the dream of your predecessor.
+
+@10683.7
+All the people look up to you, Lord {021e0202}.
+
+@10683.8
+Now you must produce an heir as soon as possible.
+
+@10683.9
+The world has been waiting for you to appear. Come, let us set out on the road to conquering the world.
+
+@10683.10
+Lord {021e0202}, please be a fine ruler, equal to your predecessor!
+
+@10683.11
+The world is now in an age of upheaval, but there is nothing to fear. All of us, your retainers, shall protect you, Lord {021e0202}.
+
+@10683.12
+All of us, your retainers, offer you our heartfelt congratulations.
+
+@10683.13
+Let us show the world that this is now the age of Lord {021e0202}!
+
+@10683.14
+Today a new age has dawned for {02850202}!
+
+@10684
+{021e0201} has succeeded and become the new ruler of {02850201}.
+

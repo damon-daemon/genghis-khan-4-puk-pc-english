@@ -1,0 +1,1321 @@
+# labels in the help pictures (tools/hlpgfx.py): N (TN = tutorial)<TAB>x0 y0 x1 y1 options<TAB>English
+# m2: medium map
+2	4 4 90 17 lf	Medium Map
+2	13 28 52 41 cf	Terrain
+2	58 31 94 42 cf	Region
+2	100 31 137 42 cf	Control
+2	144 31 181 42 c	Blank
+2	17 230 43 243 l	Show
+2	29 248 62 262 lf	City
+2	77 248 111 262 lf	Road
+2	124 247 151 262 lf	Sea
+2	176 230 207 243 l	Region
+2	190 248 262 262 cf	Mongolia
+2	302 246 354 260 cf	Close
+# m4: units and cities
+4	152 27 195 50 l	City
+4	258 36 291 54 cf	Ruler
+4	223 71 256 89 cf	Gen.
+4	273 85 306 104 cf	Gen.
+4	162 114 213 129 cf	Gold etc.
+4	106 129 140 146 l	Create
+4	210 129 246 146 l	Disband
+4	29 162 62 179 cf	Gen.
+4	218 159 251 177 cf	Gen.
+4	401 162 433 179 cf	Gen.
+4	30 190 96 208 cf	Unit
+4	219 187 285 205 cf	Unit
+4	402 190 468 208 cf	Unit
+4	146 175 184 193 l	Sortie
+4	330 175 366 192 l	Enter
+# m5: strategy screen
+5	14 3 300 13 ltf	Genghis Khan IV with Power-Up Kit
+5	4 15 38 25 ltf	File
+5	42 15 76 25 ltf	End Turn
+5	80 15 134 25 ltf	Go To
+5	140 15 188 25 ltf	Map View
+5	193 15 238 25 ltf	Lists
+5	243 15 290 25 ltf	Vassals
+5	295 15 342 25 ltf	Move Map
+5	346 15 390 25 ltf	Toolbar
+5	394 15 426 25 ltf	Settings
+5	427 15 460 25 ltf	Help
+5	2 29 54 39 ltf	1189 New Year
+5	56 29 90 39 ltf	Mongolia
+5	100 29 150 39 ltf	Forest
+5	312 29 390 39 ltf	Sell: 0.9  Buy: 1.9
+5	8 79 80 91 ltf	City: Onon
+5	14 97 43 108 ctf	General
+5	48 97 77 107 ctf	Culture
+5	80 97 108 107 ctf	Net
+5	112 97 140 107 ct	Goods
+5	144 97 178 107 ctf	Items
+5	181 97 187 107 ltf	T
+5	74 116 94 129 ltf	Name
+5	95 116 165 129 ltf	Onon
+5	74 129 94 142 ltf	Nat.
+5	95 129 165 142 ltf	Mongol
+5	74 142 94 156 ltf	Lord
+5	95 142 170 156 ltf	Genghis Khan
+5	74 156 94 169 ltf	Size
+5	126 156 146 169 ltf	Gen.
+5	74 169 101 182 ltf	Def.
+5	126 169 158 182 ltf	Wounded
+5	74 182 96 195 ltf	Gold
+5	126 182 150 195 ltf	Men
+5	74 195 95 208 ltf	Food
+5	126 195 154 208 ltf	Goods
+5	156 195 190 208 ltf	1 / 16
+5	17 225 42 237 ctef	Auto
+5	48 225 75 237 ctef	Lord
+5	80 225 107 237 ctf	Sell
+5	112 225 139 237 ctf	Buy
+5	144 225 171 237 ctf	Banish
+5	17 239 42 251 ctf	Hire
+5	48 239 75 251 ctef	Marry
+5	80 239 107 251 ctf	Feast
+5	112 239 139 251 ctef	Raze
+5	144 239 171 251 ctf	Cede
+5	182 225 208 237 ctf	Nation
+5	213 225 241 237 ctf	General
+5	246 225 273 237 ctef	Units
+5	182 239 224 251 ctf	Road
+5	230 239 272 251 ctf	Wall
+5	151 254 172 266 lt	Draft
+5	203 255 235 265 ctf	Close
+5	212 98 238 119 p	cmd.808.0
+5	246 98 272 119 p	cmd.805.0
+5	212 122 238 143 p	cmd.789.0
+5	246 122 272 143 p	cmd.793.0
+5	212 147 238 168 p	cmd.785.0
+5	246 147 272 168 p	cmd.773.0
+5	212 171 238 192 p	cmd.801.3
+5	246 171 272 192 p	cmd.777.3
+5	212 195 238 216 p	cmd.797.3
+5	246 195 272 216 p	cmd.781.3
+5	401 80 440 91 ltf	Small Map
+5	316 314 350 324 ltf	Power-Up
+# m6: city window
+6	5 6 120 22 lf	City: Onon
+6	19 39 62 54 cf	General
+6	77 40 122 54 cf	Culture
+6	135 40 178 54 cf	Net
+6	194 40 238 54 c	Goods
+6	250 40 307 54 cf	Items
+6	317 40 327 54 lf	T
+6	123 74 155 90 lf	Name
+6	162 74 280 90 lf	Onon
+6	123 98 155 114 lf	Nat.
+6	162 98 280 114 lf	Mongol
+6	123 121 155 138 lf	Lord
+6	162 121 280 138 lf	Genghis Khan
+6	123 146 155 162 lf	Size
+6	217 146 250 162 lf	Gen.
+6	123 169 168 185 lf	Def.
+6	217 169 264 185 lf	Wounded
+6	123 192 155 208 lf	Gold
+6	217 192 250 208 lf	Men
+6	123 216 155 232 lf	Food
+6	217 216 264 232 lf	Goods
+6	270 216 328 232 lf	1 / 16
+6	14 268 66 285 cef	Auto
+6	72 268 124 285 cef	Lord
+6	130 268 182 285 cf	Sell
+6	188 268 240 285 cf	Buy
+6	246 268 298 285 cf	Banish
+6	14 295 66 312 cf	Hire
+6	72 295 124 312 cef	Marry
+6	130 295 182 312 cf	Feast
+6	188 295 240 312 cef	Raze
+6	246 295 298 312 cf	Cede
+6	314 268 366 285 cf	Nation
+6	372 268 424 285 cf	General
+6	430 268 482 285 cef	Units
+6	314 295 395 312 cf	Road
+6	402 295 482 312 cf	Wall
+6	264 322 298 339 l	Draft
+6	350 322 420 337 cf	Close
+6	372 39 416 74 p	cmd.808.0
+6	433 39 477 74 p	cmd.805.0
+6	372 82 416 117 p	cmd.789.0
+6	433 82 477 117 p	cmd.793.0
+6	372 126 416 161 p	cmd.785.0
+6	433 126 477 161 p	cmd.773.0
+6	372 169 416 204 p	cmd.801.3
+6	433 169 477 204 p	cmd.777.3
+6	372 213 416 248 p	cmd.797.3
+6	433 213 477 248 p	cmd.781.3
+# m7: feast
+7	3 4 260 20 lf	Mongol's Genghis Khan: a feast in Onon
+7	106 28 146 42 lf	Consort
+7	163 69 206 85 lf	Borte
+7	209 69 260 85 lf	Mongolia
+7	163 96 210 112 lf	Affection
+7	400 51 482 67 cf	Talk
+7	400 77 482 93 cf	Listen
+7	400 103 482 119 cf	Gift
+7	400 129 482 145 cf	Leave
+7	414 400 466 420 cf	Exit
+7	14 398 63 422 p	back.32
+# m8: present
+8	4 4 260 19 lf	Mongol's Boroqul negotiates with Jadaran
+8	104 122 200 137 lf	Present
+8	128 146 208 162 lf	Cultural Item
+8	140 196 185 212 cf	Gold
+8	150 224 350 241 cf	What will you present to Jamukha?
+8	168 254 238 268 cf	OK
+8	262 255 326 268 cf	None
+# m9: army unit
+9	5 6 130 23 l	Army Unit
+9	196 40 320 57 l	Genghis Khan
+9	196 66 320 81 l	Mongol
+9	196 89 238 105 l	1st
+9	243 89 345 105 l	Mongol Cavalry
+9	196 114 238 129 l	2nd
+9	243 114 345 129 l	Mongol Cavalry
+9	196 138 238 154 l	3rd
+9	243 138 345 154 l	Mongol Cavalry
+9	196 162 238 178 l	4th
+9	243 162 345 178 l	Mongol Cavalry
+9	196 187 238 203 l	5th
+9	243 187 345 203 l	Light Infantry
+9	14 162 48 178 l	Mor.
+9	96 162 130 178 l	Food
+9	20 216 70 232 c	Order
+9	80 218 128 233 c	Auto
+9	45 270 100 288 c	Attack
+9	132 270 192 288 ce	Plunder
+9	18 341 70 359 ce	Sortie
+9	78 341 130 359 ce	Disb.
+9	138 341 190 359 c	Line Up
+9	198 341 250 359 c	Gen.
+9	258 341 308 359 c	OK
+9	318 341 370 359 c	Cancel
+9	86 86 130 110 p	spr.462
+# m10: general window
+10	5 5 200 20 l	General: Genghis Khan
+10	17 34 73 50 c	General
+10	79 36 132 51 c	Ability
+10	139 36 192 51 c	Domestic
+10	198 36 251 51 c	Combat
+10	258 36 311 51 c	Life
+10	318 36 371 51 c	Kin
+10	126 70 160 87 l	Name
+10	166 70 290 87 l	Genghis Khan
+10	126 96 160 113 l	City
+10	166 96 290 113 l	Xingqing
+10	126 121 160 138 l	Nat.
+10	166 121 290 138 l	Mongol
+10	126 146 200 163 l	Origin
+10	218 146 290 163 l	Mongolia
+10	126 172 206 189 l	Culture
+10	218 172 290 189 l	Mongolia
+10	126 197 160 214 l	Rank
+10	166 197 200 214 l	Ruler
+10	218 197 252 214 l	Merit
+10	300 197 336 214 l	Loy.
+10	126 223 160 240 l	Age
+10	218 223 266 240 l	Served
+10	34 221 110 238 c	New Face
+10	18 278 82 296 ce	Marry
+10	90 278 154 296 ce	Banish
+10	162 278 226 296 c	Children
+10	234 278 298 296 c	Consort
+10	306 278 370 296 c	Units
+10	156 318 256 335 c	Close
+# m11: Choose Target City
+11	5 5 200 21 lf	Choose Target City
+11	22 417 246 434 cf	Choose the city: Expand
+11	258 417 340 435 cf	OK
+11	370 420 446 434 cf	Cancel
+11	19 264 60 279 lf	Name
+# m12: Choose Target Nation
+12	5 5 200 21 lf	Choose Target Nation
+12	12 417 246 434 cf	Choose the nation to stir up
+12	258 417 340 435 cf	OK
+12	370 420 446 434 cf	Cancel
+12	19 264 60 279 lf	Name
+11	163 264 190 279 lf	Size
+11	198 264 224 279 lf	Def.
+11	232 264 258 279 lf	Gen.
+11	266 264 300 279 cf	Gold
+11	308 264 342 279 cf	Food
+11	350 264 392 279 lf	Garri..
+11	400 264 442 279 lf	Woun..
+11	451 264 484 279 lf	Nation
+11	34 283 110 297 lf	Onon
+11	455 283 484 297 lf	Mong
+12	138 264 200 279 lf	Ruler
+12	241 264 268 279 lf	Fri.
+12	276 264 301 279 lf	Mar.
+12	310 264 335 279 lf	Ally
+12	344 264 384 279 lf	Joint
+12	394 264 434 279 lf	Joint
+12	444 264 466 279 lf	Joi
+12	19 282 130 296 lf	Ayyubids
+12	139 282 234 296 lf	Saladin
+12	281 282 300 296 cf	No
+12	19 297 130 311 lf	Abbasids
+12	139 297 234 311 lf	al-Nasir
+12	281 297 300 311 cf	No
+12	19 312 130 326 lf	Khmer
+12	139 312 234 326 lf	Jayavarman
+12	281 312 300 326 cf	No
+12	19 327 130 341 lf	England
+12	139 327 234 341 lf	Richard I
+12	281 327 300 341 cf	No
+12	19 341 130 355 lf	Castile
+12	139 341 234 355 lf	Alfonso VIII
+12	281 341 300 355 cf	No
+12	19 356 130 370 lf	Kiev
+12	139 356 234 370 lf	Vsevolod III
+12	281 356 300 370 cf	No
+12	19 372 130 383 lf	Ghurids
+12	139 372 234 383 lf	Ghiyath al-Din
+12	281 372 300 383 cf	No
+# m13: Build Road
+13	5 5 200 21 lf	Build Road
+13	19 264 80 279 lf	Section
+13	174 264 206 279 cf	Dist
+13	215 264 249 279 cf	Done
+13	257 264 291 279 cf	Gen.
+13	330 268 398 313 l14f	Show all\nroads
+13	424 268 486 313 l14f	Dark if\ndone
+13	320 335 480 352 cf	New
+13	318 363 382 380 cf	OK
+13	394 365 454 379 cf	Cancel
+13	20 396 480 412 cf	Join a road already being built, or start a new one
+# m14: Build Wall
+14	5 5 200 21 lf	Build Wall
+14	19 264 80 279 lf	Section
+14	167 264 200 279 cf	Dist
+14	209 264 243 279 cf	Done
+14	252 264 286 279 cf	Gen.
+14	330 268 398 313 l14f	Show all\nwalls
+14	424 268 486 313 l14f	Dark if\ndone
+14	320 335 480 352 cf	New
+14	318 363 382 380 cf	OK
+14	394 365 454 379 cf	Cancel
+14	20 396 480 412 cf	Join a wall already being built, or start a new one
+13	18 282 165 297 lf	Onon > Gorgonak
+14	18 282 165 297 lf	North China > North China
+14	18 297 165 312 lf	North China > North China
+# m16: labor unit
+16	5 6 130 23 l	Labor Unit
+16	196 40 320 57 l	Boorchu
+16	196 66 320 81 l	Mongol
+16	20 152 70 168 c	Order
+16	80 150 130 166 c	Auto
+16	35 190 73 206 c	Order
+16	88 190 185 206 l	Facility (Town)
+16	34 220 74 236 c	Place
+16	88 220 160 236 l	Mongolia
+16	297 190 345 206 l	Repeat
+16	356 196 385 230 c	Undo
+16	18 278 80 296 ce	Sortie
+16	90 278 152 296 ce	Disband
+16	162 278 224 296 c	General
+16	236 278 296 296 c	OK
+16	306 278 370 296 c	Cancel
+# m58: units that join
+58	5 5 300 19 lf	Choose Units: Attack
+58	20 23 163 35 lf	Attack: Genghis Khan
+58	38 39 63 53 lef	Join
+58	268 23 349 35 lf	Attack: Jochi
+58	285 39 311 53 lf	Join
+58	143 161 192 174 lf	Jamukha
+58	257 178 320 192 lf	Jadaran
+58	268 301 360 314 lf	Attack: Kublai
+58	285 319 308 330 lf	Join
+58	143 39 195 52 lf	Mongol
+58	391 39 443 52 lf	Mongol
+58	391 317 443 330 lf	Mongol
+58	126 62 190 76 lf	Mongol Cav
+58	126 79 190 93 lf	Mongol Cav
+58	126 95 190 109 lf	Mongol Cav
+58	126 111 190 125 lf	Mongol Cav
+58	126 128 190 142 lf	Mongol Cav
+58	373 62 437 76 lf	Mongol Cav
+58	373 79 437 93 lf	Mongol Cav
+58	373 95 437 109 lf	Mongol Cav
+58	373 111 437 125 lf	Mongol Cav
+58	373 128 437 142 lf	Mongol Cav
+58	248 202 312 216 lf	Mongol Cav
+58	248 218 312 232 lf	Mongol Cav
+58	248 234 312 248 lf	Mongol Cav
+58	248 251 312 265 lf	Mongol Cav
+58	248 266 312 280 lf	Mongol Cav
+58	373 341 437 355 lf	Mongol Cav
+58	373 358 437 372 lf	Mongol Cav
+58	373 374 437 388 lf	Mongol Cav
+58	373 390 437 404 lf	Mongol Cav
+58	373 406 437 420 lf	Mongol Cav
+58	373 192 488 231 l13f	Choose the army\nunits that join\nthe battle
+58	392 250 450 263 cf	OK
+# m59: prisoners
+59	5 6 130 23 l	Prisoners
+59	170 38 265 54 c	Subutai
+59	109 66 338 117 l16	So the fortune-teller was right.\nMy luck in war\nhas run out at last.
+59	378 58 415 73 l	Age
+59	378 78 415 93 l	Pol.
+59	378 97 415 112 l	Cmb.
+59	378 117 415 132 l	Wits
+59	40 148 420 165 c	Jamukha, what is to be done with Subutai?
+59	45 179 105 195 c	Free
+59	130 179 202 197 c	Behead
+59	222 179 294 197 c	Recruit
+59	314 179 386 197 c	Details
+# m60: battle screen
+60	14 3 216 14 ltf	Genghis Khan IV with Power-Up Kit
+60	2 29 122 39 ltf	1189 Spring  Clear  2 turns
+60	126 29 256 39 ltf	Mongol  Genghis Khan  Unit 4
+60	4 15 38 25 ltf	File
+60	43 15 76 25 ltf	Wait
+60	81 15 117 25 ltf	Computer
+60	119 15 167 25 ltf	Map View
+60	171 15 202 25 ltf	Info
+60	205 15 250 25 ltf	Toolbar
+60	253 15 284 25 ltf	Settings
+60	287 15 320 25 ltf	Help
+# m88: battle screen
+88	14 3 216 14 ltf	Genghis Khan IV with Power-Up Kit
+88	2 29 122 39 ltf	1189 Spring  Cloudy  3 turns
+88	126 29 256 39 ltf	Mongol  Genghis Khan  Unit 5
+88	4 15 38 25 ltf	File
+88	43 15 76 25 ltf	Wait
+88	81 15 117 25 ltf	Computer
+88	119 15 167 25 ltf	Map View
+88	171 15 202 25 ltf	Info
+88	205 15 250 25 ltf	Toolbar
+88	253 15 284 25 ltf	Settings
+88	287 15 320 25 ltf	Help
+60	9 75 120 85 ltf	Unit 4: Mongol Cavalry
+88	32 82 130 92 ltf	Unit 5: Mongol Cavalry
+# m89: city on auto
+89	5 6 130 23 l	City on Auto
+89	66 40 116 57 l	Off
+89	66 85 128 102 l	Attack
+89	194 84 256 100 l	Defend
+89	66 116 128 132 l	Transport
+89	194 114 256 130 l	Domestic
+89	32 146 114 164 c	Target
+89	70 196 245 213 c	Choose the policy
+89	45 229 125 247 c	OK
+89	155 230 238 246 c	Cancel
+# m90: feast
+90	3 3 80 13 ltf	Prepare Feast
+90	2 17 29 28 ltf	Consort
+90	32 19 52 28 ltf	Name
+90	89 19 123 28 ctf	Wed for
+90	32 29 62 38 ltf	Borte
+90	193 19 213 28 ltf	Name
+90	251 19 285 28 ctf	Wed for
+90	168 51 181 96 c14tf	In\n\n>>
+90	168 122 181 165 c14tf	Out\n\n<<
+90	6 109 25 120 ltf	Gen.
+90	32 112 52 120 ltf	Name
+90	98 112 114 120 ltf	Loy.
+90	193 112 213 120 ltf	Name
+90	259 112 275 120 ltf	Loy.
+90	201 122 235 131 ltf	Subutai
+90	40 122 85 131 ltf	Khasar
+90	40 130 85 139 ltf	Kublai
+90	40 138 85 147 ltf	Jochi
+90	40 146 85 155 ltf	Chilaun
+90	40 154 85 163 ltf	Temuge
+90	40 163 85 172 ltf	Boorchu
+90	40 171 85 180 ltf	Boroqul
+90	40 179 85 187 ltf	Jelme
+90	332 48 355 59 ltf	Guest
+90	332 60 355 70 ltf	Cost
+90	325 96 368 107 ltf	City Gold
+90	325 141 393 160 l9tf	Choose the guests\nof the feast
+90	332 184 368 196 ctf	OK
+90	332 203 368 215 ctf	Cancel
+90	70 203 118 215 ctf	Details
+# m91: marriage
+91	3 3 80 16 lf	Marriage
+91	84 32 135 45 lf	Boorchu
+91	84 47 135 60 lf	Mongol
+91	80 65 102 79 lf	Age
+91	88 88 130 103 cf	Change
+91	144 63 167 76 lf	Pol.
+91	144 79 167 92 lf	Cmb.
+91	144 94 167 107 lf	Wits
+91	281 32 330 45 lf	Behirun
+91	281 47 345 60 lf	Mom  Borte
+91	281 63 303 76 lf	Age
+91	285 90 326 102 cf	Change
+91	14 124 218 139 cf	Choose the two to be married
+91	226 124 286 140 cf	Marry
+91	302 124 364 140 cf	Cancel
+# m92: banish
+92	5 6 130 23 l	Banish
+92	113 39 190 56 l	Chilaun
+92	113 66 148 82 l	Age
+92	183 66 218 82 l	Pol.
+92	183 91 218 107 l	Cmb.
+92	183 115 218 131 l	Wits
+92	25 146 240 163 c	Banish this person?
+92	18 176 76 195 c	Banish
+92	95 178 141 192 c	Cancel
+92	155 176 212 195 c	Details
+# m93: Sell
+93	5 6 130 23 l	Sell
+93	13 70 45 87 l	Gold
+93	13 142 45 159 l	Food
+93	40 178 300 195 c	Exchange food for gold
+93	45 212 140 231 c	OK
+93	162 214 254 231 c	Cancel
+# m94: Buy
+94	5 6 130 23 l	Buy
+94	13 70 45 87 l	Gold
+94	13 142 45 159 l	Food
+94	40 178 300 195 c	Exchange gold for food
+94	45 212 140 231 c	OK
+94	162 214 254 231 c	Cancel
+# m95: create army unit
+95	3 2 120 13 lf	Create Army Unit
+95	80 18 132 31 cf	Jamukha
+95	25 50 50 63 lf	Pol.
+95	86 50 111 63 lf	Cmb.
+95	146 50 171 63 lf	Wits
+95	24 74 49 87 lf	Inf.
+95	68 74 92 87 lf	Arch
+95	110 74 135 87 lf	Cav.
+95	152 74 177 87 lf	Navy
+95	254 332 279 345 lf	Men
+95	203 332 228 345 lf	Food
+95	305 332 330 345 lf	Gold
+95	260 105 285 118 lf	Men
+95	313 105 338 118 lf	Cost
+95	12 302 37 315 lf	Food
+95	164 349 189 362 lf	Left
+95	262 29 334 43 cf	Maximum
+95	260 59 308 73 cf	Create
+95	264 83 304 95 cf	Cancel
+95	43 107 111 120 cf	Set All Types
+95	214 258 242 271 lf	Total
+95	262 302 302 315 lf	turns
+95	28 328 140 363 l12f	Set the type and\nmen of each unit\nand the food
+95	12 126 36 139 lf	1st
+95	43 127 111 139 lf	Light Infantry
+95	122 129 149 141 cf	Type
+95	12 154 36 167 lf	2nd
+95	43 155 111 167 lf	Light Infantry
+95	122 155 149 167 cf	Type
+95	12 181 36 194 lf	3rd
+95	43 182 111 194 lf	Light Infantry
+95	122 182 149 194 cf	Type
+95	12 206 36 219 lf	4th
+95	43 207 111 219 lf	Light Infantry
+95	122 207 149 219 cf	Type
+95	12 234 36 247 lf	5th
+95	43 235 111 247 lf	Light Infantry
+95	122 236 149 248 cf	Type
+# m96: Create Transport Unit
+96	3 2 150 16 lf	Create Transport Unit
+96	70 26 135 39 cf	Boorchu
+96	275 26 322 39 cf	Onon
+96	14 60 38 74 lf	Gold
+96	14 100 37 114 lf	Food
+96	209 60 233 74 lf	Gold
+96	209 100 233 114 lf	Food
+96	10 130 256 146 cf	Set the gold and food for the transport unit
+96	268 131 308 145 cf	Create
+96	325 132 365 144 cf	Cancel
+# m100: Create Settler Unit
+100	3 2 150 16 lf	Create Settler Unit
+100	70 26 135 39 cf	Boorchu
+100	275 26 322 39 cf	Onon
+100	14 60 38 74 lf	Gold
+100	14 100 37 114 lf	Food
+100	209 60 233 74 lf	Gold
+100	209 100 233 114 lf	Food
+100	10 130 256 146 cf	Set the gold and food for the settler unit
+100	268 131 308 145 cf	Create
+100	325 132 365 144 cf	Cancel
+# m97: Create Spy Unit
+97	3 2 150 16 lf	Create Spy Unit
+97	75 26 130 39 cf	Chilaun
+97	275 26 322 39 cf	Onon
+97	14 60 37 74 lf	Gold
+97	209 60 233 74 lf	Gold
+97	20 89 226 104 cf	Set the gold for the spy unit
+97	250 90 296 103 cf	Create
+97	318 90 364 103 cf	Cancel
+# m98: Create Envoy Unit
+98	3 2 150 16 lf	Create Envoy Unit
+98	75 26 130 39 cf	Temuge
+98	275 26 322 39 cf	Onon
+98	14 60 37 74 lf	Gold
+98	209 60 233 74 lf	Gold
+98	20 89 226 104 cf	Set the gold for the envoy unit
+98	250 90 296 103 cf	Create
+98	318 90 364 103 cf	Cancel
+# m99: create caravan unit
+99	3 3 150 17 lf	Create Caravan Unit
+99	65 30 150 45 cf	Zhang Hongfan
+99	275 30 325 45 cf	Chengdu
+99	25 53 100 66 lf	Tea
+99	253 50 284 67 cf	Tea
+99	12 130 243 146 cf	Choose the goods for the caravan
+99	256 130 300 146 cf	Create
+99	318 130 362 146 cf	Cancel
+# m104: page of the help
+104	5 0 45 14 lf	File
+104	52 0 88 14 lf	Edit
+104	92 0 142 14 lf	Bookmark
+104	144 0 192 14 lf	Options
+104	199 0 240 14 lf	Help
+104	4 18 50 32 cf	Contents
+104	53 18 97 32 cf	Index
+104	100 18 146 32 cf	Back
+104	149 18 195 32 cf	Print
+104	295 18 340 32 cf	Exit
+104	20 37 190 51 lfk	Troubleshooting
+104	203 37 290 51 lf	Related Topics
+104	25 56 127 69 lfk	This part shows the 
+104	332 56 480 69 lfk	
+104	333 56 482 69 lnk	have and follow the steps. If
+104	25 69 127 82 lfk	none of these is you
+104	332 69 480 82 lfk	
+104	335 69 482 82 lnk	 contact our {User Support}.
+104	25 82 127 95 lfk	
+104	332 82 480 95 lfk	
+104	25 95 127 108 lfk	
+104	332 95 480 108 lfk	
+104	160 65 290 78 lfu	User Support
+104	160 78 290 91 lfu	Support Sheet
+104	160 91 290 104 lfu	System Requirements
+104	44 124 127 137 lfu	Does not start
+104	44 137 240 150 lfu	The game stops while running
+104	44 150 240 163 lfu	The screen is not shown correctly
+104	44 163 300 176 lfu	Music or sound effects are not played correctly
+104	44 176 240 189 lfu	An error message appears
+104	44 189 200 202 lfu	The game is slow
+104	44 202 240 215 lfu	Movies are not played or stop
+# m105: contents window
+105	7 5 32 15 ctf	Topics
+105	35 5 63 15 ctf	Index
+105	21 28 240 46 l9tf	Click a topic and then Display, or click another\ntab such as Index.
+105	37 48 275 59 lf	Startup
+105	51 59 275 70 lf	Greeting
+105	66 81 275 92 lf	Using the Top Management II Help
+105	66 92 275 103 lf	The Help Window
+105	66 103 275 114 lf	Using Search for Topic
+105	51 115 275 126 lf	User Support
+105	51 126 275 137 lf	Before You Play
+105	51 137 275 148 lf	From Start to Exit
+105	51 148 275 159 lf	Deleting the Game
+105	37 159 275 170 lf	Your First Management
+105	37 170 275 181 lf	Starting Your Business
+105	37 181 275 192 lf	To Be a Good Manager
+105	37 192 275 203 lf	Command Reference
+105	52 71 141 80 ltf	Using Manual and Help
+105	138 215 184 227 cf	Close
+105	198 215 242 227 cf	Print..
+105	254 215 302 227 cf	Cancel
+# m106: index window
+106	6 5 29 15 ctf	Topics
+106	33 4 63 15 ctf	Index
+106	14 28 250 40 lf	1. Type the first letters of the word.
+106	14 55 250 67 lf	2. Click a keyword, then click Display.
+106	28 70 270 79 ltf	Game
+106	28 79 270 88 ltf	Game: Delete
+106	28 89 270 98 ltf	Game: Exit
+106	28 98 270 107 ltf	Game Level
+106	28 107 270 116 ltf	Game Mode
+106	28 117 270 126 ltf	Game Over
+106	28 126 270 135 ltf	Game: Start
+106	28 135 270 144 ltf	Greeting
+106	28 145 270 154 ltf	Commands
+106	28 154 270 163 ltf	Control Panel
+106	28 164 270 173 ltf	Cost Performance
+106	28 173 270 182 ltf	Cofield Report
+106	28 182 270 191 ltf	End of the Game
+106	28 192 270 201 ltf	Support Sheet
+106	138 216 184 228 cf	Display
+106	198 216 242 228 cfe	Print..
+106	254 216 302 228 cf	Cancel
+# m109: scenarios
+109	3 2 120 13 lf	Choose Scenario
+109	28 80 324 149 lw	
+109	24 74 326 165 l11nwb	In the first half of the 13th century, Genghis Khan, the great\nleader of the Mongols, died of illness. Even without him the\nMongol advance knew no bounds. The new Khan, Ogedei, set\nout to complete his father's work and sent his elite horsemen\nto every corner of the continent. The many countries\ncrowded into Eurasia were about to be swallowed once more\nby the thunder of hooves racing across the steppe.
+109	22 176 113 188 lf	Original Scenarios
+109	186 176 270 188 lfk	New Scenarios
+104	127 126 132 136 lf	
+109	34 189 165 202 lf	Wolf of the Steppe 1189
+109	34 207 165 220 lf	Blue Wolf Heirs 1271
+109	196 189 332 203 lf	Howl of the Wolves 1229
+109	197 207 332 220 lf	Wolf from the West 1370
+109	140 234 192 246 cf	Load
+109	212 234 264 246 cf	OK
+109	284 234 336 246 cf	Cancel
+# m110: players
+110	3 2 120 13 lf	Choose Players
+110	340 30 490 45 cf	Howl of the Wolves 1229
+110	342 60 486 164 l9tf	In the first half of the 13th century,\nGenghis Khan, the great leader of the\nMongols, died of illness. Even without\nhim the Mongol advance knew no\nbounds. The new Khan, Ogedei, set out\nto complete his father's work and sent\nhis elite horsemen to every corner of\nthe continent. The many countries\ncrowded into Eurasia were about to be\nswallowed once more by the thunder of\nhooves racing across the steppe.
+110	14 173 60 183 ltf	Ruler
+110	120 173 160 183 ltf	Nation
+110	226 173 245 183 ltf	City
+110	251 173 269 183 ltf	Gen.
+110	22 185 120 193 ltfk	New Ruler
+110	122 185 222 193 ltfk	
+110	22 193 120 201 ltfk	New Ruler
+110	122 193 222 201 ltfk	
+110	22 201 120 209 ltfk	New Ruler
+110	122 201 222 209 ltfk	
+110	22 209 120 218 ltfw	Ogedei Khan
+110	122 209 222 218 ltfw	Mongol Empire
+110	22 218 120 226 ltfk	Frederick II
+110	122 218 222 226 ltfk	Holy Roman Empire
+110	22 226 120 234 ltfk	Hojo Yasutoki
+110	122 226 222 234 ltfk	Kamakura Shogunate
+110	22 234 120 242 ltfk	al-Kamil
+110	122 234 222 242 ltfk	Ayyubids
+110	22 242 120 250 ltfk	Lizong
+110	122 242 222 250 ltfk	Southern Song
+110	22 250 120 258 ltfk	Henry III
+110	122 250 222 258 ltfk	England
+110	22 258 120 266 ltfk	al-Mustansir
+110	122 258 222 266 ltfk	Abbasids
+110	22 266 120 274 ltfk	Yahya I
+110	122 266 222 274 ltfk	Hafsids
+110	22 274 120 283 ltfk	Yuri
+110	122 274 222 283 ltfk	Rus Principalities
+110	22 283 120 291 ltfk	Gojong
+110	122 283 222 291 ltfk	Goryeo
+110	22 291 120 299 ltfk	Aizong
+110	122 291 222 299 ltfk	Jin
+110	22 299 120 307 ltfk	Louis IX
+110	122 299 222 307 ltfk	France
+110	22 307 120 315 ltfk	Htilominlo
+110	122 307 222 315 ltfk	Pagan
+110	22 314 120 320 ltfk	Iltutmish
+110	122 314 222 320 ltfk	Delhi Sultanate
+110	40 328 260 342 cf	Choose the scenario and the rulers to play
+110	358 326 402 340 cf	Start
+110	418 327 464 340 cf	Cancel
+110	342 234 440 246 lf	Ogedei Khan
+110	342 247 486 297 l9tf	2nd khan of the Mongol Empire, third\nson of Genghis Khan. He relied on Yelu\nChucai to organize the government and\nsent armies against the Jin and Europe.
+# m111: Save
+111	3 2 90 16 lf	Save
+111	12 24 72 35 lf	File
+111	79 24 160 35 lf	Ruler Now
+111	168 24 260 35 lf	Nation
+111	268 24 304 35 lf	Players
+111	311 24 370 35 lf	Game Date
+111	377 24 470 35 lf	Saved
+111	11 36 72 46 lf	New File
+111	80 45 160 56 lf	Abu Yaqub
+111	168 45 220 56 lf	Marinids
+111	312 45 376 56 lf	1301/Winter
+111	80 55 160 66 lf	Genghis Khan
+111	168 55 220 66 lf	Mongol
+111	312 55 376 66 lf	1190/Winter
+111	80 65 160 76 lf	Genghis Khan
+111	168 65 220 76 lf	Mongol
+111	312 65 376 76 lf	1190/Winter
+111	80 76 160 87 lf	Genghis Khan
+111	168 76 220 87 lf	Mongol
+111	312 76 376 87 lf	1189/New Yr
+111	80 86 160 97 lf	Genghis Khan
+111	168 86 220 97 lf	Mongol
+111	312 86 376 97 lf	1190/New Yr
+111	40 179 290 193 cf	Choose the file to save to
+111	320 179 372 193 cf	OK
+111	402 180 456 192 cf	Cancel
+# m112: Load
+112	3 2 90 16 lf	Load
+112	12 24 72 35 lf	File
+112	79 24 160 35 lf	Ruler Now
+112	168 24 260 35 lf	Nation
+112	268 24 304 35 lf	Players
+112	311 24 370 35 lf	Game Date
+112	377 24 470 35 lf	Saved
+112	80 35 160 46 lf	Abu Yaqub
+112	168 35 220 46 lf	Marinids
+112	312 35 376 46 lf	1301/Winter
+112	80 45 160 56 lf	Genghis Khan
+112	168 45 220 56 lf	Mongol
+112	312 45 376 56 lf	1190/Winter
+112	80 55 160 66 lf	Genghis Khan
+112	168 55 220 66 lf	Mongol
+112	312 55 376 66 lf	1190/Winter
+112	80 66 160 77 lf	Genghis Khan
+112	168 66 220 77 lf	Mongol
+112	312 66 376 77 lf	1189/New Yr
+112	80 76 160 87 lf	Genghis Khan
+112	168 76 220 87 lf	Mongol
+112	312 76 376 87 lf	1190/New Yr
+112	40 179 290 193 cf	Choose the file to load
+112	320 179 372 193 cf	OK
+112	402 180 456 192 cf	Cancel
+# m115: generals
+115	27 7 140 23 lf	Generals
+115	14 37 90 50 cf	General
+115	96 37 158 50 cf	Aptitude
+115	164 37 226 50 cf	Domestic
+115	232 37 293 50 cf	Combat
+115	300 37 349 50 cf	Skill
+115	355 35 408 48 cf	Overview
+115	27 64 120 78 lf	Name
+115	147 64 173 78 lf	Rank
+115	181 64 207 78 lf	Age
+115	215 64 241 78 lf	Loy.
+115	249 64 275 78 lf	Mrt.
+115	283 64 309 78 lf	Pol.
+115	316 64 343 78 lf	Cmb.
+115	350 64 377 78 lf	Wits
+115	384 64 420 78 lf	Unit
+115	430 64 456 78 lf	Act.
+115	40 80 146 94 lf	William II
+115	148 80 176 94 lf	Ruler
+115	434 80 454 94 cf	No
+115	40 95 146 109 lf	Tancred
+115	148 95 176 109 lf	Coun
+115	434 95 454 109 cf	No
+115	40 110 146 124 lf	Cao Tong
+115	148 110 176 124 lf	Ruler
+115	434 110 454 124 cf	No
+115	40 125 146 139 lf	Hue Tong
+115	148 125 176 139 lf	Clan
+115	434 125 454 139 cf	No
+115	40 140 146 154 lf	Tran Thu Do
+115	148 140 176 154 lf	Coun
+115	434 140 454 154 cf	No
+115	40 155 146 169 lf	Yoshitsune
+115	148 155 176 169 lf	Coun
+115	434 155 454 169 cf	No
+115	40 170 146 184 lf	Benkei
+115	148 170 176 184 lf	Coun
+115	434 170 454 184 cf	No
+115	40 185 146 199 lf	Fujiwara Yasuhira
+115	148 185 176 199 lf	Ruler
+115	434 185 454 199 cf	No
+115	40 200 146 211 lf	Kunihira
+115	148 200 176 211 lf	Kin
+115	434 200 454 211 cf	No
+115	310 254 370 270 cf	Details
+115	396 256 452 268 cf	Cancel
+# m119: new ruler
+119	3 2 130 15 lf	Create New Ruler
+119	16 24 42 37 cf	Nat.
+119	45 24 165 37 lf	Amur Empire
+119	178 24 222 37 cf	Capital
+119	229 24 330 37 lf	Serbisk
+119	362 24 402 37 lf	Type
+119	406 24 460 37 lf	Standard
+119	8 45 60 59 lf	Ruler
+119	17 72 61 86 cf	Name
+119	69 71 180 86 lf	Numazovan
+119	325 72 397 86 cf	Reset Bonus
+119	409 72 481 86 cf	Auto Stats
+119	69 96 97 110 lf	Age
+119	17 163 61 176 cf	Face
+119	140 190 219 203 rf	Bonus
+119	262 190 357 203 rf	Bonus
+119	392 190 464 203 rf	Bonus
+119	8 213 70 227 lf	Generals
+119	17 241 56 255 cf	Name
+119	80 259 154 273 cf	Abilities
+119	17 342 56 356 cf	Face
+119	82 341 117 358 lf	Prince
+119	119 342 158 356 cf	Delete
+119	63 239 150 256 lf	Safuri
+119	67 276 97 294 p	tag.53
+119	67 296 97 314 p	tag.54
+119	67 315 97 333 p	tag.55
+119	179 241 218 255 cf	Name
+119	242 259 316 273 cf	Abilities
+119	179 342 218 356 cf	Face
+119	244 341 279 358 lf	Prince
+119	281 342 320 356 cf	Delete
+119	225 239 312 256 lf	Bexivan
+119	229 276 259 294 p	tag.53
+119	229 296 259 314 p	tag.54
+119	229 315 259 333 p	tag.55
+119	341 241 380 255 cf	Name
+119	404 259 478 273 cfe	Abilities
+119	341 342 380 356 cfe	Face
+119	406 341 441 358 lfe	Prince
+119	443 342 482 356 cfe	Delete
+119	391 276 421 294 p	tag.53
+119	391 296 421 314 p	tag.54
+119	391 315 421 333 p	tag.55
+119	67 118 97 137 p	tag.53
+119	67 142 97 161 p	tag.54
+119	67 166 97 185 p	tag.55
+119	256 94 286 113 p	tag.15
+119	256 118 286 137 p	tag.16
+119	256 142 286 161 p	tag.17
+119	256 166 286 185 p	tag.18
+119	382 94 412 113 p	tag.26
+119	418 94 448 113 p	tag.27
+119	454 94 484 113 p	tag.30
+119	382 118 412 137 p	tag.31
+119	418 118 448 137 p	tag.33
+119	454 118 484 137 p	tag.35
+119	382 142 412 161 p	tag.37
+119	418 142 448 161 p	tag.39
+119	454 142 484 161 p	tag.41
+119	382 166 412 185 p	tag.43
+119	418 166 448 185 p	tag.45
+119	454 166 484 185 p	tag.47
+119	392 373 430 388 cf	OK
+119	437 373 475 388 cf	Cancel
+# m121: rating
+121	3 2 120 15 lf	Mongol Rating
+121	73 22 106 36 ltf	Combat
+121	119 22 152 36 ltf	General
+121	165 22 198 36 ltf	Facility
+121	211 22 244 36 ltf	Culture
+121	257 22 291 36 ltf	Relations
+121	304 22 340 36 ltf	Kin
+121	61 45 240 59 lf	Mongol Rating: Combat (Battle)
+121	447 49 492 75 c12f	Current\nBattle
+121	447 107 492 132 c12f	Current\nTotal
+121	72 331 121 343 c	Battle
+121	142 331 188 343 cf	Total
+121	200 330 432 345 lf	Total of your battle ratings (5 points each)
+121	441 331 475 343 cf	Close
+# m123: chronicle
+123	3 2 120 13 lf	Mongol Chronicle
+123	19 17 58 30 lf	World
+123	70 17 108 30 lf	Nation
+123	120 17 156 30 lf	Wars
+123	170 17 208 30 lf	Culture
+123	222 17 262 30 lf	Rulers
+123	26 53 400 65 l	
+123	26 53 108 65 lnk	1197 New Year
+123	112 53 440 65 lnk	Jadaran is defeated by Mongol and destroyed
+123	26 63 400 75 l	
+123	26 63 108 75 lnk	1197 Winter
+123	112 63 440 75 lnk	Western Xia: Renzong dies, succeeded by Li Chunyou
+123	26 83 400 95 l	
+123	26 83 108 95 lnk	1198 Summer
+123	112 83 440 95 lnk	Poland is defeated by Hungary and destroyed
+123	26 93 400 105 l	
+123	26 93 108 105 lnk	1198 Midsummer
+123	112 93 440 105 lnk	Abbasids are defeated by Ayyubids and destroyed
+123	26 114 400 126 l	
+123	26 114 108 126 lnk	1199 Spring
+123	112 114 440 126 lnk	Two Sicilies: William II dies, succeeded by Tancred
+123	26 124 400 136 l	
+123	26 124 108 136 lnk	1199 Midsummer
+123	112 124 440 136 lnk	Khwarezm: Sultan Shah dies, succeeded by Tekishi
+123	26 144 400 156 l	
+123	26 144 108 156 lnk	1200 Spring
+123	112 144 440 156 lnk	Hungary: Bela III dies, succeeded by Andrew II
+123	26 154 400 166 l	
+123	26 154 108 166 lnk	
+123	112 154 440 166 lnk	Venice is defeated by Hungary and destroyed
+123	26 164 400 176 l	
+123	26 164 108 176 lnk	1200 Midsummer
+123	112 164 440 176 lnk	Norway builds Muilana in Scandinavia
+123	26 175 400 187 l	
+123	26 175 108 187 lnk	1200 Autumn
+123	112 175 440 187 lnk	Keraits: Toghril Khan dies, succeeded by Senggum
+123	26 185 400 197 l	
+123	26 185 108 197 lnk	1200 Winter
+123	112 185 440 197 lnk	Goryeo: Myeongjong dies, succeeded by Shi Miyuan
+123	26 205 400 217 l	
+123	26 205 108 217 lnk	1201 Midsummer
+123	112 205 440 217 lnk	Hiraizumi is defeated by Kamakura and destroyed
+123	26 215 400 227 l	
+123	26 215 108 227 lnk	1201 Autumn
+123	112 215 440 227 lnk	Yoritomo becomes shogun and opens the Kamakura Shogunate
+123	26 235 400 247 l	
+123	26 235 108 247 lnk	1202 Summer
+123	112 235 440 247 lnk	Southern Song: Xiaozong dies, succeeded by Zhao Dun
+123	26 245 400 257 l	
+123	26 245 108 257 lnk	1202 Autumn
+123	112 245 440 257 lnk	Ghurids build Kerman in Persia
+123	26 266 400 278 l	
+123	26 266 108 278 lnk	1203 Spring
+123	112 266 440 278 lnk	Goryeo is defeated by Kamakura Shogunate and destroyed
+123	26 276 400 288 l	
+123	26 276 108 288 lnk	1203 Autumn
+123	112 276 440 288 lnk	Khwarezm: Tekishi dies, succeeded by Muhammad
+123	369 313 439 327 cf	Save as Text
+123	446 313 481 327 cf	Close
+# m124: power top 5
+124	4 3 120 17 lf	Power Top 5
+124	170 31 290 77 lwb	
+124	172 32 335 47 lnwb	1st
+124	172 46 335 61 lnwb	Mongol
+124	172 60 335 75 lnwb	Genghis Khan
+124	268 76 306 91 rwb	Power
+124	170 109 290 155 lwb	
+124	172 110 335 125 lnwb	2nd
+124	172 124 335 139 lnwb	Kamakura Shogunate
+124	172 138 335 153 lnwb	Yoshitsune
+124	268 154 307 169 rwb	Power
+124	170 186 290 232 lwb	
+124	173 187 335 202 lnwb	3rd
+124	173 201 335 216 lnwb	Ayyubids
+124	173 215 335 230 lnwb	al-Afdal
+124	268 231 308 246 rwb	Power
+124	170 264 290 310 lwb	
+124	173 265 335 280 lnwb	4th
+124	173 279 335 294 lnwb	Jin
+124	173 293 335 308 lnwb	Zhangzong
+124	268 309 309 324 rwb	Power
+124	170 341 290 387 lwb	
+124	174 342 335 357 lnwb	5th
+124	174 356 335 371 lnwb	Hungary
+124	174 370 335 385 lnwb	Andrew II
+124	268 386 310 401 rwb	Power
+124	245 425 316 440 cf	Close
+# m125: faces
+125	4 3 120 16 lf	Choose Face
+125	11 25 200 41 lf	Click a face to choose it
+125	15 400 93 415 cf	Previous
+125	109 400 187 415 cf	Next
+125	218 400 260 415 cf	OK
+125	270 400 314 415 cf	Cancel
+# m118: how to connect a CD-ROM drive (a metafile)
+118	95 13 187 25 cfk	Audio Cable
+118	27 67 86 83 cfk	Computer
+118	107 66 144 85 c11fk	CD-ROM\nDrive
+118	65 108 122 121 cfk	Data Cable
+118	134 108 202 142 c11fk	LINE-OUT\nor PHONE\nJack
+118	240 26 332 37 cfk	Audio Cable
+118	237 67 296 83 cfk	Computer
+118	317 66 354 85 c11fk	CD-ROM\nDrive
+118	275 108 332 121 cfk	Data Cable
+118	344 108 412 142 c11fk	LINE-OUT\nor PHONE\nJack
+118	12 30 78 41 lfk	LINE-IN Jack
+118	353 25 397 43 c11fk	External\nSpeaker
+# T7, T29, T40: city window
+T7,T29,T40	5 5 150 19 lf	City: Onon
+T29,T40	13 219 53 236 cf	Auto
+T7	13 219 53 236 cfe	Auto
+T29	58 219 98 236 cf	Lord
+T7,T40	58 219 98 236 cfe	Lord
+T7,T29,T40	103 219 143 236 cf	Sell
+T7,T29,T40	148 219 188 236 cf	Buy
+T7,T29,T40	193 219 233 236 cf	Banish
+T7,T29,T40	13 242 53 259 cf	Hire
+T7,T29,T40	58 242 98 259 cfe	Marry
+T7,T29	103 242 143 259 cf	Feast
+T40	103 242 143 259 cfe	Feast
+T7,T29,T40	148 242 188 259 cf	Raze
+T7,T29,T40	193 242 233 259 cf	Cede
+T7,T29,T40	246 219 285 236 cf	Nation
+T7,T29,T40	291 219 330 236 cf	General
+T7,T40	336 219 375 236 cf	Units
+T29	336 219 375 236 cfe	Units
+T7,T29,T40	246 242 308 259 cf	Road
+T7,T29,T40	314 242 375 259 cf	Wall
+T7,T29,T40	206 266 236 282 l	Draft
+T7,T29,T40	270 268 328 282 cf	Close
+T7,T29,T40	285 30 330 66 p	cmd.808.0
+T7,T29,T40	332 30 377 66 p	cmd.805.0
+T7,T29,T40	285 66 330 102 p	cmd.789.0
+T7,T29,T40	332 66 377 102 p	cmd.793.0
+T7,T29,T40	285 102 330 138 p	cmd.785.0
+T7,T29,T40	332 102 377 138 p	cmd.773.0
+T7	285 138 330 174 p	cmd.801.3
+T29	285 138 330 174 p	cmd.801.3
+T40	285 138 330 174 p	cmd.801.0
+T7	332 138 377 174 p	cmd.777.3
+T29	332 138 377 174 p	cmd.777.3
+T40	332 138 377 174 p	cmd.777.0
+T7	285 174 330 210 p	cmd.797.0
+T29	285 174 330 210 p	cmd.797.3
+T40	285 174 330 210 p	cmd.797.0
+T7	332 174 377 210 p	cmd.781.0
+T29	332 174 377 210 p	cmd.781.3
+T40	332 174 377 210 p	cmd.781.0
+T7	14 31 60 47 cf	General
+T7	64 34 106 48 cf	Culture
+T29	15 33 58 48 cf	General
+T29	62 31 107 47 cf	Culture
+T7,T29	112 34 154 48 cf	Net
+T7,T29	159 34 202 48 cf	Goods
+T7,T29	208 34 252 48 cf	Items
+T40	15 33 58 48 cf	Net
+T40	64 33 107 48 cf	Goods
+T40	112 33 159 48 cf	Items
+T40	164 31 210 47 cf	Trade
+T40	214 34 251 48 cf	Draft
+T7	97 62 124 78 lf	Name
+T7	127 62 250 78 lf	Onon
+T7	97 81 124 97 lf	Nat.
+T7	127 81 250 97 lf	Mongol
+T7	97 101 124 117 lf	Lord
+T7	127 101 250 117 lf	Genghis Khan
+T7	97 120 124 136 lf	Size
+T7	97 140 137 156 lf	Def.
+T7	97 160 124 176 lf	Gold
+T7	97 179 124 195 lf	Food
+T7	170 120 214 136 lf	Gen.
+T7	170 140 214 156 lf	Wounded
+T7	170 160 214 176 lf	Men
+T7	170 179 214 195 lf	Goods
+T7	213 179 262 195 lf	1 / 80
+T29	60 70 89 86 lf	Crft
+T29	110 60 139 76 lf	Farm
+T29	191 69 220 85 lf	Herd
+T29	48 102 77 118 lf	Med.
+T29	201 102 230 118 lf	Arms
+T29	48 141 77 157 lf	Arts
+T29	201 141 230 157 lf	Tact
+T29	60 171 89 187 lf	Lear
+T29	191 171 220 187 lf	Sail
+T29	137 179 166 195 lf	Bld.
+T40	29 64 100 78 lf	City
+T40	110 64 137 78 lf	Horse
+T40	142 64 172 78 lf	Need
+T40	177 64 219 78 lf	Silk
+T40	226 64 256 78 lf	Need
+T40	45 79 107 95 lf	Tola
+T40	142 79 175 95 lf	Worst
+T40	229 79 258 95 lf	Avg.
+T40	45 96 107 112 lf	Gorgonak
+T40	142 96 175 112 lf	Worst
+T40	229 96 258 112 lf	Best
+# T8 .. T68: small buttons and plates
+T8	-1 -1 44 35 p	cmd.789.0
+T18	-1 -1 44 35 p	cmd.808.0
+T62	-1 -1 44 35 p	cmd.781.0
+T63	-1 -1 44 35 p	cmd.797.0
+T19	0 0 40 24 p	tag.54
+T26	0 0 40 24 p	tag.17
+T22	12 7 78 18 cf	Maximum
+T24	3 3 34 17 cf	Type
+T43,T44	6 2 97 21 cf	Auto Stats
+T45	6 4 97 20 cf	Reset Bonus
+T47	4 2 99 21 cf	Change Stats
+T48	22 4 58 23 lf	Prince
+T49	4 4 73 19 lf	Standard
+T49	3 25 74 72 l16f	Culture\nEconomy\nBeginner
+T53	4 4 79 19 cf	Build Wall
+T55	4 4 40 18 cf	Cede
+T56	4 4 40 18 cf	Raze
+T60	6 5 114 22 cf	Save as Text
+T64	4 5 35 17 cf	Cmb.
+T65	20 2 48 18 l	Draft
+T66	5 4 78 17 lf	Power-Up
+T67	5 4 39 17 lf	Power
+T68	5 3 62 17 cf	New Face
+# T9, T20: choose a general
+T9,T20	24 5 200 22 lf	Choose General
+T9	18 34 62 50 cf	Labor
+T20	18 34 62 50 cf	Army
+T9,T20	68 36 133 51 cf	General
+T9,T20	140 36 192 51 cf	Aptitude
+T9,T20	200 36 252 51 cf	Domestic
+T9,T20	260 36 312 51 cf	Combat
+T9,T20	320 36 360 51 cf	Skill
+T9,T20	365 36 411 51 cf	Overview
+T9,T20	31 63 120 77 lf	Name
+T9,T20	160 63 196 77 cf	Unit
+T9,T20	206 63 235 77 lf	Rank
+T9	242 63 273 77 cf	Loy.
+T9	278 63 309 77 cf	Pol.
+T9	314 63 345 77 cf	Farm
+T9	350 63 381 77 cf	Trade
+T9	386 63 417 77 cf	Build
+T9	422 63 453 77 cf	Cult
+T20	257 63 288 77 cf	Loy.
+T20	293 63 324 77 cf	Cmb.
+T20	329 63 360 77 cf	Wits
+T20	365 63 396 77 cf	Inf.
+T20	401 63 432 77 cf	Arch
+T20	437 63 468 77 cf	Cav.
+T20	473 63 504 77 cf	Navy
+T9	45 78 152 94 lf	Boorchu
+T9	208 78 238 94 lf	Coun.
+T9	45 95 152 111 lf	Genghis Khan
+T9	208 95 238 111 lf	King
+T9	45 112 152 128 lf	Boroqul
+T9	208 112 238 128 lf	Coun.
+T20	45 78 152 94 lf	Genghis Khan
+T20	208 78 238 94 lf	King
+T20	45 95 152 111 lf	Subutai
+T20	208 95 238 111 lf	Coun.
+T20	45 112 152 128 lf	Jochi
+T20	208 112 238 128 lf	Clan
+T9	296 152 350 169 cf	OK
+T9	388 152 440 168 cf	Cancel
+T20	348 169 402 186 cf	OK
+T20	440 169 492 185 cf	Cancel
+# T13: choose a facility
+T13	5 4 150 19 lf	Choose Facility
+T13	15 32 66 43 lfw	Ranch
+T13	14 44 68 56 lf	Armory
+T13	14 56 68 68 lf	Drill Field
+T13	14 68 68 80 lf	Crafts
+T13	14 80 68 92 lf	Town
+T13	14 92 68 104 lf	Village
+T13	86 28 115 43 lf	About
+T13	86 101 215 141 l12f	Ranches raise herding\nculture and bring a\nharvest of food in\nautumn.
+T13	95 164 218 191 l12f	Build in Boroqul's\nhome style
+T13	84 201 140 217 cf	OK
+T13	156 202 212 216 cf	Cancel
+# T21, T23: create an army unit
+T21,T23	5 4 150 19 lf	Create Army Unit
+T21,T23	65 28 185 43 cf	Genghis Khan
+T21,T23	28 67 55 83 lf	Pol.
+T21,T23	99 67 126 83 lf	Cmb.
+T21,T23	169 67 196 83 lf	Wits
+T21,T23	28 97 55 113 lf	Inf.
+T21,T23	81 97 108 113 lf	Arch
+T21,T23	129 97 156 113 lf	Cav.
+T21,T23	178 97 205 113 lf	Navy
+T21,T23	302 134 329 150 lf	Men
+T21,T23	362 134 389 150 lf	Cost
+T21,T23	14 377 41 393 lf	Food
+T21,T23	235 414 262 430 lf	Food
+T21,T23	295 414 322 430 lf	Men
+T21,T23	355 414 382 430 lf	Gold
+T21,T23	189 437 216 453 lf	Left
+T21,T23	250 324 284 340 lf	Total
+T21,T23	304 42 390 54 cf	Maximum
+T21,T23	302 78 358 94 cf	Create
+T21,T23	303 110 358 122 cf	Cancel
+T21,T23	51 137 127 152 cf	Set All Types
+T21,T23	303 377 360 393 lf	turns
+T21,T23	32 411 172 449 l12f	Set the type and\nmen of each unit\nand the food
+T21,T23	13 159 40 176 lf	1st
+T21	51 162 128 175 lf	Light Infantry
+T23	51 162 128 175 lf	Mongol Cavalry
+T21,T23	141 161 172 176 cf	Type
+T21,T23	13 194 40 211 lf	2nd
+T21	51 196 128 210 lf	Light Infantry
+T23	51 196 128 210 lf	Mongol Cavalry
+T21,T23	141 196 172 211 cf	Type
+T21,T23	13 227 40 244 lf	3rd
+T21	51 229 128 243 lf	Light Infantry
+T23	51 229 128 243 lf	Mongol Cavalry
+T21,T23	141 229 172 244 cf	Type
+T21,T23	13 259 40 276 lf	4th
+T21	51 261 128 275 lf	Light Infantry
+T23	51 261 128 275 lf	Mongol Cavalry
+T21,T23	141 261 172 276 cf	Type
+T21,T23	13 293 40 310 lf	5th
+T21	51 295 128 309 lf	Light Infantry
+T23	51 295 128 309 lf	Mongol Cavalry
+T21,T23	141 295 172 310 cf	Type
+# T38: road
+T38	66 54 260 70 lf	How far will you extend the road?
+T38	76 92 136 108 cf	OK
+T38	154 92 214 108 cf	Back
+T38	236 95 290 107 cf	Cancel
+# T39: build a road
+T39	5 4 150 19 lf	Build Road
+T39	20 278 100 291 lf	Route
+T39	236 278 266 291 cf	Dist
+T39	275 278 305 291 cf	Done
+T39	314 278 344 291 cf	Gen.
+T39	18 292 170 305 lfw	North China > North China
+T39	395 279 446 319 l14f	Show all\nroads
+T39	472 281 518 317 l14f	Dark if\ndone
+T39	382 334 496 352 cf	New
+T39	382 358 446 375 cf	OK
+T39	454 360 514 374 cf	Cancel
+T39	60 388 480 405 cf	Join a road already being built, or start a new one
+# T41: scenarios
+T41	5 5 150 23 lf	Choose Scenario
+T41	42 88 502 224 lh	
+T41	42 84 500 230 l16nwb	In the late 14th century, Kublai Khan's Yuan fell to succession strife and endless disasters.\nZhu Yuanzhang founded the Ming and restored Chinese rule, and the Mongols were driven\nback to the northern steppe. But in Central Asia the wolf revived: Timur, self-styled\ndescendant of Genghis Khan, built a great empire. The rivalry of the reborn China and the\nTimurid Empire was about to bring new wars to the continent of Eurasia.
+T41	34 276 170 291 lf	Original Scenarios
+T41	283 276 359 291 lf	New Scenarios
+T41	51 295 255 313 lf	Wolf of the Steppe 1189
+T41	51 323 255 341 lf	Blue Wolf Heirs 1271
+T41	301 295 500 313 lf	Howl of the Wolves 1229
+T41	303 325 475 339 lf	Wolf from the West 1370
+T41	206 362 295 382 cf	Load
+T41	316 362 405 382 cf	OK
+T41	426 362 515 382 cf	Cancel
+# T46: new ruler
+T46	14 15 72 34 cf	Name
+T46	82 15 220 34 lf	Eagle of the Hot Wind
+T46	422 15 518 34 cf	Reset Bonus
+T46	534 15 630 34 cf	Auto Stats
+T46	82 46 118 65 lf	Age
+T46	14 135 72 153 cf	New Face
+T46	190 170 289 189 rf	Bonus
+T46	360 170 464 189 rf	Bonus
+T46	520 170 606 189 rf	Bonus
+T46	331 44 371 68 p	tag.15
+T46	499 44 539 68 p	tag.25
+T46	547 44 587 68 p	tag.27
+T46	595 44 635 68 p	tag.30
+T46	79 76 119 100 p	tag.53
+T46	331 76 371 100 p	tag.16
+T46	499 76 539 100 p	tag.31
+T46	547 76 587 100 p	tag.33
+T46	595 76 635 100 p	tag.35
+T46	79 108 119 132 p	tag.54
+T46	331 108 371 132 p	tag.17
+T46	499 108 539 132 p	tag.37
+T46	547 108 587 132 p	tag.39
+T46	595 108 635 132 p	tag.42
+T46	79 140 119 164 p	tag.55
+T46	331 140 371 164 p	tag.18
+T46	499 140 539 164 p	tag.44
+T46	547 140 587 164 p	tag.45
+T46	595 140 635 164 p	tag.47
+# T50: prince
+T50	14 15 62 34 cf	Name
+T50	75 15 200 34 lf	Prince of the Ruby
+T50	98 39 194 58 cf	Change Stats
+T50	14 151 63 169 cf	New Face
+T50	101 149 140 169 lf	Prince
+T50	150 150 199 169 cf	Delete
+T50	79 62 119 86 p	tag.53
+T50	79 88 119 112 p	tag.54
+T50	79 114 119 138 p	tag.55
+# T54: labor unit
+T54	5 4 150 19 lf	Labor Unit
+T54	147 33 260 48 lf	Genghis Khan
+T54	147 52 260 67 lf	Mongol
+T54	16 119 60 135 cf	Order
+T54	64 121 106 137 cf	Auto
+T54	26 163 82 179 cf	Facility
+T54	88 163 146 179 cfe	Expand
+T54	151 163 209 179 cf	Road
+T54	214 163 293 179 cf	Build Wall
+T54	13 220 62 236 cfe	Sortie
+T54	67 220 116 236 cfe	Disband
+T54	121 220 170 236 cf	General
+T54	180 223 222 235 cf	OK
+T54	229 220 278 236 cf	Cancel
+# T57: last year's rating
+T57	5 4 120 19 lf	Rating
+T57	11 28 185 48 lf	Mongol: last year's rating
+T57	106 60 166 79 lw	Combat
+T57	354 60 414 79 lw	Culture
+T57	106 164 166 183 lw	General
+T57	354 164 414 183 lw	Relations
+T57	106 268 166 287 lw	Facility
+T57	354 268 414 287 lw	Kin
+T57	136 92 180 111 rw	Battle
+T57	136 116 180 135 rw	Total
+T57	136 196 180 215 rw	Talent
+T57	136 220 180 239 rw	Recruit
+T57	136 300 180 319 rw	Upkeep
+T57	136 324 180 343 rw	Build
+T57	362 92 428 111 rw	Culture
+T57	362 116 428 135 rw	Items
+T57	362 196 428 215 rw	Trade
+T57	362 220 428 239 rw	Diplomacy
+T57	362 300 428 319 rw	Growth
+T57	362 324 428 343 rw	Consorts
+T57	230 374 280 389 cf	Close
+# T61: save as text
+T61	5 4 200 19 lf	Save As
+T61	14 27 100 45 lf	Save in:
+T61	14 187 100 205 lf	File name:
+T61	123 190 195 203 lfw	Mongol#0.txt
+T61	14 211 100 229 lf	Save as type:
+T61	123 213 260 229 lf	Text Files (*.txt)
+T61	405 189 484 207 cf	Save
+T61	405 217 484 235 cf	Cancel
+# T69: message
+T69	5 4 220 19 lf	Message: Genghis Khan
+T69	110 44 402 98 l16f	As a prince of this country,\nI want you to become a general\nworthy of succeeding me.

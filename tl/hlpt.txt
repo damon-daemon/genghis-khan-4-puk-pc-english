@@ -1,0 +1,953 @@
+# Help texts of CKW95T.HLP: KEY/PART<TAB>English, one per distinct paragraph (tools/hlp.py)
+t0/0	1-01) Before You Begin (1)
+1/0	Before You Begin the Tutorial  *
+2/0	1. Before You Begin |(1)  |1/4
+5.1/0	* Yesui
+5.3/0	Welcome to the world of the |blue wolf and the white doe|.
+5.3/2	My name is |Yesui|. I will explain to you how to play Genghis Khan IV.
+5.3/4	I am glad to meet you.
+5.3/7	If you want to see the tutorial of Genghis Khan IV from here, go on with the |Next| button above.
+5.3/9	If you want to see the tutorial of the Power-Up Kit, use the button below to jump to the Power-Up Tutorial.
+t8/0	1-02) Before You Begin (2)
+10/0	2. Before You Begin |(2)  |2/4
+13.1/0	* Yesugen
+13.3/0	Hello, everyone!
+13.3/1	I'm |Yesugen|, the little sister of
+13.3/2	Yesui.
+13.3/4	I don't understand this game at all,
+13.3/5	so I came to hear my sister explain it!
+16.3/0	There you are again, and nobody even called you.
+16.3/2	All right, I will explain it slowly and simply.
+16.3/3	In the world of this game, many nations are
+16.3/4	fighting hard to unify the continent.
+16.3/5	If you daydream like you always do, Yesugen,
+16.3/6	you will be destroyed in no time.
+t18/0	1-03) Before You Begin (3)
+20/0	3. Before You Begin |(3)  |3/4
+23.3/0	Hey, I don't daydream that much.
+23.3/2	But I don't want to be destroyed.
+23.3/3	So all I have to do is |make my nation
+23.3/4	strong, right?
+26.3/0	Exactly. Now and then you say something clever.
+26.3/1	To make your nation strong, you need |domestic|
+26.3/2	work to steady its power, and a great |culture|
+26.3/3	to go with it.
+26.3/5	With a great culture, your cities have more
+26.3/6	income and you can have strong armies.
+t28/0	1-04) Before You Begin (4)
+30/0	4. Before You Begin |(4)  |4/4
+33.3/0	Now I will explain |domestic work|, |battles| and |how
+33.3/1	to raise culture|, one after the other.
+33.3/3	If you want to skip something, choose
+33.3/4	what you want to read with the buttons below.
+35/0	[Tutorial]
+t37/0	2-01) What Is Domestic Work?
+38/0	How to Play (Domestic Work)  *
+39/0	1. What Is Domestic Work?  1/13
+42.3/0	My first question, Yesui. |What do I have to do
+42.3/1	for domestic work?
+42.3/3	It sounds like a bother. Explain it so that
+42.3/4	even I can understand it, please.
+45.3/0	You really don't know a thing, do you?
+45.3/1	The basis is |building facilities around your city|.
+45.3/3	Facilities bring in gold and food.
+45.3/4	Without income you cannot pay your generals
+45.3/5	and soldiers.
+t47/0	2-02) What Is a Unit?
+49/0	2. What Is a Unit?  2/13
+52.3/0	(It is a bother, just as I thought.)
+52.3/1	But how am I supposed to build a facility?
+52.3/3	I'm really good at being clumsy, you know.
+55.3/0	Don't worry. There are |labor units|, who are
+55.3/1	good at carpentry. Just let one of your generals
+55.3/2	lead one.
+55.3/4	In this game your generals lead "units"
+55.3/5	and do all kinds of work.
+55.3/6	Every kind of unit does different work.
+55.3/7	You could say a unit is a team of professionals.
+57/0	[Units]
+t58/0	2-03) All Kinds of Units
+60/0	3. All Kinds of Units  3/13
+63.3/0	Wow, units are amazing.
+63.3/1	So domestic work is for "labor" units.
+63.3/3	Then I bet |fighting wars| is for |army| units,
+63.3/4	and traveling is for "traveler" units,
+63.3/5	right?
+66.3/0	There is no "traveler unit".
+66.3/1	But for diplomacy| there is the |envoy unit|, |and for
+66.3/2	the work of a spy| there is the |spy| |unit|.
+66.3/3	There are many others, too.
+66.3/5	For now, let us |build a facility with a labor
+66.3/6	unit|.
+t68/0	2-04) Opening the City Window
+70/0	4. Opening the City Window  4/13
+73.3/0	When the game begins, you see a large map,
+73.3/1	don't you?
+73.3/2	That is the |main map|.
+73.3/3	The * in the middle is your home, a "city".
+73.3/4	Your wives and your generals are all
+73.3/5	inside it.
+73.3/7	Now |click the city on the map| and let us
+73.3/8	have a look inside.
+75/0	[Main Map]
+t76/0	2-05) The City Window
+78/0	5. The City Window  5/13
+81.3/0	Oh, a big window opened.
+81.3/2	I see, this window shows how the city
+81.3/3	is doing.
+84.3/0	That is not all.
+84.3/1	Besides looking at the city, you also create
+84.3/2	units in this "city window".
+84.3/4	It may well be the window you will use most
+84.3/5	in this game.
+86/0	[City Window]
+t87/0	2-06) Creating a Unit (1)
+89/0	6. Creating a Unit (1)  6/13
+92.3/0	Hmm. So when the game begins, I just have
+92.3/1	to open this window.
+92.3/3	Huh?|  |I'm supposed to create a unit, but there
+92.3/4	are so many buttons, I'm lost...
+95.3/0	Then let us create a labor unit at last.
+95.3/2	To create a labor unit, click
+95.3/3	* in the city window.
+t98/0	2-07) Creating a Unit (2)
+100/0	7. Creating a Unit (2)  7/13
+103.3/0	Huh?
+103.3/1	Yet another window opened.
+103.3/3	I get it. This list shows the generals who are
+103.3/4	in the city now.
+103.3/5	Here I choose |which general is to lead
+103.3/6	the unit.
+106.3/0	That's right. But generals are good at some
+106.3/1	kinds of work and bad at others. A circle marks
+106.3/2	the work they are good at.
+106.3/4	For example, to build a ranch, choose a general
+106.3/5	with a circle under "Farm".
+106.3/6	If there is none, take one with high politics.
+108/0	[List of Generals]
+t109/0	2-08) Placing the Unit
+111/0	8. Placing the Unit  8/13
+114.3/0	I choose a general... There, my unit is ready.
+114.3/2	Whoa!
+114.3/3	The window closed, and there are funny feathers
+114.3/4	all over the main map.
+117.3/0	The * on the main map show where the unit
+117.3/1	can move.
+117.3/3	Facilities can only be built in the territory
+117.3/4	of the city, so move to a square inside *.
+117.3/5	Click the feather on the square where you
+117.3/6	want to go.
+t122/0	2-09) Giving an Order to the Unit
+124/0	9. Giving an Order to the Unit  9/13
+127.3/0	Arrived!
+127.3/2	Huh?|  |Another window opened.
+127.3/3	Oh, right, I haven't told them what to do yet.
+130.3/0	This time |choose "Facility"| and let us build
+130.3/1	some facility.
+130.3/3	If giving the same order again and again is
+130.3/4	a bother, choose [|Auto|] and check "|Repeat|"
+130.3/5	for the unit.
+130.3/6	Then they |build the same facility over and over|.
+132/0	[Choose Facility Window]
+t135/0	2-10) Facilities Take Time
+137/0	10. Facilities Take Time  10/13
+140.3/0	Oh, they started working.
+140.3/3	But nothing's there yet.
+140.3/4	Hey, don't tell me lies just because I don't
+140.3/5	know anything!
+143.3/0	I told you no lies.
+143.3/2	Facilities are not built in a day.
+143.3/3	It takes 2 turns at best, and 6 turns
+143.3/4	at worst.
+t145/0	2-11) What Is a Turn?
+147/0	11. What Is a Turn?  11/13
+150.3/0	What's a turn?
+153.3/0	It means that it is your turn to act.
+153.3/1	If only you gave orders, the people of the other
+153.3/2	nations could not do anything.
+153.3/4	So when you have done what you want to do,
+153.3/5	click * to say "next, please"
+153.3/6	and |let the others have their turn.
+155/0	[Toolbar]
+t158/0	2-12) Expanding the City
+160/0	12. Expanding the City  12/13
+163.3/0	End turn, end turn, end turn.
+163.3/1	After a few turns, the facility I ordered
+163.3/2	was ready.
+163.3/4	But now I've built too many and there is
+163.3/5	no free place left...
+166.3/0	In that case, make your territory wider.
+166.3/1	Place a labor unit next to the city and
+166.3/2	choose "Expand".
+166.3/4	That way your territory can grow up to
+166.3/5	10 squares around the city.
+t168/0	2-13) Domestic Work: Summary
+170/0	13. Domestic Work: Summary  13/13
+173.3/0	Now I know a lot about domestic work.
+173.3/2	I'll keep my labor units busy and build
+173.3/3	a city that's all my own.
+176.3/0	In this way, you do domestic work turn by turn
+176.3/1	in this game and make your nation strong.
+176.3/3	That is all about domestic work.
+176.3/4	It was easy, wasn't it?
+t178/0	3-01) How to Fight
+179/0	The Way to a Battle  *
+180/0	1. How to Fight  1/12
+183.3/0	I know how to create units now,
+183.3/1	and my city looks really good.
+183.3/2	But now the neighbors seem to be attacking.
+183.3/4	Oh dear. Yesui, |what do I have to do
+183.3/5	to fight?
+186.3/0	Oh, the neighbors are not bad at all.
+186.3/2	Let me explain the way to a battle at once.
+186.3/3	To fight the cities and armies of other nations,
+186.3/4	you must first create an army unit with soldiers|.
+t188/0	3-02) Opening the Army Window
+190/0	2. Opening the Army Window  2/12
+193.3/0	An army unit?
+193.3/2	How is it different from a labor unit?
+196.3/0	Basically they are the same. But a labor unit is
+196.3/1	a group of carpenters, and an army unit is
+196.3/2	a group of soldiers.
+196.3/3	To create an army unit, use the city window
+196.3/4	and press *.
+196.3/5	Then the window for choosing a general opens.
+t199/0	3-03) Choosing a General for the Army
+201/0	3. Choosing a General for the Army  3/12
+204.3/0	I see. It's the same as with the labor unit.
+204.3/2	Here I just |choose the general who leads
+204.3/3	this unit.
+204.3/4	But which one should I take?
+207.3/0	What matters most is the value of *.
+207.3/2	The higher it is, the higher the attack power
+207.3/3	of the army unit.
+209/0	[Choose General Window]
+t210/0	3-04) The Create Army Unit Window
+212/0	4. The Create Army Unit Window  4/12
+215.3/0	I choose a general with high combat...
+215.3/2	Oops?
+215.3/3	A window I've never seen before opened.
+218.3/0	This window decides the make-up of the army.
+218.3/2	For the five units of the army you set
+218.3/3	the troop type and the number of men,
+218.3/4	and how much food the army takes along.
+220/0	[Create Army Unit Window]
+t221/0	3-05) Setting Up the Army
+223/0	5. Setting Up the Army  5/12
+226.3/0	Do I have to enter all of this?
+226.3/2	That's a lot of work. There are five of them.
+226.3/3	And I'm bad at fiddling with the mouse.
+229.3/0	For now, try clicking *.
+229.3/2	That should give the army as many soldiers and
+229.3/3	as much food as it can take.
+229.3/4	If you are short of soldiers, build villages.
+229.3/5	Then you can draft more soldiers every turn.
+t232/0	3-06) Choosing the Troop Type
+234/0	6. Choosing the Troop Type  6/12
+237.3/0	I press *...
+237.3/1	Wow, that's handy.
+237.3/3	Now I just press [OK] and it's done, right?
+240.3/0	Wait. You have not chosen the troop types yet.
+240.3/2	Click *| and you can choose the |troop type
+240.3/3	(kind of soldiers)| of that unit.
+240.3/4	Strong types cost more, so be careful.
+t243/0	3-07) Aptitude of the General
+245/0	7. Aptitude of the General  7/12
+248.3/0	Aww, these Indian war elephants are so cute!
+248.3/4	I'll take them!
+251.3/0	Wait. Generals have |aptitudes|: they are good at
+251.3/1	leading some troop types and bad at others.
+251.3/3	For example, for types that ride on animals, like
+251.3/4	cavalry and elephants, a general with a high *
+251.3/5	makes the units stronger.
+t253/0	3-08) Checking the Food
+255/0	8. Checking the Food  8/12
+258.3/0	All right, off to war!
+258.3/2	But I have a feeling I forgot something.
+258.3/3	I'm always a bit uneasy before I go out.
+261.3/0	Yes, always check the |food| at the end.
+261.3/1	When you set up an army, you can see how many
+261.3/2	turns the food will last, so look carefully.
+261.3/4	If you go far away, |take along a transport unit
+261.3/5	that can supply food|, and you are safe.
+t263/0	3-09) Placing Your Armies Well
+265/0	9. Placing Your Armies Well  9/12
+268.3/0	Now I have to place them.
+268.3/2	Can I just put them anywhere I like,
+268.3/3	as with the other units?
+271.3/0	You should be a little careful here.
+271.3/1	When an army unit is attacked, |all other army
+271.3/2	units on the four squares around it are drawn
+271.3/3	into the same battle.
+271.3/5	So an army unit that stands alone may have to
+271.3/6	fight one against four.
+273/0	[Placing Armies]
+t276/0	3-10) Surround the Enemy to Attack
+278/0	10. Surround the Enemy to Attack  10/12
+281.3/0	So when I attack, it's exactly the other
+281.3/1	way round.
+281.3/2	If I |surround the enemy first and then attack|,
+281.3/3	I can start the battle with four against one.
+281.3/5	Hee hee. I think I'll win easily.
+284.3/0	The enemy can hardly even retreat then.
+284.3/2	Surround the enemy when you attack.
+284.3/3	When you defend, keep several units close
+284.3/4	together, so that you are not surrounded.
+t288/0	3-11) How to Win
+290/0	11. How to Win  11/12
+293.3/0	Finally, a battle!
+293.3/2	By the way, how do I win?
+296.3/0	You lose a battle when
+296.3/1	the food of your army runs out|,
+296.3/2	Unit 1 is wiped out|, or
+296.3/3	the morale falls to 0|, so please
+296.3/4	be careful.
+296.3/6	So if I do that to the enemy, I win.
+t298/0	3-12) Battles: Summary
+300/0	12. Battles: Summary  12/12
+303.3/0	Good, now I know all about battles.
+303.3/2	Come on, I'm ready for you!
+306.3/0	That is all about the way to a battle.
+306.3/2	The rest is practice.
+306.3/3	Once you are used to it, you may win every time.
+t308/0	4-01) What Is Culture?
+309/0	Raising Culture  *>
+310/0	1. What Is Culture?  1/16
+313.3/0	There, I'm fine now.
+313.3/1	From here on I'll conquer the world with ease.
+313.3/2	Richard and Saladin don't stand a chance.
+313.3/4	Yesui, thank you for all your time.
+313.3/5	I'll try it on my own from now on.
+316.3/0	Oh, you are always in such a hurry.
+316.3/1	I have not told you about |culture| yet.
+316.3/3	It matters most. You may be able to unify the
+316.3/4	world without developing it, but |if you do,
+316.3/5	the way there is much easier|.
+t318/0	4-02) When Culture Rises
+320/0	2. When Culture Rises  2/16
+323.3/0	Yikes, there's more?
+323.3/2	You say it's easier with a developed culture,
+323.3/3	but what gets easier?
+326.3/0	Well, you can build more kinds of facilities,
+326.3/1	and have stronger armies, for example.
+326.3/2	There is far too much to say it in a few words.
+326.3/4	How far a culture has developed is shown by its
+326.3/5	|culture level|. For example, |when the Arms level
+326.3/6	rises|, your armies have more attack power.
+t328/0	4-03) What Is a Culture Level?
+329/0	Raising Culture  *
+330/0	3. What Is a Culture Level?  3/16
+333.3/0	I see, it seems to be important.
+333.3/2	So where can I see those culture levels?
+336.3/0	Click the place that says "Culture"
+336.3/1	in the city window.
+336.3/2	You see Farming, Herding ... |10| kinds in all.
+336.3/4	The culture levels show how high each culture is,
+336.3/5	and they differ from city to city.
+t340/0	4-04) When the Culture Levels Are Low
+342/0	4. When the Culture Levels Are Low  4/16
+345.3/0	Let me see... Ugh!
+345.3/1	Why are these culture levels so low?
+345.3/3	That's not fair!
+348.3/0	Now, now.
+348.3/1	There are ways to raise them.
+348.3/3	The easiest one is to build many facilities
+348.3/4	that belong to the culture.
+348.3/5	But without a certain culture level you cannot
+348.3/6	build them in the first place.
+t352/0	4-05) Raising the Culture Levels
+354/0	5. Raising the Culture Levels  5/16
+357.3/0	And I wanted to build a university and study!
+357.3/2	But Learning is only |3|, so I can't.
+357.3/3	It can't be helped.
+357.3/5	What a pity.|  |What a great pity.
+360.3/0	Funny, I have never seen you
+360.3/1	study.
+360.3/3	But don't worry.
+360.3/4	You can raise a culture without facilities, too:
+360.3/5	by |cultural exchange|.
+360.3/6	Create a caravan unit and trade with a city
+360.3/7	that has high culture levels. The caravan
+360.3/8	brings culture back home.
+t362/0	4-06) How Cultural Exchange Works
+364/0	6. How Cultural Exchange Works  6/16
+367.3/0	Caravan unit?
+367.3/1	Trade?
+367.3/3	I don't get it at all.
+370.3/0	Take the Mongols, for example. Their cities only
+370.3/1	know herding and cannot build farms.
+370.3/3	If you want farms there, |trade again and again
+370.3/4	with a city that has a high Farming level,
+370.3/5	and in time you can build them|.
+370.3/6	The |caravan unit| makes this possible.
+372/0	[Caravan Unit]
+t373/0	4-07) What You Need for Trade (1)
+375/0	7. What You Need for Trade (1)  7/16
+378.3/0	Hmm. I think I sort of understand.
+378.3/2	If I trade a lot with all kinds of cities,
+378.3/3	I can build all kinds of facilities in mine,
+378.3/4	right?
+381.3/0	But there are some conditions for trade.
+381.3/1	You create a caravan unit in a city,
+381.3/2	but |the city must have a specialty|.
+381.3/4	Specialties are found all over the main map.
+381.3/5	If there is a specialty site in the territory,
+381.3/6	the city |receives a little every turn.
+383/0	[Specialty Sites]
+t384/0	4-08) What You Need for Trade (2)
+386/0	8. What You Need for Trade (2)  8/16
+389.3/0	Of course. Without goods to trade, no merchant
+389.3/1	would join the unit.
+389.3/3	Oh!|  |That means, |if I found a new city, I must choose
+389.3/4	a place with specialties|, or I'll be sorry later.
+389.3/5	I'll be careful.
+392.3/0	Clever girl. That is quite right.
+392.3/2	Next, |you can only trade between your own cities
+392.3/3	or with the cities of an ally|.
+392.3/4	And even more important: |the cities must be
+392.3/5	joined by a road|.
+392.3/6	If there is no road, you must begin by
+392.3/7	building one.
+t394/0	4-09) What You Need for Trade (3)
+396/0	9. What You Need for Trade (3)  9/16
+399.3/0	What?!
+399.3/1	Hardly any city has a road
+399.3/2	at the beginning!
+399.3/4	And if I play in Japan, for example,
+399.3/5	there's nothing but sea|, so I can't trade
+399.3/6	with anyone.
+402.3/0	In that case, |build a road to a port.
+402.3/1	Then you have a|| sea route
+402.3/2	to the other ports|.
+402.3/4	Sea routes have the same effect as roads and are
+402.3/5	very useful: you are joined to the next port
+402.3/6	without building a road.
+t404/0	4-10) Roads Across the Sea
+406/0	10. Roads Across the Sea  10/16
+409.3/0	Hmm.
+409.3/1	What do I do if there is no port?
+409.3/3	I see, I must |first build a port in a bay
+409.3/4	that looks right for one|.
+412.3/0	Yes. You can build a port where the coast
+412.3/1	is hollow, as in * on the main
+412.3/2	map.
+412.3/3	When it is finished, you see *.
+412.3/5	Note that this, too, cannot be built when the
+412.3/6	Sailing level is low.
+t414/0	4-11) How to Build a Road
+416/0	11. How to Build a Road  11/16
+419.3/0	I want to build a road right now.
+419.3/2	How do I do that?
+419.3/3	With a labor unit again?
+422.3/0	Yes. It is very easy to build a road on "Auto",
+422.3/1	so this time I will explain that.
+422.3/3	Put the labor unit on Auto and set |"Order"| to
+422.3/4	|"Road"|. Then you enter the |start and end| on the map.
+422.3/5	Click the two cities you want to join, then
+422.3/6	click |[OK]|. That is all.
+424/0	[Building a Road]
+t426/0	4-12) Building a Road Together
+428/0	12. Building a Road Together  12/16
+431.3/0	They've started on the road.
+431.3/2	But it's awfully far. Can I only leave it
+431.3/3	to one unit?
+431.3/4	I think two would be faster.
+434.3/0	Of course. |Several units can work on
+434.3/3	From the second unit on, choose the road
+434.3/5	To build a new road, choose "New".
+436/0	[Choosing a Road]
+t439/0	4-13) Creating a Caravan
+441/0	13. Creating a Caravan  13/16
+444.3/0	When the road is ready, I |create a caravan unit|.
+444.3/2	I |choose the specialties| and the |target city,
+444.3/3	and my trade route is complete.
+447.3/0	Put the caravan unit on Auto, and it goes back
+447.3/1	and forth by itself.
+447.3/3	Then you can leave it alone, and the cultural
+447.3/4	exchange goes on and on.
+t449/0	4-14) Demand in the Cities
+451/0	14. Demand in the Cities  14/16
+454.3/1	They didn't sell for very much.
+454.3/3	I wonder why?
+457.3/0	Every city has its own demand for goods|.
+457.3/1	If the other city produces the same specialty,
+457.3/2	for example, it pays only a very low price.
+457.3/4	Click "Trade" in the city window to see the
+457.3/5	demand. If it says "High" or so under "Need",
+457.3/6	that is the place to go.
+t461/0	4-15) What Is a "City of ..."?
+463/0	15. What Is a "City of ..."?  15/16
+466.3/0	Trade is a bit of work, but it's really
+466.3/1	worth it.
+466.3/3	I feel quite rich.
+469.3/0	There is still more to gain.
+469.3/1	When a |culture level is above 100 and the highest
+469.3/2	in the world|, the city gets |a title| and |all kinds of
+469.3/3	benefits.
+469.3/5	For example, a "City of Water" moves its units
+469.3/6	faster at sea, and they never have
+469.3/7	an accident on the water.
+t471/0	4-16) Culture: Summary
+473/0	16. Culture: Summary  16/16
+476.3/0	That sounds good.
+476.3/2	All right, I'll exchange lots of culture and make
+476.3/3	my city the best in the world.
+479.3/0	That's the spirit.
+479.3/1	That is all about cultural exchange.
+479.3/3	You should understand the basics of the game
+479.3/4	by now. Learn the rest by playing.
+479.3/5	I am sure you can unify the world, as nobody has
+479.3/6	ever done before. Good luck.
+t481/0	5-01) At the End
+482/0	At the End  *
+483/0	1. At the End  1/1
+486.3/0	This is the end of the main tutorial.
+486.3/1	We explained only the basics of the game,
+486.3/2	so you may still have many questions.
+486.3/4	In that case, |"Search for Topic" in the Help menu|
+486.3/5	will tell you more.
+489.3/0	We have also put together some common questions
+489.3/1	as an |extra|. Read them if you have the time.
+489.3/2	Now please enjoy the world of |Genghis Khan IV
+489.3/3	to the full.
+t491/0	11-01) Before You Begin Again (1)
+492/0	Power-Up Tutorial  *
+493/0	1. Before You Begin Again |(1)  |1/3
+496.3/0	Fans all over the world, sorry to keep you waiting|!
+496.3/2	I'm |Yesugen|, and I'm back with a powered-up tutorial.
+496.3/3	I hope we'll get along again!
+499.3/0	Please calm down, |Yesugen|.
+499.3/2	Well then, once more: I am her elder sister, |Yesui|.
+499.3/4	From here on we explain mainly what is new in the| |Power-Up Kit of Genghis Khan IV.
+t502/0	11-02) Before You Begin Again (2)
+504/0	2. Before You Begin Again |(2)  |2/3
+507.3/0	We've been doing the tutorial for so long that we know everything by now. But if you're playing for the first time, it's easier to begin with the first tutorial, so please read that one first.
+507.3/2	From here on, this is for those who want to become glorious Power-Up Masters.
+510.3/0	You always exaggerate.
+510.3/2	But it is true that much of what follows is for those who have already played Genghis Khan IV, so please keep that in mind.
+t512/0	11-03) Before You Begin Again (3)
+514/0	3. Before You Begin Again |(3)  |3/3
+517.3/0	So from here on we explain the Power-Up Kit.
+517.3/2	If you want to skip something, choose what you want to read with the buttons below, as always.
+519/0	[Power-Up Tutorial]
+t521/0	12-01) New Scenarios and New Rulers
+522/0	Creating a New Ruler  *
+523/0	1. New Scenarios and New Rulers  1/6
+526.3/0	Tell me, you say it's powered up, but what has changed?
+529.3/0	Well, many things...
+529.3/2	Come to think of it, there was something even before this tutorial began.
+529.3/3	New scenarios| and |new rulers|, for example...
+531/0	[Choose Scenario Screen]
+t532/0	12-02) What Is a New Ruler?
+534/0	2. What Is a New Ruler?  2/6
+537.3/0	Yes!
+537.3/1	In every scenario there were three rulers called "New Ruler".
+537.3/2	But when I start the game, they're nowhere to be found.
+537.3/5	C-could they be ghosts...?
+540.3/0	Of course not.
+540.3/2	Click "New Ruler"| and you can |create a new ruler and start with a new power|.
+540.3/4	For example, you can now create an island nation in Southeast Asia or an oasis nation in the Sahara and play it.
+t542/0	12-03) How to Create a New Ruler
+544/0	3. How to Create a New Ruler  3/6
+547.3/0	Hmm.
+547.3/2	But |how do I create a new nation?
+550.3/0	First |choose a scenario on the Choose Scenario screen|.
+550.3/1	Then you can |choose a ruler|, |right?
+550.3/2	There you |choose a new ruler|.
+550.3/4	Next |you set the place of the capital, and then |the Create New Ruler window| opens.
+550.3/5	There you can set everything you need.
+t552/0	12-04) Creating a New Ruler
+554/0	4. Creating a New Ruler  4/6
+557.3/0	Wow.
+557.3/1	There's so much to decide, it looks like hard work.
+557.3/3	Oh, I want to play my new ruler right now!
+560.3/0	Hee hee, impatient as ever.
+560.3/1	But look closely, it is not that bad.
+560.3/3	If you want to begin soon, you can |click the OK button and start| at once|.
+560.3/5	If you want a nation just as you like it, you begin by creating the |new ruler| who stands for you.
+560.3/7	The name and the face are important, of course, but |what matters most| is |setting the abilities, aptitudes and skills| of the new ruler|.
+t562/0	12-05) Setting the Abilities
+564/0	5. Setting the Abilities  5/6
+567.3/0	If I create a ruler, I want one who's as able as possible.
+567.3/2	But how do I do that...?
+567.3/4	Oh, it must be this * thing.
+567.3/5	Take that, and that!
+567.3/7	......
+567.3/9	Phew, there are so many of them. It's hard to get abilities I'm happy with all round.
+570.3/0	Yes, it is.
+570.3/1	But for that you have |bonus points|.
+570.3/3	With them |you can raise any ability you like by as many points as you have|.
+570.3/5	And even when you have used them all up, you can set everything anew with *, or go back to where you had not yet given out the bonus with *.
+572/0	[New Ruler]
+t573/0	12-06) Creating Generals and the City
+575/0	6. Creating Generals and the City  6/6
+578.3/0	There, my new ruler is ready.
+578.3/2	What's left is... |the city type and the generals|.
+581.3/0	Yes, that's right.
+581.3/2	The city type| is |the type of your capital|.
+581.3/3	Choose one of four: |"Standard", "Economy" and "Culture", whose cultures grow differently, and "Beginner", which has plenty of goods|.
+581.3/5	As for the |generals|, |you can change their abilities with *|.
+581.3/6	And if you check *, the general |becomes one of the clan of the new ruler|.
+581.3/8	When you have decided all this, your new ruler is really finished.
+583/0	[City Type]
+583/5	[Abilities of the Generals]    >>
+t586/0	13-01) What Is a Wall?
+587/0	Building Walls  *
+588/0	1. What Is a Wall?  1/3
+591.3/0	So much for new rulers.
+591.3/1	Come on, let's start the game!
+591.3/3	I think I'll attack a city right away...
+591.3/4	Oh, there's something strange around the city.
+594.3/0	That is a |wall|, a facility you can build with the Power-Up Kit.
+594.3/2	In the north of China, |the Great Wall, a long line of such walls, has been built|.
+596/0	[Walls]
+t597/0	13-02) How to Use Walls
+599/0	2. How to Use Walls  2/3
+602.3/0	I see.
+602.3/2	Oops, the enemy has sent out an army unit to meet us.
+602.3/3	Then I'll go around that unit...
+602.3/6	It looks like I can't get to the other side of the wall.
+605.3/0	Exactly. A wall |lets no army unit pass|.
+605.3/2	Only |where the wall stands on a road can you get through|.
+605.3/4	So if you place walls and army units well, your city is easier to defend.
+607/0	[What a Wall Does]
+t608/0	13-03) Building a Wall
+610/0	3. Building a Wall  3/3
+613.3/0	I see.
+613.3/2	And |how do I build one?
+613.3/3	Y-you won't tell me to carry stones and bricks, will you?
+613.3/4	With these slender white fingers of mine?
+616.3/0	Of course not.
+616.3/1	And you would not do it even if I told you.
+616.3/3	As with the other facilities, |a labor unit builds it for you|.
+616.3/4	Look, there is * among the commands of the labor unit.
+616.3/6	A wall brings in nothing, but |like a road it can be built outside the territory of a city|.
+616.3/8	But |it cannot be built if the Building level is below 20|, so keep that in mind.
+618/0	[Commands of the Labor Unit]
+t621/0	14-01) New Commands
+622/0	Power-Up Functions  *>
+623/0	1. New Commands  1/9
+626.3/0	By the way, sister, besides the wall there seem to be more new commands in the city window.
+629.3/0	Yes, * and * and so on are the new commands.
+629.3/2	Cede| is the command that |gives the throne to a prince|.
+629.3/3	When a prince has higher abilities than the ruler, it is one way to change rulers.
+629.3/5	Raze| lets you |give up a city| you do not need.
+629.3/6	With it you can plan better where your cities are.
+629.3/7	But when I think of the people who lose their homes, I would not want to use it too often.
+t631/0	14-02) What Is the Play Rating?
+633/0	2. What Is the Play Rating?  2/9
+636.3/0	Now I know the new facilities and commands, so: end turn, end turn...
+636.3/1	...Oh?
+636.3/3	I've never seen this window before.
+636.3/4	Tell me, sister, what is this |Play Rating|?
+639.3/0	The Play Rating |divides everything you do in the game into 12 topics and records the results in points|.
+639.3/2	In short, |everything you do gets a score|.
+641/0	[Play Rating]
+t642/0	14-03) What the Play Rating Does
+643/0	Power-Up Functions  *
+644/0	3. What the Play Rating Does  3/9
+647.3/0	Look, click this * button to see |a graph for each topic|.
+647.3/2	Depending on which topics are high, you can even tell what kind of player you are, such as "facilities first" or "people first".
+650.3/0	Somehow that makes me nervous.
+650.3/2	But it also makes it |easy to compare yourself with other players|, doesn't it?
+653.3/2	Besides, the rating is |recorded every five years from the start of the game in the Culture History of the Chronicle|, which I will explain later.
+t655/0	14-04) What Are Titles of Rulers?
+657/0	4. What Are Titles of Rulers?  4/9
+660.3/0	End turn, end turn again...
+660.3/1	Huh?
+660.3/3	Now it says my ruler
+660.3/4	"has come to be called the Dozing King".
+660.3/6	Why, why?
+663.3/0	All right, calm down.
+663.3/2	This time |your ruler has received a title|.
+666.3/0	Like those "City of ..." things?
+669.3/0	No.
+669.3/2	Those are titles for cities whose culture has developed.
+669.3/3	This is a name for the deeds and talents of the ruler, the |title of a ruler|.
+t671/0	14-05) What the Titles of Rulers Do
+673/0	5. What the Titles of Rulers Do  5/9
+676.3/0	Unlike the titles of cities, they have no effect on the game, but there are more than 100 of them.
+676.3/2	|Five years after the start of the game, or three years after a change of rulers, the ruler can receive a title, depending on many conditions|.
+679.3/0	It is like Richard I of England being called "The Lionheart", or Philip II of France "Augustus".
+679.3/2	So if I were a ruler, they'd call me "The Ultimately Charming, Ultra Cute, Most Beautiful Woman in the World"?
+682.3/0	Let me see. You might get the title "The Sloppy and Moody Queen".
+682.3/1	Although there should be none as long as that.
+682.3/3	Anyway, there are many conditions for a title.
+682.3/4	It is nice to play a ruler with a famous name in history, but it is also fun to play an unknown one and find out which title you get for what you do.
+t684/0	14-06) What Is the Chronicle?
+686/0	6. What Is the Chronicle?  6/9
+689.3/0	By the way, there is one more new button, *.
+689.3/2	It seems to be the one for the |Chronicle|, which was also in "Lists".
+692.3/0	Yes, it records the course of your game.
+695.3/0	You mean saving?
+698.3/0	No, that is something else.
+698.3/2	It writes down the important events since the start of the game|, like a table of history|.
+t700/0	14-07) What the Chronicle Does (1)
+702/0	7. What the Chronicle Does (1)  7/9
+705.3/0	Then why didn't you say "table of history" in the first place?
+708.3/0	But it is |more than that|: |it also keeps a record of every single ruler| and |of the Play Rating|.
+708.3/2	So it's something like the diary of the player.
+t710/0	14-08) What the Chronicle Does (2)
+712/0	8. What the Chronicle Does (2)  8/9
+715.3/0	Wow.
+715.3/2	It really would be hard work to write down yourself
+715.3/3	what happens while you play.
+715.3/5	Yes, this makes it easy.
+718.3/0	You always were the kind who wrote the whole summer holiday diary on the last day.
+718.3/2	What is more, you can save the Chronicle as text data with *.
+t720/0	14-09) Saving the Chronicle as Text
+722/0	9. Saving the Chronicle as Text  9/9
+725.3/0	(Text » textbook? » studying??)
+725.3/1	Th-thanks, but no thanks. Really.
+725.3/2	I'm busy with the game right now. Haha...
+728.3/0	No, no. Text data.
+728.3/1	That is, a |text file |(|.txt|)|.
+728.3/3	With it you can |save and print it as you like|.
+728.3/5	Now go and make many Chronicles that are all your own.
+730/0	[Saving under a File Name]
+t733/0	15-01) Really the End
+734/0	This Time It Really Is the End  *
+735/0	1. Really the End  1/1
+738.3/0	This is the end of the main tutorial of the Power-Up Kit.
+738.3/2	If you still have questions, look them up with |"Search for Topic" in the Help menu|.
+738.3/3	The help is powered up, too, so it should be able to answer them.
+741.3/0	We have also prepared a second round of common questions. Please read them if you have the chance.
+741.3/2	Now please enjoy once more the world of |Genghis Khan IV| |with Power-Up Kit|.
+t743/0	7-00) Contents
+744/0	[Contents]
+745/0	Contents of the Tutorial
+748.3/0	Click what you want to know about.
+748.3/2	If you know nothing at all yet, choose
+748.3/3	How to Play (Domestic Work)|.
+748.3/4	To learn how to fight, choose |The Way to a Battle|.
+748.3/5	To learn how to raise culture, choose |Raising Culture|.
+748.3/6	If you do not need any of this, choose |Exit|.
+748.3/7	
+751.3/0	Common questions are collected in the |question corner|.
+751.3/1	Read it if you have the time.
+751.3/3	If you want to know more about the |Power-Up Kit|, use the button right below.
+t753/0	6-00) Question Corner
+754/0	Question Corner  *
+755/0	0. Question Corner  0/10
+758.3/0	Lots of little questions have come
+758.3/1	up.
+758.3/3	And we've received many, too, so let's have
+758.3/4	question time, Yesui!
+761.3/0	Then in this corner we will answer |ten questions
+761.3/1	that players of the game often ask|,
+761.3/2	one by one.
+761.3/4	Let's begin!
+t763/0	6-01) Which Nation Should I Begin With?
+765/0	1. Which Nation Should I Begin With?  1/10
+768.3/0	The first question: "|Which nation is good and easy
+768.3/1	to play for the first time?|"
+768.3/3	I'd choose by looks. Philip is so handsome.
+768.3/4	But Saladin isn't bad, either.
+771.3/0	Oh, you!
+771.3/1	I think it is best to begin with the Mongols|. They
+771.3/2	have many able generals, so the start is easy.
+771.3/4	Once you are good at it, Tibet or so may be
+771.3/5	nice and hard. You have hardly any generals, and
+771.3/6	it takes you at least a year just to get down
+771.3/7	from the Himalayas.
+t773/0	6-02) What Are Disband and Sortie in a City?
+775/0	2. What Are Disband and Sortie in a City?  2/10
+778.3/0	The next question: "|I don't understand what
+778.3/1	* and * in the city window mean.|"
+778.3/3	That's obvious. They are just for show.
+778.3/4	I've never used them, after all.
+781.3/0	Of course they are not!
+781.3/2	When a unit moves into a city, it disappears from
+781.3/3	the screen, but it is not gone.
+781.3/4	It is still there in the city, led by its
+781.3/5	general.
+784.3/0	To give its soldiers, gold and so on back to the
+784.3/1	city, you must disband it.
+784.3/2	And the |command for disbanding a unit
+784.3/3	is *, I see.
+784.3/4	And |to send a unit in the city out again,
+784.3/5	there is *.
+t786/0	6-03) I Want a Child
+788/0	3. I Want a Child  3/10
+791.3/0	Next: "|I have played for ten years, but |my ruler
+791.3/1	has no children|. What can I do?|"
+791.3/3	W-well, that's obvious, isn't it?
+791.3/4	Oh please, don't make me say it.
+794.3/0	I think you misunderstand something.
+794.3/1	To have an heir, hold a feast|.
+794.3/2	If you get on well with the consort you like,
+794.3/3	you should see the result in the next turn.
+794.3/5	But whether a child comes is a matter of luck.
+794.3/6	All you can do is go on courting her at feasts.
+794.3/7	
+t796/0	6-04) Units Cannot Move in Parts of the Sea
+798/0	4. Units Cannot Move in Parts of the Sea  4/10
+801.3/0	Next: "|There are parts of the sea where my units
+801.3/1	cannot move...|"
+801.3/3	Swimming must be forbidden there. I bet there are
+801.3/4	sharks. When I looked just now, I heard |splash|...
+804.3/0	There are no sharks.
+804.3/2	There are two kinds of sea: "coast" and "open sea"|.
+804.3/3	On the coast the currents are calm and anyone can
+804.3/4	sail. The open sea is dangerous, and |you cannot
+804.3/5	sail there with a Sailing level below 100|.
+804.3/7	The Sailing level rises when you fight many
+804.3/8	battles at sea.
+t806/0	6-05) How Can I Prevent Assassinations?
+808/0	5. How Can I Prevent Assassinations?  5/10
+811.3/0	"|My generals are always being assassinated. |How can
+811.3/1	I guard against enemy spies?|"
+811.3/3	Couldn't they wear a disguise, so that nobody
+811.3/4	finds them?
+814.3/0	There are two ways to solve this.
+814.3/2	First, |appoint a lord with high wits|.
+814.3/3	Second, |place many soldiers in the city|.
+814.3/4	But this does not protect generals outside the
+814.3/5	city, so be careful.
+t816/0	6-06) How Can I Sort Data?
+818/0	6. How Can I Sort Data?  6/10
+821.3/0	"|In the list of generals it is hard to see who has
+821.3/1	high combat or wits. |Is there a good way to sort
+821.3/2	the data?|"
+821.3/4	My eyes hurt, too, when I look at nothing but
+821.3/5	numbers.
+821.3/6	When I have work to do, I just take whoever is
+821.3/7	at the top of the list. No thinking needed.
+824.3/0	There you go again.
+824.3/1	In that case, click a column name * at the top
+824.3/2	of the list with the mouse|.
+824.3/3	The list is |sorted| (|put in order|)| by that column|.
+824.3/5	Windows| works like that, so many of you may know it.
+t826/0	6-07) I Want to Go to My Favorite Place
+828/0	7. I Want to Go to My Favorite Place  7/10
+831.3/0	"|Is there a way to |show the part of the main map
+831.3/1	I want at once? |It is a bother to scroll the
+831.3/2	map every
+831.3/3	time."
+831.3/5	True. We all have a favorite place.
+831.3/6	I wish I could press a button and fly there.
+831.3/7	
+834.3/0	Click |"Move Map"| in the main commands and choose
+834.3/1	|"Set"|.
+834.3/2	You are asked for a place, so |click your favorite
+834.3/3	place on the map|.
+834.3/5	From then on, |choose "Move" under "Move Map",
+834.3/6	and the map is shown with that place in the
+834.3/7	middle|.
+t836/0	6-08) I Have Too Many Soldiers
+838/0	8. I Have Too Many Soldiers  8/10
+841.3/0	"|Every month I get more and more soldiers.
+841.3/1	Soon there will not be enough food.
+841.3/2	Please help me.|"
+841.3/4	Those guys eat too much every month.
+841.3/5	And I always hold back, even when I'm hungry.
+844.3/0	That is not true. Just now you ate my share of
+844.3/1	the sweets as well.
+844.3/3	In the city window there is a check box, *.
+844.3/4	Remove the check mark, and no more soldiers are
+844.3/5	drafted every turn.
+t846/0	6-09) I Cannot Choose a Troop Type
+848/0	9. I Cannot Choose a Troop Type  9/10
+851.3/0	"|In a city I took in a war, I cannot choose the troop
+851.3/1	types I had before. |What can
+851.3/4	Why is that, Yesui?
+851.3/5	Can samurai only fight in Europe if I make them
+851.3/6	in Japan and they |walk and walk| all the way?
+854.3/0	Not at all.
+854.3/2	If you join your cities by roads, the types that
+854.3/3	one city can have can also be had in the city
+854.3/4	at the other end|.
+854.3/5	So if you build a road to every new city,
+854.3/6	you can have your favorite types in any city
+854.3/7	in the world.
+854.3/9	But samurai can only be chosen in a city that
+854.3/10	has horses.
+t856/0	6-10) Question Corner: The End
+858/0	10. The End  10/10
+861.3/0	The last question: "|How can I stop this tutorial
+861.3/1	from opening every time I start
+861.3/2	the game?"
+861.3/4	In the dialog that opens at the start,
+861.3/5	remove the check mark at |"Show this dialog
+861.3/6	next time, too"|.
+861.3/7	But we would be glad if you read it now and then.
+864.3/0	To see the tutorial, click "Show Tutorial"
+864.3/1	in the "Help"
+864.3/2	menu.
+864.3/4	This is the end of the question corner.
+864.3/5	Thank you for reading to the end.
+864.3/6	I hope we meet again some day.
+t866/0	16-00) Return of the Question Corner
+867/0	Question Corner 2  *
+868/0	0. Return of the Question Corner  0/6
+871.3/0	It's a tradition by now:| question time!
+871.3/2	I'll answer anything about this game, except about my private life.
+874.3/0	In this corner we answer |questions that are often asked from the first game up to the middle of it|, including the |Power-Up Kit|.
+874.3/2	Then let us begin.
+t876/0	16-01) Making Good Use of the Toolbars
+878/0	1. Making Good Use of the Toolbars  1/6
+881.3/0	The first question.
+881.3/1	This is one I would like everyone to see who plays |Genghis Khan IV| for the first time.
+881.3/3	"|When I show all the |toolbars|, the screen feels cramped. Is there a way to |have more room on the main screen and keep what I use often close at hand|, other than hiding the toolbars?|"
+881.3/5	That sounds like the housing problem of a certain country.
+881.3/6	Well, you buy a big 100-inch monitor, power up the speed of the mouse cursor to the limit...
+884.3/0	There is a much easier way.
+884.3/2	In fact, |if you drag the edge of a toolbar outside its buttons, it becomes a small window of its own, as shown below|.
+884.3/4	And once it is a window, you can also make it |long and narrow|.
+884.3/6	Those who often use Windows software will know this, but many people never notice.
+886/0	[Power-Up Toolbar]
+t888/0	16-02) Changing Faces
+890/0	2. Changing Faces  2/6
+893.3/0	Now for the next question.
+893.3/1	"|While playing, |I grew tired of my ruler's face. Now I would like to have the face of Richard|. Do I have to start again?|"
+893.3/3	If you want to play Richard, you have to do it in England. I like Genghis Khan, too, but Richard isn't bad, either.
+896.3/0	What nonsense are you talking?
+896.3/1	Give a proper answer, or nobody will read this to the end.
+896.3/3	Well, first of all, you do not have to start again.
+896.4/0	With the Power-Up Kit, |there is now a * under "General" in the general information window.
+896.5/0	With it you can choose a new face even during the game: |for a ruler from the faces of all generals, for your generals from the faces of ordinary generals of the same cultural sphere|.
+899.3/0	They say you can change the faces of consorts, too|, but I don't want anyone to change mine.
+t901/0	16-03) Easier to Operate
+903/0	3. Easier to Operate  3/6
+906.3/0	Next... "|When I move the cursor to the edge of the main screen|, |it sometimes turns into a large arrow|. Why is that?|"
+906.3/2	Hmm. It's a sign that says "The enemy is over there!"... No, that's no good.
+909.3/0	Hee hee. Even your silly answers have a bad day now and then, Yesugen.
+909.3/2	This function was added by the Power-Up Kit: |click while the cursor is an arrow, and |the screen |scrolls| in that direction|.
+909.3/4	With it, small moves of the screen have become easy, too.
+t911/0	16-04) Trade Brings Different Results
+913/0	4. Trade Brings Different Results  4/6
+916.3/0	Next: "|I think cultural exchange by caravans is important at the beginning. |Why does the culture rise by different amounts|?|"
+916.3/2	I bet the camels that carry the goods have moods of their own.
+919.3/0	Of course they do not!
+919.3/2	There are two reasons why the culture rises by different amounts|.
+919.3/3	First, |the trade may be worth little gold|. Look at the amount and the demand again and raise its value.
+919.3/4	Second, |a general with the skill Culture may be leading the caravan|. Then the culture rises more easily, and with a general the caravan can sometimes escape when an army unit of another nation attacks it. Two birds with one stone.
+t921/0	16-05) How Do I Choose a Teacher?
+923/0	5. How Do I Choose a Teacher?  5/6
+926.3/0	Now for the last question. This one is about the Power-Up Kit, too.
+926.3/1	"|When my ruler had a child, I wanted to give it a |teacher|, but |I do not know whom to choose|.|"
+926.3/3	Well, it's a time that shapes a whole life, so please choose with care. Above all, you need "love". And then wisdom, courage and luck, I'd say.
+929.3/0	That does not help the person who asked at all.
+929.3/2	This is another new function of the Power-Up Kit: if you appoint a teacher when a prince is born, his abilities as an adult will be higher.
+929.3/4	The teacher |raises the ability in which he or she is best: politics, combat or wits|.
+929.3/6	So the right teacher is the general who is best in the ability you want to raise.
+929.3/8	But |only the ruler and generals of the clan| can be teachers|.
+929.3/9	And |one teacher cannot take two or more children at the same time|, so choose very carefully.
+932.3/0	Oh yes, |you can now open the list of children from the nation information window. The teacher is shown there, too|, so you can |check it later| and be sure.
+934/0	[Beginning of the Education Event]
+t936/0	16-06) I Want to Meet You Two
+938/0	6. I Want to Meet You Two  6/6
+941.3/0	Oh, I thought we were done with the questions, but here's one more.
+941.3/2	"|Ever since I first saw you in the tutorial, I have been a fan of you two. I would love to have you both as consorts in the game. Is there no way?|"
+941.3/4	What a direct fan letter. It makes me blush.
+944.3/0	To tell the truth, we have been wondering about that, too.
+944.3/1	But according to top secret information from the developers, |we may be able to appear as consorts in the Power-Up Kit|.
+944.3/3	Unfortunately, even I do not know how.
+944.3/5	Please find us!
+944.3/6	I'm looking forward to playing with you as your consort.
+947.3/0	They say Princess Kulan| is the key...
+947.3/2	Anyway, now this corner has really come to an end.
+947.3/3	Let us meet in the game next time.
+434.3/1	one road.
+434.3/4	that is being built.
+851.3/2	I do?"

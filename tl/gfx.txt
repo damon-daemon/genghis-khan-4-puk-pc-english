@@ -1,0 +1,66 @@
+# English drawn into pictures (tools/gfx.py): KEY<TAB>text
+# cmd: buttons of the city window (EXE bitmaps, 4 each: up, down, focus, off)
+cmd.808	Army
+cmd.805	Haul
+cmd.789	Labor
+cmd.793	Envoy
+cmd.785	Spy
+cmd.773	Move
+cmd.801	Trade
+cmd.777	Settle
+cmd.797	Sortie
+cmd.781	Disband
+# spr: signs over units on the map (MAINCG.CK, first part)
+spr.461	Supply
+spr.462	Attack
+spr.463	Diplo
+spr.464	Spy
+spr.465	Trade
+# tag: plates (MAINCG.CK, second part): unit types, skills (dim, lit), abilities
+tag.15	Inf
+tag.16	Arch
+tag.17	Cav
+tag.18	Navy
+tag.25	Farm
+tag.26	Farm
+tag.27	Trade
+tag.28	Trade
+tag.29	Build
+tag.30	Build
+tag.31	Culture
+tag.32	Culture
+tag.33	Diplo
+tag.34	Diplo
+tag.35	Hire
+tag.36	Hire
+tag.37	Mobile
+tag.38	Mobile
+tag.39	Charge
+tag.40	Charge
+tag.41	Volley
+tag.42	Volley
+tag.43	Fire
+tag.44	Fire
+tag.45	Siege
+tag.46	Siege
+tag.47	Ambush
+tag.48	Ambush
+tag.49	Farm
+tag.50	Trade
+tag.51	Build
+tag.52	Culture
+tag.53	Politics
+tag.54	Combat
+tag.55	Wits
+# back: SMBACK.CK entry 32, bar of the feast
+back.32	Vigor
+# pie: crop rotation items in ITEMSPUK.BMP (cell column,row . label)
+pie.0,0.0	REST
+pie.0,0.1	WHEAT
+pie.1,0.0	REST
+pie.1,0.1	WHEAT
+pie.1,0.2	BEANS
+pie.0,8.0	GRASS
+pie.0,8.1	WHEAT
+pie.0,8.2	ROOTS
+pie.0,8.3	BARLEY
