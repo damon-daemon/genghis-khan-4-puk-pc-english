@@ -18,7 +18,7 @@ TL = os.path.join(paths.TL, 'scedat.txt')
 TLN = os.path.join(paths.TL, 'newname.txt')
 PC = os.path.join(paths.SCRIPT, 'names_pc.txt')
 HEADER_END, INTRO = 0x207, 0x13             # title 17 bytes at 2, intro 500 bytes
-CAP = {'regions/seas/islands': 15, 'countries': 19, 'cities': 21, 'goods': 11, 'technologies': 23, 'unit types': 11, 'people': 17,
+CAP = {'regions/seas/islands': 15, 'countries': 19, 'cities': 21, 'goods': 11, 'technologies': 23, 'unit types': 13, 'people': 17,
        'consorts': 17}
 K = list(CAP)
 # (first name field, record size, records) by file, in the order of CAP
@@ -53,7 +53,7 @@ def field(d, o, cap, pad=b' '):
 
 
 def names(name, d):
-    """[(offset, kind, Japanese)]; the 21st unit type has a longer record (a second field), so two of the 24 cells are no names"""
+    """[(offset, kind, Japanese)]; cells that hold no text are left out"""
     return [(o + size * i, k, jp) for k, (o, size, n) in zip(K, TABLES[name]) for i in range(n)
             for jp in [field(d, o + size * i, CAP[k])] if jp]
 
@@ -72,6 +72,14 @@ def slots(d):
 
 def lines(path):
     return [ln.split('\t', 1) for ln in open(path, encoding='utf-8').read().splitlines() if '\t' in ln and ln[0] != '#']
+
+
+def fields(name, d):
+    """[(offset, size, kind number, padding)] of every text field of a clean file, in file order (for the pack: ck4pak.py)"""
+    if name == NEWNAME:
+        return [(o, n, int(sec >= TOWNS), 0) for o, n, sec in slots(d)]
+    return [(2, INTRO - 2, 254, 32), (INTRO, HEADER_END - INTRO, 255, 32)] + sorted(
+        (o, CAP[k], K.index(k), 32) for o, k, _ in names(name[:-3], d))
 
 
 def load():

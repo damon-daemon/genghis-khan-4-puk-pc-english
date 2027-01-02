@@ -16,7 +16,9 @@ def main():
     fontgen.main()
     patchgen.main()
     subprocess.run([os.path.join(paths.HOOK, 'build.sh')], check=True)
-    ck4pak.make(os.path.join(paths.BUILD, paths.PAK_NAME), [(msgfile.NAME, msgfile.build(recs))] + scedat.apply() + gfx.build() + helps)
+    names = scedat.apply()
+    places = {n: scedat.fields(n, open(paths.orig(n), 'rb').read()) for n, _ in names}
+    ck4pak.make(os.path.join(paths.BUILD, paths.PAK_NAME), [(msgfile.NAME, msgfile.build(recs))] + names + gfx.build() + helps, places)
 
 
 if __name__ == '__main__':

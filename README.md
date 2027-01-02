@@ -74,6 +74,10 @@ The base game alone has another program file and is not supported: it stays in J
 
 Apart from the renamed `KOEIDSND.DLL`, the game's own files stay as they are.
 
+Changed scenario files (`SCEDAT1.CK` to `SCEDAT4.CK`, for example a fix for the units of scenario 2)
+work with the patch. Put them into the game folder, before or after the patch: the English names are
+added to them at every start. The changed file must have the same size as the original.
+
 If all of the game is still in Japanese, the Power-Up Kit is not installed or it is another
 release. If only the talk, names and help are in Japanese, `CK4EN.PAK` is missing or the game
 folder is not writable (folders under `Program Files` often are not: install the game somewhere
@@ -95,7 +99,8 @@ The patch is two files:
   English text, font, word wrap, menus, windows and the name generator. `CKW95.EXE` is not changed
   on disk.
 - `CK4EN.PAK` holds the changes to the data files as differences against the originals. On the
-  first start the DLL checks the originals and writes the English copies to `english\`.
+  first start the DLL checks the originals and writes the English copies to `english\`. The names in
+  the scenario files are put in field by field at every start, so changed scenario files keep their changes.
 
 ## Building from source
 
@@ -108,7 +113,7 @@ python -m venv .venv
 .venv/bin/python tools/setup.py PUK_DISC BASE_DISC   # unpacks the game files to orig/ and base/, checks them
 .venv/bin/python tools/build.py --fresh              # build/KOEIDSND.DLL + build/CK4EN.PAK
 .venv/bin/python tools/install.py GAME_FOLDER        # optional: install for testing (--restore undoes it)
-.venv/bin/python tools/package.py 0.9.0              # release/Genghis_Khan_IV_PUK_PC_English_v0.9.0.zip
+.venv/bin/python tools/package.py 0.9.1              # release/Genghis_Khan_IV_PUK_PC_English_v0.9.1.zip
 ```
 
 `PUK_DISC` and `BASE_DISC` are the root folders of the two discs. `tools/setup.py` checks every

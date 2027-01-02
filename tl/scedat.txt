@@ -245,7 +245,7 @@ SCEDAT1:02411	Ore Crusher
 SCEDAT1:0242b	Dream Pool Essays
 SCEDAT1:02445	Persian Carpets
 SCEDAT1:0245f	Indigo Dyeing
-# SCEDAT1 unit types (at most 10 letters)
+# SCEDAT1 unit types (at most 12 letters)
 SCEDAT1:02478	Light Inf
 SCEDAT1:0248a	Heavy Inf
 SCEDAT1:0249c	Pikemen
@@ -259,6 +259,7 @@ SCEDAT1:0251a	Crossbows
 SCEDAT1:0252c	Lancers
 SCEDAT1:0253e	Shock Cav
 SCEDAT1:02550	Knights
+SCEDAT1:02562	Garter Cav
 SCEDAT1:02574	H.Archers
 SCEDAT1:02586	Hunter Cav
 SCEDAT1:02598	Samurai
@@ -748,7 +749,7 @@ SCEDAT2:0223c	Philosopher's Stone
 SCEDAT2:02256	Chinese Alchemy
 SCEDAT2:02270	On Diverse Arts
 SCEDAT2:0228a	Tripitaka Koreana
-# SCEDAT2 unit types (at most 10 letters)
+# SCEDAT2 unit types (at most 12 letters)
 SCEDAT2:022a3	Light Inf
 SCEDAT2:022b5	Heavy Inf
 SCEDAT2:022c7	Pikemen
@@ -762,6 +763,7 @@ SCEDAT2:02345	Crossbows
 SCEDAT2:02357	Lancers
 SCEDAT2:02369	Shock Cav
 SCEDAT2:0237b	Knights
+SCEDAT2:0238d	Garter Cav
 SCEDAT2:0239f	H.Archers
 SCEDAT2:023b1	Hunter Cav
 SCEDAT2:023c3	Samurai
@@ -1187,7 +1189,7 @@ SCEDAT3:02089	Chinese Alchemy
 SCEDAT3:020a3	Persian Carpets
 SCEDAT3:020bd	On Diverse Arts
 SCEDAT3:020d7	Sancai Ware
-# SCEDAT3 unit types (at most 10 letters)
+# SCEDAT3 unit types (at most 12 letters)
 SCEDAT3:020f0	Light Inf
 SCEDAT3:02102	Heavy Inf
 SCEDAT3:02114	Pikemen
@@ -1201,6 +1203,7 @@ SCEDAT3:02192	Crossbows
 SCEDAT3:021a4	Lancers
 SCEDAT3:021b6	Shock Cav
 SCEDAT3:021c8	Knights
+SCEDAT3:021da	Garter Cav
 SCEDAT3:021ec	H.Archers
 SCEDAT3:021fe	Hunter Cav
 SCEDAT3:02210	Samurai
@@ -1623,7 +1626,7 @@ SCEDAT4:02254	Eyeglasses
 SCEDAT4:0226e	Philosopher's Stone
 SCEDAT4:02288	Tripitaka Koreana
 SCEDAT4:022a2	Paper Money
-# SCEDAT4 unit types (at most 10 letters)
+# SCEDAT4 unit types (at most 12 letters)
 SCEDAT4:022bb	Light Inf
 SCEDAT4:022cd	Heavy Inf
 SCEDAT4:022df	Pikemen
@@ -1637,6 +1640,7 @@ SCEDAT4:0235d	Crossbows
 SCEDAT4:0236f	Lancers
 SCEDAT4:02381	Shock Cav
 SCEDAT4:02393	Knights
+SCEDAT4:023a5	Garter Cav
 SCEDAT4:023b7	H.Archers
 SCEDAT4:023c9	Hunter Cav
 SCEDAT4:023db	Samurai

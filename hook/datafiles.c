@@ -6,6 +6,8 @@
    else the original in the game folder is checked (size + CRC-32: the release we diffed
    against), the diff applied and the result written to english\<name>. Files that don't check out
    are skipped (logged), the game then reads the Japanese original.
+   The scenario files and NEWNAME.CK are stored as a list of name fields instead (prepare_fields): they may be changed ones (unit
+   fixes made by players), and the copy is made from the file in the game folder at every start.
    h_CreateFileA (EXE import; also used by MFC CFile, which passes full paths) opens english\<name> instead of <name>
    (any folder, any case) when it is opened without write access and the entry is ready. */
 typedef unsigned char u8;
@@ -30,6 +32,7 @@ void hook_note(const char *s, u32 a, u32 b);
 void hook_str(const char *pre, const char *s);
 
 #define MAXF 64
+#define ENTRY 44                /* bytes of a pack entry */
 #define DIRNAME "english\\"
 static struct { char name[16]; int ready, used; } files[MAXF];
 static int nfiles;
@@ -194,6 +197,66 @@ static int write_file(const char *p, const u8 *m, u32 n)
     return 0;
 }
 
+struct field { u32 at, cap, kind, pad, crc, len; const u8 *en; };
+
+/* next field of the list, f->at + f->cap = end of the last one; 0 at the end or if malformed */
+static int next_field(const u8 **p, const u8 *end, struct field *f)
+{
+    u32 skip, last = f->at + f->cap;
+    if (*p >= end) return 0;
+    skip = uleb(p, end); f->cap = uleb(p, end);
+    if (skip > 0x1000000 || f->cap > 0x1000 || end - *p < 6) return 0;
+    f->at = last + skip; f->kind = (*p)[0]; f->pad = (*p)[1]; f->crc = rd32(*p + 2); *p += 6;
+    f->len = uleb(p, end);
+    if (f->len >= f->cap || f->len > (u32)(end - *p)) return 0;
+    f->en = *p; *p += f->len;
+    return 1;
+}
+
+/* our names into m (sz bytes), in place; a field with a text we don't know stays. -> fields left alone */
+static u32 put_fields(u8 *m, u32 sz, const u8 *list, const u8 *end)
+{
+    struct field f = { 0 };
+    u32 left = 0;
+    for (const u8 *p = list; next_field(&p, end, &f) && f.at + f.cap <= sz; ) {
+        struct field g = f;
+        u8 *d = m + f.at;
+        u32 n = 0, c;
+        while (n < f.cap && d[n]) n++;
+        c = crc32(d, n);
+        if (c != f.crc) {                                    /* a name from another place of the same kind? */
+            const u8 *q = list;
+            int found = 0;
+            g.at = g.cap = 0;
+            while (!found && next_field(&q, end, &g)) found = g.kind == f.kind && g.crc == c && g.len < f.cap;
+            if (!found) { left++; continue; }
+        }
+        for (n = 0; n < f.cap; n++) d[n] = n < g.len ? g.en[n] : n == g.len ? 0 : (u8)f.pad;
+    }
+    return left;
+}
+
+/* an entry stored as fields: any file of the right size will do. 1 ready, 0 skipped */
+static int prepare_fields(const char *name, u32 osz, const u8 *list, const u8 *end)
+{
+    char cp[340], op[340];
+    u32 sz, csz, left, i = 0;
+    u8 *m, *cur;
+    int ok = 0;
+    if (!(m = load(path(op, "", name, ""), &sz))) { hook_note("data: original missing", 0, 0); return 0; }
+    if (sz != osz) hook_note("data: original has another size", sz, osz);
+    else {
+        if ((left = put_fields(m, sz, list, end))) hook_note("data: changed names left alone", left, 0);
+        if ((cur = load(path(cp, DIRNAME, name, ""), &csz))) {
+            if (csz == sz) { while (i < sz && cur[i] == m[i]) i++; ok = i == sz; }
+            VirtualFree(cur, 0, 0x8000);
+        }
+        if (!ok && !(ok = write_file(cp, m, sz))) hook_note("data: can't write english folder file", sz, 0);
+    }
+    VirtualFree(m, 0, 0x8000);
+    return ok;
+}
+
 /* one entry: 1 ready, 0 skipped */
 static int prepare(const u8 *e, const u8 *pak, u32 paksz)
 {
@@ -205,13 +268,14 @@ static int prepare(const u8 *e, const u8 *pak, u32 paksz)
     int ok = 0;
     for (int i = 0; i < 15; i++) name[i] = (char)e[i];
     name[15] = 0;
+    if (off > paksz || len > paksz - off) { hook_note("data: bad pack entry", off, len); return 0; }
+    if (rd32(e + 40)) return prepare_fields(name, osz, pak + off, pak + off + len);
     path(cp, DIRNAME, name, "");
     if ((cur = load(cp, &sz))) {                         /* already built */
         ok = sz == nsz && crc32(cur, sz) == ncrc;
         VirtualFree(cur, 0, 0x8000);
         if (ok) return 1;
     }
-    if (off > paksz || len > paksz - off) { hook_note("data: bad pack entry", off, len); return 0; }
     p = pak + off; total = uleb(&p, p + len);
     if (total < osz || total > 0x8000000) { hook_note("data: bad pack entry", total, osz); return 0; }
     if (!(old = load_room(path(op, "", name, ""), &sz, total))) { hook_note("data: original missing", 0, 0); return 0; }
@@ -242,8 +306,8 @@ void data_init(HANDLE self, void *real_CreateFileA)
     for (int i = 0; dir[i]; i++) if (dir[i] == '\\' || dir[i] == '/') dirlen = i + 1;
     dir[dirlen] = 0;
     if (!(pak = load(path(pp, "", "CK4EN.PAK", ""), &paksz))) { hook_note("data: no CK4EN.PAK", 0, 0); return; }
-    if (paksz < 12 || rd32(pak) != 0x50344b43u /* "CK4P" */ || rd32(pak + 4) != 2
-        || (n = rd32(pak + 8)) > MAXF || 12 + 40 * n > paksz) {
+    if (paksz < 12 || rd32(pak) != 0x50344b43u /* "CK4P" */ || rd32(pak + 4) != 3
+        || (n = rd32(pak + 8)) > MAXF || 12 + ENTRY * n > paksz) {
         hook_note("data: bad CK4EN.PAK", paksz, 0);
         VirtualFree(pak, 0, 0x8000);
         return;
@@ -251,7 +315,7 @@ void data_init(HANDLE self, void *real_CreateFileA)
     path(pp, DIRNAME, "", "");
     CreateDirectoryA(pp, 0);
     for (u32 k = 0; k < n; k++) {
-        const u8 *e = pak + 12 + 40 * k;
+        const u8 *e = pak + 12 + ENTRY * k;
         for (int i = 0; i < 15; i++) files[nfiles].name[i] = (char)e[i];
         files[nfiles].ready = prepare(e, pak, paksz);
         hook_note(files[nfiles].name, files[nfiles].ready, rd32(e + 24));
